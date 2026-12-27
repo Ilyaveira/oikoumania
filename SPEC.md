@@ -4,6 +4,7 @@
 - Nom : Oikoumania. Mode solo. Langue : français.
 - Partie sans fin (27/12/2026, à la place des 10 questions du prototype) : les questions s'enchaînent, « Arrêter » mène au bilan. Toutes les questions sont posées avant qu'une revienne. Seule la révision des erreurs a une fin.
 - Questions liées (27/12/2026) : depuis « Pour aller plus loin », on peut continuer sur le même sujet avec une question plus précise ou qui ajoute du contexte (ce qui précède, les responsabilités, les suites jusqu'à aujourd'hui).
+- L'arbre (27/12/2026) : la progression se voit comme un immense arbre de questions reliées, dans l'esprit de l'arbre de talents de Path of Exile.
 - C'est avant tout un jeu de quiz ; chaque question est suivie d'un petit « Pour aller plus loin » qui donne du contexte.
 
 ## Cadrage proposé (à confirmer par Apolline)
@@ -41,6 +42,12 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Les trois premiers liens sont visibles d'emblée : y mettre si possible un lien de chaque type. Les suivants sont repliés.
 - Ne relier que des sujets qui s'éclairent vraiment. Si aucune question ne convient, en écrire une.
 - Modèle à suivre : `partition-indes` et ses 8 pistes.
+
+## L'arbre (`arbre.js`)
+- Distance au centre = époque ; secteur = zone du monde ; traits fins = branche de la zone ; courbes = `liens`. Plus une question a de liens, plus elle est grosse.
+- États : à découvrir, à portée (liée à une question réussie), réussie, à revoir. Un trait s'allume quand ses deux bouts sont réussis.
+- Aucune question n'est verrouillée. L'année et l'énoncé d'une question jamais vue ne sont pas montrés : l'année peut être la réponse.
+- Le placement est calculé à partir des questions : rien à saisir à la main quand on en ajoute.
 
 ## Format d'une question (`questions.json`)
 `id`, `annee`, `periode`, `theme`, `zone`, `niveau` (1 à 3), `question`, `choix` (4, **la bonne réponse en premier**, l'ordre est mélangé dans le jeu), `contexte`, `debat` (facultatif), `liens` (facultatif : `type`, `id`, `texte`), `sources` (`titre`, `editeur`, `url`, `verification`, `consulte`).

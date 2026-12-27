@@ -1,5 +1,5 @@
 'use strict';
-const APP_V='0.3.0';
+const APP_V='0.4.0';
 const DEBUT=1901,FIN=Math.max(2026,new Date().getFullYear());
 const CLE='oikoumania:v1';
 const AXES=[['periodes','periode','Périodes','toutes'],['themes','theme','Thèmes','tous'],['zones','zone','Zones du monde','toutes'],['niveaux','niveau','Niveaux','tous']];
@@ -64,8 +64,8 @@ function accueil(){
       frise(vues.map(q=>({an:q.annee,ok:mem.suivi[q.id].ok})))),
     h('div',{class:'corps'},
       jouer,
+      h('button',{class:'second',onclick:()=>arbre()},'Mon arbre de questions'),
       erreurs.length>0&&h('button',{class:'second',onclick:()=>lancer(erreurs,true)},`Revoir mes erreurs (${erreurs.length})`),
-      vues.length>0&&h('button',{class:'second',onclick:progression},'Ma progression'),
       h('section',{'aria-label':'Choisir les questions'},AXES.map(a=>blocFiltre(a,maj))),
       h('p',{class:'aide'},compte,` Version ${APP_V}.`)));
 }
@@ -158,7 +158,7 @@ function poser(){
     const suivant=h('button',{class:'principal',onclick:avancer},derniere?'Voir le bilan':'Question suivante');
     const pistes=blocPistes(q);
     suite.replaceChildren(plusLoin(q,ok?'Bonne réponse.':`La réponse était : ${q.choix[0]}.`),...(pistes?[pistes]:[]),suivant,
-      ...(derniere?[]:[h('button',{class:'second',onclick:bilan},'Arrêter et voir le bilan')]));
+      ...(derniere?[]:[partie.arbre?h('button',{class:'second',onclick:()=>arbre(q.id)},'Retour à mon arbre'):h('button',{class:'second',onclick:bilan},'Arrêter et voir le bilan')]));
   }
   afficher(
     h('header',{class:'bandeau'},barre(),zoneFrise),
@@ -198,6 +198,7 @@ function bilan(){
     h('div',{class:'corps'},
       h('button',{class:'principal',onclick:()=>lancer(selection().length?selection():Q)},'Rejouer'),
       ratees.length>0&&h('button',{class:'second',onclick:()=>lancer(ratees,true)},`Reprendre ${ratees.length>1?`les ${ratees.length} questions ratées`:'la question ratée'}`),
+      h('button',{class:'second',onclick:()=>arbre()},'Mon arbre de questions'),
       h('h2',{},'Ta partie, dans l’ordre du temps'),
       h('div',{class:'recap'},chrono.map(r=>h('details',{class:r.ok?'ok':'ko'},
         h('summary',{},h('b',{},String(r.q.annee)),h('span',{},r.q.question,h('small',{},r.ok?`Juste : ${r.q.choix[0]}`:`Raté. Réponse : ${r.q.choix[0]}`))),
@@ -212,7 +213,7 @@ function progression(){
     return tot.length>0&&h('div',{class:'jauge'},h('div',{},x.nom,h('span',{},`${ju} sur ${tot.length}`)),h('progress',{max:tot.length,value:ju,'aria-label':x.nom}));
   }));
   afficher(
-    h('header',{class:'bandeau'},h('div',{class:'barre'},h('button',{onclick:accueil},'Accueil'),h('h1',{tabindex:'-1',style:'font-size:17px'},'Ma progression')),
+    h('header',{class:'bandeau'},h('div',{class:'barre'},h('button',{onclick:()=>arbre()},'Mon arbre'),h('h1',{tabindex:'-1',style:'font-size:17px'},'En chiffres')),
       frise(vues.map(q=>({an:q.annee,ok:mem.suivi[q.id].ok})))),
     h('div',{class:'corps'},
       h('div',{class:'etat'},h('div',{},h('strong',{},`${vues.length} / ${Q.length}`),h('span',{},'questions vues')),

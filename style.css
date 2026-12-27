@@ -84,6 +84,41 @@ details.filtre summary span{font-weight:400;color:var(--doux);text-align:right}
 .piste{width:100%;min-height:52px;display:grid;gap:1px;align-content:center;text-align:left;background:none;border:1.5px solid var(--doux);border-radius:12px;padding:9px 16px;font-weight:550;line-height:1.35}
 .piste small{font-size:14px;font-weight:400;color:var(--doux)}
 
+/* Arbre : toujours sur fond de nuit, en plein écran */
+.arbre{position:fixed;inset:0;background:#09242d;color:#e6f0f0;overflow:hidden}
+.ciel{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.ciel text{fill:#a9c8cc;text-anchor:middle;font-size:14px;font-variant-numeric:tabular-nums}
+.ciel .anneau{fill:none;stroke:#1d4350;stroke-width:1.5}
+.ciel .an{font-size:16px;fill:#7ea3a9;stroke:#09242d;stroke-width:8px;paint-order:stroke}
+.ciel .zone{font-size:46px;font-weight:700;letter-spacing:-.02em;fill:#47737e}
+.ciel.recul .zone{fill:#86adb5}
+.ciel.recul .an{font-size:30px}
+.ciel.recul .coeur-an{font-size:18px}
+.ciel .branche{stroke:#24505d;stroke-width:3}
+.ciel .lien{fill:none;stroke:#3f7785;stroke-width:2.5}
+.ciel .demi{stroke:#8d7a48}
+.ciel .vif{stroke:#f4b23c;stroke-width:4.5}
+.ciel .coeur{fill:#0e3440;stroke:#a9c8cc;stroke-width:3}
+.ciel .coeur-an{stroke:none;fill:#e6f0f0}
+.noeud{outline:none}
+.noeud .corps-noeud{fill:#12323d;stroke:#4d7d88;stroke-width:3}
+.noeud.pret .corps-noeud{stroke:#e6f0f0;fill:#1d4b59}
+.noeud.juste .corps-noeud{fill:#f4b23c;stroke:#ffe3a6}
+.noeud .halo{fill:#f4b23c;opacity:.22}
+.noeud.rate .corps-noeud{fill:#45211d;stroke:#ff9c8e}
+.noeud .date{fill:#e6f0f0;stroke:#09242d;stroke-width:5px;paint-order:stroke}
+.noeud.choisi .corps-noeud,.noeud:focus-visible .corps-noeud{stroke:#fff;stroke-width:6}
+.ciel.recul .date{display:none}
+.arbre>.barre{position:absolute;top:0;left:0;right:0;padding:calc(8px + env(safe-area-inset-top)) 20px 8px;background:rgba(9,36,45,.88)}
+.arbre>.barre h1{font-size:17px}
+.aide-arbre{position:absolute;left:20px;right:90px;bottom:calc(26px + env(safe-area-inset-bottom));font-size:15px;color:#a9c8cc;pointer-events:none}
+.zoom{position:absolute;right:16px;bottom:calc(20px + env(safe-area-inset-bottom));display:grid;gap:8px}
+.zoom button{width:48px;height:48px;border-radius:12px;border:1.5px solid #4d7d88;background:#0e3440;color:#fff;font-size:22px;line-height:1}
+.fiche{position:absolute;left:0;right:0;bottom:0;max-width:600px;max-height:62%;margin:0 auto;overflow:auto;background:var(--fond);color:var(--encre);border-radius:16px 16px 0 0;padding:8px 20px calc(20px + env(safe-area-inset-bottom));display:grid;gap:12px}
+.fiche[hidden],.aide-arbre[hidden]{display:none}
+.fiche h2{font-size:20px;line-height:1.3}
+.fiche .barre button{color:var(--doux)}
+
 /* Bilan */
 .score{font-size:64px;line-height:1;font-weight:750;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .score small{font-size:28px;color:var(--nuit-doux);font-weight:500}

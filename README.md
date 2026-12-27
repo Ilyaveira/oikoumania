@@ -7,6 +7,7 @@ Le nom vient de l'*oikoumenê*, le « monde habité » des Grecs, et de *mania*.
 - Partie sans fin : des questions à 4 choix, sans chrono, jusqu'à ce qu'on arrête
 - Après chaque réponse, un « Pour aller plus loin » donne le contexte, ses sources en lien et, si besoin, ce qui fait débat
 - Des questions liées pour continuer sur le même sujet : avant, comprendre, après
+- Un arbre de toutes les questions, qui s'allume au fil des bonnes réponses
 - Filtres par période, thème, zone du monde et niveau
 - Les questions ratées reviennent en priorité
 - Application web installable, jouable hors ligne, sans compte ni publicité ; la progression reste sur l'appareil
