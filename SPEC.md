@@ -40,7 +40,7 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 
 ## Questions liées (`liens`)
 - Trois types : `avant` (origines, précédents), `comprendre` (causes, responsabilités, comparaison), `apres` (conséquences, jusqu'à aujourd'hui). Le type se lit par rapport à la question de départ.
-- `texte` : la question que se pose le joueur, compréhensible seule, sans donner la réponse de la question visée.
+- `texte` : la question que se pose le joueur, compréhensible seule, sans donner la réponse de la question visée. Règle d'Apolline (27/12/2026) : la réponse ne doit pas non plus se deviner par le sens. « Quand la Chine est-elle devenue communiste ? » donnait la réponse à « Que proclame Mao le 1er octobre 1949 ? » ; on écrit « Que s’est-il passé à Pékin le 1er octobre 1949 ? ». Relire chaque texte à côté des 4 choix de la question visée : si l'un d'eux ressort, nommer seulement l'événement, le lieu ou la date. Le validateur ne repère que les mots communs.
 - Les trois premiers liens sont visibles d'emblée : y mettre si possible un lien de chaque type. Les suivants sont repliés.
 - Ne relier que des sujets qui s'éclairent vraiment. Si aucune question ne convient, en écrire une.
 - Penser aux liens entre zones (colonisation, guerres, migrations), pas seulement à l'intérieur d'une zone.

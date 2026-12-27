@@ -4,6 +4,9 @@ const lire=f=>JSON.parse(readFileSync(new URL(`../${f}`,import.meta.url),'utf8')
 const Q=lire('questions.json'),T=lire('taxonomie.json'),PAYS=lire('carte.json').pays;
 const err=[],ids=new Set(),enonces=new Set();
 const texte=v=>typeof v==='string'&&v.trim().length>0;
+// Mots porteurs de sens, sans accents, réduits à 5 lettres (« Allemagne » et « allemand » se rejoignent).
+const VIDES=new Set('les des une aux par pour dans avec sur est son ses sont qui que elle ils'.split(' '));
+const mots=s=>new Set((s??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').match(/[a-z]{3,}|\d+/g)?.filter(m=>!VIDES.has(m)).map(m=>m.slice(0,5))??[]);
 const bornes=id=>{const[a,b]=id.split('-');return[+a,b?+b:Infinity]};
 for(const q of Q){
   const e=m=>err.push(`${q.id??'(sans id)'} : ${m}`);
@@ -42,9 +45,12 @@ for(const q of Q)if('liens'in q){
     if(l.id===q.id)e('lien vers elle-même');
     if(!['avant','comprendre','apres'].includes(l.type))e(`type de lien inconnu (${l.type})`);
     if(!texte(l.texte))e('lien sans texte');
-    // Le texte du lien ne doit pas donner la réponse de la question visée.
-    const cible=Q.find(x=>x.id===l.id)?.choix[0].replace(/^(Le|La|Les|L’)\s?/,'');
-    if(cible&&l.texte?.toLowerCase().includes(cible.toLowerCase()))e(`le lien vers ${l.id} donne la réponse`);
+    // Le texte du lien ne doit pas donner la réponse de la question visée : ni en entier, ni par la plupart
+    // des mots que la réponse ajoute à l'énoncé. Une réponse donnée par le sens reste à repérer à la relecture.
+    const cible=Q.find(x=>x.id===l.id);if(!cible)continue;
+    const reponse=cible.choix[0].replace(/^(Le|La|Les|L’)\s?/,'').toLowerCase();
+    const enonce=mots(cible.question),dits=mots(l.texte),cles=[...mots(cible.choix[0])].filter(m=>!enonce.has(m));
+    if(l.texte?.toLowerCase().includes(reponse)||cles.filter(m=>dits.has(m)).length>cles.length/2)e(`le lien vers ${l.id} donne la réponse`);
   }
 }
 if(err.length){console.error(`${err.length} erreur(s) :\n- ${err.join('\n- ')}`);process.exit(1)}

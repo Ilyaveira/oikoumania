@@ -28,7 +28,7 @@
    {
     "type": "apres",
     "id": "vote-femmes-usa",
-    "texte": "Quand les Américaines ont-elles obtenu le droit de vote ?"
+    "texte": "Que change le 19e amendement américain ?"
    },
    {
     "type": "apres",
@@ -137,7 +137,7 @@
    {
     "type": "apres",
     "id": "canal-panama-1977",
-    "texte": "À qui appartient le canal de Panama ?"
+    "texte": "Que prévoient les traités de 1977 sur le canal de Panama ?"
    },
    {
     "type": "apres",
@@ -264,7 +264,7 @@
    {
     "type": "apres",
     "id": "revolution-russe",
-    "texte": "Comment le communisme est-il arrivé au pouvoir en Russie ?"
+    "texte": "Que s’est-il passé en Russie à l’automne 1917 ?"
    },
    {
     "type": "apres",
@@ -388,7 +388,7 @@
    {
     "type": "apres",
     "id": "balfour-1917",
-    "texte": "Qu’avait promis Londres au mouvement sioniste ?"
+    "texte": "Que disait la déclaration Balfour ?"
    }
   ],
   "sources": [
@@ -440,12 +440,12 @@
    {
     "type": "apres",
     "id": "agadir-1911",
-    "texte": "Quel bateau a failli mettre le feu à l’Europe en 1911 ?"
+    "texte": "Pourquoi l’Europe a-t-elle frôlé la guerre en 1911 ?"
    },
    {
     "type": "apres",
     "id": "protectorat-maroc-1912",
-    "texte": "Comment le Maroc est-il passé sous domination étrangère ?"
+    "texte": "Que change le traité de Fès pour le Maroc ?"
    }
   ],
   "sources": [
@@ -611,7 +611,7 @@
    {
     "type": "comprendre",
     "id": "zapata-1911",
-    "texte": "Qui défendait les paysans dans la révolution mexicaine ?"
+    "texte": "Qui était Emiliano Zapata ?"
    },
    {
     "type": "apres",
@@ -839,7 +839,7 @@
    {
     "type": "apres",
     "id": "protectorat-maroc-1912",
-    "texte": "Comment le Maroc est-il passé sous domination étrangère ?"
+    "texte": "Que change le traité de Fès pour le Maroc ?"
    },
    {
     "type": "apres",
@@ -1064,7 +1064,7 @@
    {
     "type": "apres",
     "id": "apartheid-1948",
-    "texte": "Comment l’Afrique du Sud a-t-elle organisé la ségrégation ?"
+    "texte": "D’où vient l’apartheid ?"
    },
    {
     "type": "apres",
@@ -1120,7 +1120,7 @@
    {
     "type": "avant",
     "id": "agadir-1911",
-    "texte": "Quel bateau a failli mettre le feu à l’Europe en 1911 ?"
+    "texte": "Pourquoi l’Europe a-t-elle frôlé la guerre en 1911 ?"
    },
    {
     "type": "apres",
@@ -1193,7 +1193,7 @@
    {
     "type": "avant",
     "id": "agadir-1911",
-    "texte": "Quel bateau a failli mettre le feu à l’Europe en 1911 ?"
+    "texte": "Pourquoi l’Europe a-t-elle frôlé la guerre en 1911 ?"
    },
    {
     "type": "apres",
@@ -1213,7 +1213,7 @@
    {
     "type": "apres",
     "id": "gallipoli-1915",
-    "texte": "Pourquoi l’Australie se souvient-elle d’une bataille en Turquie ?"
+    "texte": "Qu’est-ce que la bataille de Gallipoli ?"
    },
    {
     "type": "avant",
@@ -1269,7 +1269,7 @@
    {
     "type": "apres",
     "id": "nuremberg-1945",
-    "texte": "Les dirigeants nazis ont-ils été jugés ?"
+    "texte": "Qu’est-ce que le procès de Nuremberg ?"
    },
    {
     "type": "apres",
@@ -1279,12 +1279,12 @@
    {
     "type": "apres",
     "id": "haut-karabakh-2020",
-    "texte": "Pourquoi les Arméniens ont-ils fui le Haut-Karabakh ?"
+    "texte": "Qui se bat pour le Haut-Karabakh ?"
    },
    {
     "type": "apres",
     "id": "echange-1923",
-    "texte": "Pourquoi des villes grecques et turques ont-elles changé d’habitants ?"
+    "texte": "Que deviennent les minorités de Grèce et de Turquie en 1923 ?"
    },
    {
     "type": "apres",
@@ -1479,7 +1479,7 @@
    {
     "type": "apres",
     "id": "balfour-1917",
-    "texte": "Qu’avait promis Londres au mouvement sioniste ?"
+    "texte": "Que disait la déclaration Balfour ?"
    },
    {
     "type": "apres",
@@ -1494,7 +1494,7 @@
    {
     "type": "apres",
     "id": "san-remo-1920",
-    "texte": "Comment l’Europe s’est-elle partagé le Proche-Orient après 1918 ?"
+    "texte": "Qu’a-t-on décidé à San Remo en 1920 ?"
    }
   ],
   "sources": [
@@ -1555,7 +1555,7 @@
    {
     "type": "avant",
     "id": "gallipoli-1915",
-    "texte": "Pourquoi l’Australie se souvient-elle d’une bataille en Turquie ?"
+    "texte": "Qu’est-ce que la bataille de Gallipoli ?"
    }
   ],
   "sources": [
@@ -1616,7 +1616,7 @@
    {
     "type": "apres",
     "id": "san-remo-1920",
-    "texte": "Comment l’Europe s’est-elle partagé le Proche-Orient après 1918 ?"
+    "texte": "Qu’a-t-on décidé à San Remo en 1920 ?"
    },
    {
     "type": "apres",
@@ -1810,7 +1810,7 @@
    {
     "type": "apres",
     "id": "charte-atlantique",
-    "texte": "Quels buts de guerre Londres et Washington ont-ils affichés en 1941 ?"
+    "texte": "Qu’est-ce que la Charte de l’Atlantique ?"
    }
   ],
   "sources": [
@@ -1994,7 +1994,7 @@
    {
     "type": "apres",
     "id": "san-remo-1920",
-    "texte": "Comment l’Europe s’est-elle partagé le Proche-Orient après 1918 ?"
+    "texte": "Qu’a-t-on décidé à San Remo en 1920 ?"
    },
    {
     "type": "apres",
@@ -2078,7 +2078,7 @@
    {
     "type": "apres",
     "id": "san-remo-1920",
-    "texte": "Comment l’Europe s’est-elle partagé le Proche-Orient après 1918 ?"
+    "texte": "Qu’a-t-on décidé à San Remo en 1920 ?"
    },
    {
     "type": "avant",
@@ -2218,12 +2218,12 @@
    {
     "type": "apres",
     "id": "droits-civiques-1964",
-    "texte": "Quand la ségrégation a-t-elle été interdite aux États-Unis ?"
+    "texte": "Que change la loi américaine de 1964 sur les droits civiques ?"
    },
    {
     "type": "apres",
     "id": "roe-1973",
-    "texte": "Quel droit des Américaines a été remis en cause en 2022 ?"
+    "texte": "Quel arrêt célèbre la Cour suprême américaine a-t-elle annulé en 2022 ?"
    }
   ],
   "sources": [
@@ -2293,7 +2293,7 @@
    {
     "type": "avant",
     "id": "balfour-1917",
-    "texte": "Qu’avait promis Londres au mouvement sioniste ?"
+    "texte": "Que disait la déclaration Balfour ?"
    },
    {
     "type": "avant",
@@ -2432,7 +2432,7 @@
    {
     "type": "apres",
     "id": "statut-westminster",
-    "texte": "Quand le Canada et l’Australie sont-ils devenus vraiment souverains ?"
+    "texte": "Qu’est-ce que le Statut de Westminster ?"
    }
   ],
   "sources": [
@@ -2495,7 +2495,7 @@
    {
     "type": "comprendre",
     "id": "echange-1923",
-    "texte": "Pourquoi des villes grecques et turques ont-elles changé d’habitants ?"
+    "texte": "Que deviennent les minorités de Grèce et de Turquie en 1923 ?"
    },
    {
     "type": "apres",
@@ -2505,7 +2505,7 @@
    {
     "type": "avant",
     "id": "gallipoli-1915",
-    "texte": "Pourquoi l’Australie se souvient-elle d’une bataille en Turquie ?"
+    "texte": "Qu’est-ce que la bataille de Gallipoli ?"
    },
    {
     "type": "avant",
@@ -2582,7 +2582,7 @@
    {
     "type": "apres",
     "id": "chypre-1974",
-    "texte": "Quelle île de Méditerranée est encore divisée ?"
+    "texte": "Que s’est-il passé en Méditerranée orientale en juillet 1974 ?"
    },
    {
     "type": "comprendre",
@@ -2643,7 +2643,7 @@
    {
     "type": "avant",
     "id": "protectorat-maroc-1912",
-    "texte": "Comment le Maroc est-il passé sous domination étrangère ?"
+    "texte": "Que change le traité de Fès pour le Maroc ?"
    },
    {
     "type": "apres",
@@ -2990,7 +2990,7 @@
    {
     "type": "apres",
     "id": "barbade-2021",
-    "texte": "Un pays peut-il renvoyer la reine d’Angleterre ?"
+    "texte": "Qu’a changé la Barbade en novembre 2021 ?"
    },
    {
     "type": "apres",
@@ -3051,7 +3051,7 @@
    {
     "type": "apres",
     "id": "nankin-1937",
-    "texte": "Quel massacre oppose encore la Chine et le Japon ?"
+    "texte": "Que s’est-il passé à Nankin en 1937 ?"
    },
    {
     "type": "avant",
@@ -3117,7 +3117,7 @@
    {
     "type": "apres",
     "id": "la-mecque-1979",
-    "texte": "Que s’est-il passé de grave à La Mecque en 1979 ?"
+    "texte": "Quel lieu saint a été occupé par des hommes armés en 1979 ?"
    },
    {
     "type": "apres",
@@ -3167,7 +3167,7 @@
    {
     "type": "avant",
     "id": "revolution-russe",
-    "texte": "Comment le communisme est-il arrivé au pouvoir en Russie ?"
+    "texte": "Que s’est-il passé en Russie à l’automne 1917 ?"
    },
    {
     "type": "apres",
@@ -3321,12 +3321,12 @@
    {
     "type": "apres",
     "id": "nankin-1937",
-    "texte": "Quel massacre oppose encore la Chine et le Japon ?"
+    "texte": "Que s’est-il passé à Nankin en 1937 ?"
    },
    {
     "type": "apres",
     "id": "chine-1949",
-    "texte": "Quand la Chine est-elle devenue communiste ?"
+    "texte": "Que s’est-il passé à Pékin le 1er octobre 1949 ?"
    }
   ],
   "sources": [
@@ -3622,7 +3622,7 @@
    {
     "type": "apres",
     "id": "wannsee-1942",
-    "texte": "Comment les nazis ont-ils organisé la Shoah ?"
+    "texte": "À quoi a servi la conférence de Wannsee ?"
    },
    {
     "type": "avant",
@@ -3671,7 +3671,7 @@
    {
     "type": "avant",
     "id": "zapata-1911",
-    "texte": "Qui défendait les paysans dans la révolution mexicaine ?"
+    "texte": "Qui était Emiliano Zapata ?"
    },
    {
     "type": "apres",
@@ -3806,7 +3806,7 @@
    {
     "type": "apres",
     "id": "vel-dhiv-1942",
-    "texte": "Quelle rafle rappelle la complicité de Vichy ?"
+    "texte": "Que s’est-il passé au Vél’ d’Hiv en 1942 ?"
    },
    {
     "type": "apres",
@@ -3931,12 +3931,12 @@
    {
     "type": "avant",
     "id": "nankin-1937",
-    "texte": "Quel massacre oppose encore la Chine et le Japon ?"
+    "texte": "Que s’est-il passé à Nankin en 1937 ?"
    },
    {
     "type": "comprendre",
     "id": "charte-atlantique",
-    "texte": "Quels buts de guerre Londres et Washington ont-ils affichés en 1941 ?"
+    "texte": "Qu’est-ce que la Charte de l’Atlantique ?"
    },
    {
     "type": "apres",
@@ -4110,7 +4110,7 @@
    {
     "type": "comprendre",
     "id": "vel-dhiv-1942",
-    "texte": "Quelle rafle rappelle la complicité de Vichy ?"
+    "texte": "Que s’est-il passé au Vél’ d’Hiv en 1942 ?"
    },
    {
     "type": "apres",
@@ -4181,7 +4181,7 @@
    {
     "type": "comprendre",
     "id": "wannsee-1942",
-    "texte": "Comment les nazis ont-ils organisé la Shoah ?"
+    "texte": "À quoi a servi la conférence de Wannsee ?"
    },
    {
     "type": "apres",
@@ -4346,7 +4346,7 @@
    {
     "type": "apres",
     "id": "setif-1945",
-    "texte": "Que s’est-il passé en Algérie le jour de la victoire de 1945 ?"
+    "texte": "Que s’est-il passé à Sétif, en Algérie ?"
    }
   ],
   "sources": [
@@ -4528,7 +4528,7 @@
    {
     "type": "avant",
     "id": "wannsee-1942",
-    "texte": "Comment les nazis ont-ils organisé la Shoah ?"
+    "texte": "À quoi a servi la conférence de Wannsee ?"
    }
   ],
   "sources": [
@@ -4589,12 +4589,12 @@
    {
     "type": "apres",
     "id": "nixon-dollar",
-    "texte": "Quelle décision de Nixon a bouleversé la monnaie mondiale ?"
+    "texte": "Quelle décision Nixon annonce-t-il en août 1971 ?"
    },
    {
     "type": "apres",
     "id": "marrakech-1994",
-    "texte": "Qui fixe les règles du commerce mondial ?"
+    "texte": "Que crée-t-on à Marrakech en 1994 ?"
    },
    {
     "type": "apres",
@@ -4724,7 +4724,7 @@
    {
     "type": "avant",
     "id": "charte-atlantique",
-    "texte": "Quels buts de guerre Londres et Washington ont-ils affichés en 1941 ?"
+    "texte": "Qu’est-ce que la Charte de l’Atlantique ?"
    },
    {
     "type": "comprendre",
@@ -4926,12 +4926,12 @@
    {
     "type": "avant",
     "id": "wannsee-1942",
-    "texte": "Comment les nazis ont-ils organisé la Shoah ?"
+    "texte": "À quoi a servi la conférence de Wannsee ?"
    },
    {
     "type": "comprendre",
     "id": "nuremberg-1945",
-    "texte": "Les dirigeants nazis ont-ils été jugés ?"
+    "texte": "Qu’est-ce que le procès de Nuremberg ?"
    },
    {
     "type": "apres",
@@ -4941,7 +4941,7 @@
    {
     "type": "avant",
     "id": "vel-dhiv-1942",
-    "texte": "Quelle rafle rappelle la complicité de Vichy ?"
+    "texte": "Que s’est-il passé au Vél’ d’Hiv en 1942 ?"
    },
    {
     "type": "apres",
@@ -5147,7 +5147,7 @@
    {
     "type": "apres",
     "id": "cpi-1998",
-    "texte": "Qui juge les criminels de guerre aujourd’hui ?"
+    "texte": "Que crée le Statut de Rome en 1998 ?"
    },
    {
     "type": "apres",
@@ -5208,7 +5208,7 @@
    {
     "type": "apres",
     "id": "indonesie-1965",
-    "texte": "Quel massacre de la guerre froide est resté peu connu ?"
+    "texte": "Quel massacre de masse en Indonésie est resté peu connu ?"
    },
    {
     "type": "apres",
@@ -5275,7 +5275,7 @@
    {
     "type": "avant",
     "id": "electorats-1909",
-    "texte": "D’où vient la séparation politique entre communautés ?"
+    "texte": "Que change la réforme de 1909 dans l’Empire des Indes ?"
    }
   ],
   "sources": [
@@ -5337,7 +5337,7 @@
    {
     "type": "apres",
     "id": "marshall-1947",
-    "texte": "Qui a payé la reconstruction de l’Europe ?"
+    "texte": "Qu’est-ce que le plan Marshall ?"
    },
    {
     "type": "apres",
@@ -5459,7 +5459,7 @@
    {
     "type": "avant",
     "id": "san-remo-1920",
-    "texte": "Comment l’Europe s’est-elle partagé le Proche-Orient après 1918 ?"
+    "texte": "Qu’a-t-on décidé à San Remo en 1920 ?"
    },
    {
     "type": "apres",
@@ -5474,7 +5474,7 @@
    {
     "type": "apres",
     "id": "liban-1975",
-    "texte": "Pourquoi le Liban a-t-il connu une si longue guerre civile ?"
+    "texte": "Pourquoi le Liban a-t-il connu la guerre civile ?"
    }
   ],
   "sources": [
@@ -5525,7 +5525,7 @@
    {
     "type": "comprendre",
     "id": "retrait-britannique-1947",
-    "texte": "Les Britanniques sont-ils partis trop vite ?"
+    "texte": "Comment Londres a-t-elle quitté les Indes ?"
    },
    {
     "type": "apres",
@@ -5540,12 +5540,12 @@
    {
     "type": "comprendre",
     "id": "electorats-1909",
-    "texte": "Londres a-t-elle entretenu les divisions religieuses ?"
+    "texte": "Quel rôle Londres a-t-elle joué avant le partage ?"
    },
    {
     "type": "comprendre",
     "id": "ligne-radcliffe",
-    "texte": "Comment les habitants ont-ils découvert la frontière ?"
+    "texte": "Comment la nouvelle frontière a-t-elle été annoncée ?"
    },
    {
     "type": "apres",
@@ -5565,7 +5565,7 @@
    {
     "type": "comprendre",
     "id": "echange-1923",
-    "texte": "Pourquoi des villes grecques et turques ont-elles changé d’habitants ?"
+    "texte": "Que deviennent les minorités de Grèce et de Turquie en 1923 ?"
    }
   ],
   "sources": [
@@ -5683,7 +5683,7 @@
    {
     "type": "comprendre",
     "id": "retrait-britannique-1947",
-    "texte": "Pourquoi un tel empressement ?"
+    "texte": "Que décide le dernier vice-roi des Indes ?"
    },
    {
     "type": "apres",
@@ -5751,7 +5751,7 @@
    {
     "type": "apres",
     "id": "essais-nucleaires-1998",
-    "texte": "Quand le conflit prend-il une dimension nucléaire ?"
+    "texte": "Quel cap la rivalité franchit-elle en 1998 ?"
    },
    {
     "type": "apres",
@@ -5883,7 +5883,7 @@
    {
     "type": "avant",
     "id": "setif-1945",
-    "texte": "Que s’est-il passé en Algérie le jour de la victoire de 1945 ?"
+    "texte": "Que s’est-il passé à Sétif, en Algérie ?"
    },
    {
     "type": "apres",
@@ -5955,7 +5955,7 @@
    {
     "type": "avant",
     "id": "balfour-1917",
-    "texte": "Qu’avait promis Londres au mouvement sioniste ?"
+    "texte": "Que disait la déclaration Balfour ?"
    }
   ],
   "sources": [
@@ -6014,7 +6014,7 @@
    {
     "type": "avant",
     "id": "balfour-1917",
-    "texte": "Qu’avait promis Londres au mouvement sioniste ?"
+    "texte": "Que disait la déclaration Balfour ?"
    },
    {
     "type": "apres",
@@ -6112,7 +6112,7 @@
    {
     "type": "avant",
     "id": "marshall-1947",
-    "texte": "Qui a payé la reconstruction de l’Europe ?"
+    "texte": "Qu’est-ce que le plan Marshall ?"
    },
    {
     "type": "apres",
@@ -6232,7 +6232,7 @@
    {
     "type": "avant",
     "id": "nuremberg-1945",
-    "texte": "Les dirigeants nazis ont-ils été jugés ?"
+    "texte": "Qu’est-ce que le procès de Nuremberg ?"
    },
    {
     "type": "apres",
@@ -6302,7 +6302,7 @@
    {
     "type": "apres",
     "id": "otan-suede",
-    "texte": "Quel pays longtemps neutre a rejoint l’OTAN ?"
+    "texte": "Quel pays a rejoint l’OTAN en 2024 ?"
    },
    {
     "type": "apres",
@@ -6383,7 +6383,7 @@
    {
     "type": "apres",
     "id": "xi-2018",
-    "texte": "Comment Xi Jinping peut-il rester président ?"
+    "texte": "Qu’a changé la Chine dans sa Constitution en 2018 ?"
    }
   ],
   "sources": [
@@ -6442,7 +6442,7 @@
    {
     "type": "comprendre",
     "id": "chine-1949",
-    "texte": "Quand la Chine est-elle devenue communiste ?"
+    "texte": "Que s’est-il passé à Pékin le 1er octobre 1949 ?"
    },
    {
     "type": "apres",
@@ -6515,12 +6515,12 @@
    {
     "type": "apres",
     "id": "cpi-1998",
-    "texte": "Qui juge les criminels de guerre aujourd’hui ?"
+    "texte": "Que crée le Statut de Rome en 1998 ?"
    },
    {
     "type": "apres",
     "id": "alger-1957",
-    "texte": "Quels crimes l’État français a-t-il reconnus en Algérie ?"
+    "texte": "Qu’est-ce que la « bataille d’Alger » ?"
    }
   ],
   "sources": [
@@ -6565,17 +6565,17 @@
    {
     "type": "avant",
     "id": "chine-1949",
-    "texte": "Quand la Chine est-elle devenue communiste ?"
+    "texte": "Que s’est-il passé à Pékin le 1er octobre 1949 ?"
    },
    {
     "type": "apres",
     "id": "coree-nord-2006",
-    "texte": "Pourquoi la Corée du Nord inquiète-t-elle depuis 2006 ?"
+    "texte": "Que s’est-il passé en Corée du Nord en octobre 2006 ?"
    },
    {
     "type": "apres",
     "id": "coree-sud-1987",
-    "texte": "Quand la Corée du Sud est-elle devenue une démocratie ?"
+    "texte": "Pourquoi les Sud-Coréens ont-ils manifesté en 1987 ?"
    }
   ],
   "sources": [
@@ -6631,12 +6631,12 @@
    {
     "type": "avant",
     "id": "marshall-1947",
-    "texte": "Qui a payé la reconstruction de l’Europe ?"
+    "texte": "Qu’est-ce que le plan Marshall ?"
    },
    {
     "type": "apres",
     "id": "rome-1957",
-    "texte": "Comment est né le marché commun ?"
+    "texte": "Que signe-t-on à Rome en 1957 ?"
    },
    {
     "type": "apres",
@@ -6714,7 +6714,7 @@
    {
     "type": "apres",
     "id": "kurdi-2015",
-    "texte": "Quelle photo a montré au monde le drame des réfugiés ?"
+    "texte": "Quelle photo a bouleversé le monde en 2015 ?"
    }
   ],
   "sources": [
@@ -6760,7 +6760,7 @@
    {
     "type": "avant",
     "id": "gallipoli-1915",
-    "texte": "Pourquoi l’Australie se souvient-elle d’une bataille en Turquie ?"
+    "texte": "Qu’est-ce que la bataille de Gallipoli ?"
    },
    {
     "type": "apres",
@@ -7002,7 +7002,7 @@
    {
     "type": "apres",
     "id": "nepal-2001",
-    "texte": "Quel drame a frappé une famille royale en 2001 ?"
+    "texte": "Que s’est-il passé au palais royal du Népal en 2001 ?"
    }
   ],
   "sources": [
@@ -7053,12 +7053,12 @@
    {
     "type": "avant",
     "id": "penicilline-1928",
-    "texte": "Quel hasard a donné le premier antibiotique moderne ?"
+    "texte": "Comment a-t-on découvert le premier antibiotique moderne ?"
    },
    {
     "type": "apres",
     "id": "genome-2003",
-    "texte": "Quel grand travail sur l’ADN s’est achevé en 2003 ?"
+    "texte": "Quel grand travail scientifique s’est achevé en 2003 ?"
    }
   ],
   "sources": [
@@ -7109,7 +7109,7 @@
    {
     "type": "avant",
     "id": "setif-1945",
-    "texte": "Que s’est-il passé en Algérie le jour de la victoire de 1945 ?"
+    "texte": "Que s’est-il passé à Sétif, en Algérie ?"
    },
    {
     "type": "comprendre",
@@ -7129,7 +7129,7 @@
    {
     "type": "apres",
     "id": "alger-1957",
-    "texte": "Quels crimes l’État français a-t-il reconnus en Algérie ?"
+    "texte": "Qu’est-ce que la « bataille d’Alger » ?"
    },
    {
     "type": "apres",
@@ -7200,7 +7200,7 @@
    {
     "type": "apres",
     "id": "tonkin-1964",
-    "texte": "Comment les États-Unis sont-ils entrés en guerre au Vietnam ?"
+    "texte": "Que s’est-il passé dans le golfe du Tonkin en 1964 ?"
    }
   ],
   "sources": [
@@ -7261,7 +7261,7 @@
    {
     "type": "apres",
     "id": "guatemala-1996",
-    "texte": "Quelle longue guerre a frappé les Mayas ?"
+    "texte": "Comment s’est terminée la guerre civile du Guatemala ?"
    },
    {
     "type": "apres",
@@ -7447,7 +7447,7 @@
    {
     "type": "apres",
     "id": "droits-civiques-1964",
-    "texte": "Quand la ségrégation a-t-elle été interdite aux États-Unis ?"
+    "texte": "Que change la loi américaine de 1964 sur les droits civiques ?"
    },
    {
     "type": "apres",
@@ -7496,7 +7496,7 @@
    {
     "type": "avant",
     "id": "penicilline-1928",
-    "texte": "Quel hasard a donné le premier antibiotique moderne ?"
+    "texte": "Comment a-t-on découvert le premier antibiotique moderne ?"
    },
    {
     "type": "apres",
@@ -7506,7 +7506,7 @@
    {
     "type": "apres",
     "id": "vaccin-arn",
-    "texte": "Comment a-t-on eu un vaccin si vite contre le Covid ?"
+    "texte": "Quelle découverte a reçu le Nobel de médecine 2023 ?"
    }
   ],
   "sources": [
@@ -7707,7 +7707,7 @@
    {
     "type": "apres",
     "id": "solidarnosc-1980",
-    "texte": "Quel mouvement a ébranlé le communisme en Pologne ?"
+    "texte": "Qu’est-ce que Solidarność ?"
    }
   ],
   "sources": [
@@ -7759,7 +7759,7 @@
    {
     "type": "avant",
     "id": "protectorat-maroc-1912",
-    "texte": "Comment le Maroc est-il passé sous domination étrangère ?"
+    "texte": "Que change le traité de Fès pour le Maroc ?"
    },
    {
     "type": "apres",
@@ -7845,7 +7845,7 @@
    {
     "type": "avant",
     "id": "mau-mau",
-    "texte": "Quelle révolte a secoué l’Afrique de l’Est britannique ?"
+    "texte": "Qui étaient les Mau-Mau ?"
    }
   ],
   "sources": [
@@ -7960,7 +7960,7 @@
    {
     "type": "apres",
     "id": "maastricht-1992",
-    "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
+    "texte": "Que change le traité de Maastricht ?"
    }
   ],
   "sources": [
@@ -8091,7 +8091,7 @@
    {
     "type": "apres",
     "id": "afrique-1960",
-    "texte": "Quand la plupart des colonies d’Afrique sont-elles devenues des pays ?"
+    "texte": "Pourquoi 1960 est-elle une année à part en Afrique ?"
    },
    {
     "type": "avant",
@@ -8145,7 +8145,7 @@
    {
     "type": "avant",
     "id": "chine-1949",
-    "texte": "Quand la Chine est-elle devenue communiste ?"
+    "texte": "Que s’est-il passé à Pékin le 1er octobre 1949 ?"
    },
    {
     "type": "apres",
@@ -8160,7 +8160,7 @@
    {
     "type": "apres",
     "id": "enfant-unique",
-    "texte": "Combien d’enfants les Chinois avaient-ils le droit d’avoir ?"
+    "texte": "Comment la Chine a-t-elle voulu freiner sa population ?"
    },
    {
     "type": "avant",
@@ -8227,7 +8227,7 @@
    {
     "type": "apres",
     "id": "putsch-alger-1961",
-    "texte": "Des militaires français se sont-ils rebellés contre de Gaulle ?"
+    "texte": "Que s’est-il passé à Alger en avril 1961 ?"
    },
    {
     "type": "avant",
@@ -8237,7 +8237,7 @@
    {
     "type": "avant",
     "id": "alger-1957",
-    "texte": "Quels crimes l’État français a-t-il reconnus en Algérie ?"
+    "texte": "Qu’est-ce que la « bataille d’Alger » ?"
    },
    {
     "type": "apres",
@@ -8294,7 +8294,7 @@
    {
     "type": "avant",
     "id": "chine-1949",
-    "texte": "Quand la Chine est-elle devenue communiste ?"
+    "texte": "Que s’est-il passé à Pékin le 1er octobre 1949 ?"
    },
    {
     "type": "apres",
@@ -8355,7 +8355,7 @@
    {
     "type": "apres",
     "id": "cochons-1961",
-    "texte": "Les États-Unis ont-ils essayé de renverser Castro ?"
+    "texte": "Que s’est-il passé dans la baie des Cochons ?"
    },
    {
     "type": "apres",
@@ -8375,7 +8375,7 @@
    {
     "type": "apres",
     "id": "nicaragua-1979",
-    "texte": "Pourquoi Washington a-t-il financé des rebelles au Nicaragua ?"
+    "texte": "Qui étaient les « Contras » du Nicaragua ?"
    },
    {
     "type": "apres",
@@ -8607,7 +8607,7 @@
    {
     "type": "avant",
     "id": "apartheid-1948",
-    "texte": "Comment l’Afrique du Sud a-t-elle organisé la ségrégation ?"
+    "texte": "D’où vient l’apartheid ?"
    },
    {
     "type": "apres",
@@ -8717,7 +8717,7 @@
    {
     "type": "apres",
     "id": "roe-1973",
-    "texte": "Quel droit des Américaines a été remis en cause en 2022 ?"
+    "texte": "Quel arrêt célèbre la Cour suprême américaine a-t-elle annulé en 2022 ?"
    },
    {
     "type": "apres",
@@ -8833,12 +8833,12 @@
    {
     "type": "avant",
     "id": "echange-1923",
-    "texte": "Pourquoi des villes grecques et turques ont-elles changé d’habitants ?"
+    "texte": "Que deviennent les minorités de Grèce et de Turquie en 1923 ?"
    },
    {
     "type": "apres",
     "id": "chypre-1974",
-    "texte": "Quelle île de Méditerranée est encore divisée ?"
+    "texte": "Que s’est-il passé en Méditerranée orientale en juillet 1974 ?"
    },
    {
     "type": "avant",
@@ -8975,7 +8975,7 @@
    {
     "type": "avant",
     "id": "afrique-1960",
-    "texte": "Quand la plupart des colonies d’Afrique sont-elles devenues des pays ?"
+    "texte": "Pourquoi 1960 est-elle une année à part en Afrique ?"
    }
   ],
   "sources": [
@@ -9153,7 +9153,7 @@
    {
     "type": "comprendre",
     "id": "espagne-1981",
-    "texte": "La démocratie espagnole a-t-elle failli s’arrêter en 1981 ?"
+    "texte": "Que s’est-il passé au Parlement espagnol en 1981 ?"
    },
    {
     "type": "apres",
@@ -9266,12 +9266,12 @@
    {
     "type": "avant",
     "id": "wannsee-1942",
-    "texte": "Comment les nazis ont-ils organisé la Shoah ?"
+    "texte": "À quoi a servi la conférence de Wannsee ?"
    },
    {
     "type": "avant",
     "id": "nuremberg-1945",
-    "texte": "Les dirigeants nazis ont-ils été jugés ?"
+    "texte": "Qu’est-ce que le procès de Nuremberg ?"
    },
    {
     "type": "avant",
@@ -9347,7 +9347,7 @@
    {
     "type": "avant",
     "id": "vel-dhiv-1942",
-    "texte": "Quelle rafle rappelle la complicité de Vichy ?"
+    "texte": "Que s’est-il passé au Vél’ d’Hiv en 1942 ?"
    }
   ],
   "sources": [
@@ -9452,17 +9452,17 @@
    {
     "type": "apres",
     "id": "fni-1987",
-    "texte": "Les deux Grands ont-ils déjà détruit des armes nucléaires ?"
+    "texte": "Que prévoit le traité signé par Reagan et Gorbatchev en 1987 ?"
    },
    {
     "type": "avant",
     "id": "spoutnik",
-    "texte": "Quel exploit avait inquiété les Américains en 1957 ?"
+    "texte": "Quel exploit avait ouvert l’ère spatiale en 1957 ?"
    },
    {
     "type": "avant",
     "id": "cochons-1961",
-    "texte": "Les États-Unis ont-ils essayé de renverser Castro ?"
+    "texte": "Que s’est-il passé dans la baie des Cochons ?"
    },
    {
     "type": "apres",
@@ -9522,7 +9522,7 @@
    {
     "type": "comprendre",
     "id": "harkis-1962",
-    "texte": "Qui la France a-t-elle abandonné en Algérie en 1962 ?"
+    "texte": "Qui étaient les harkis ?"
    },
    {
     "type": "apres",
@@ -9532,7 +9532,7 @@
    {
     "type": "avant",
     "id": "afrique-1960",
-    "texte": "Quand la plupart des colonies d’Afrique sont-elles devenues des pays ?"
+    "texte": "Pourquoi 1960 est-elle une année à part en Afrique ?"
    },
    {
     "type": "avant",
@@ -9542,7 +9542,7 @@
    {
     "type": "avant",
     "id": "putsch-alger-1961",
-    "texte": "Des militaires français se sont-ils rebellés contre de Gaulle ?"
+    "texte": "Que s’est-il passé à Alger en avril 1961 ?"
    },
    {
     "type": "avant",
@@ -9614,7 +9614,7 @@
    {
     "type": "apres",
     "id": "essais-nucleaires-1998",
-    "texte": "Depuis quand l’Inde et le Pakistan se menacent-ils avec l’atome ?"
+    "texte": "Que se passe-t-il entre l’Inde et le Pakistan en 1998 ?"
    },
    {
     "type": "avant",
@@ -9785,7 +9785,7 @@
    {
     "type": "comprendre",
     "id": "harkis-1962",
-    "texte": "Qui la France a-t-elle abandonné en Algérie en 1962 ?"
+    "texte": "Qui étaient les harkis ?"
    }
   ],
   "sources": [
@@ -9842,7 +9842,7 @@
    {
     "type": "apres",
     "id": "helsinki-1975",
-    "texte": "Est et Ouest ont-ils coopéré pendant la guerre froide ?"
+    "texte": "À quoi a servi la conférence d’Helsinki ?"
    },
    {
     "type": "avant",
@@ -9898,7 +9898,7 @@
    {
     "type": "avant",
     "id": "afrique-1960",
-    "texte": "Quand la plupart des colonies d’Afrique sont-elles devenues des pays ?"
+    "texte": "Pourquoi 1960 est-elle une année à part en Afrique ?"
    },
    {
     "type": "apres",
@@ -9960,12 +9960,12 @@
    {
     "type": "avant",
     "id": "cochons-1961",
-    "texte": "Les États-Unis ont-ils essayé de renverser Castro ?"
+    "texte": "Que s’est-il passé dans la baie des Cochons ?"
    },
    {
     "type": "apres",
     "id": "droits-civiques-1964",
-    "texte": "Quand la ségrégation a-t-elle été interdite aux États-Unis ?"
+    "texte": "Que change la loi américaine de 1964 sur les droits civiques ?"
    }
   ],
   "sources": [
@@ -10021,7 +10021,7 @@
    {
     "type": "apres",
     "id": "iss-1998",
-    "texte": "Russes et Américains coopèrent-ils dans l’espace ?"
+    "texte": "Quel grand chantier commence en orbite en 1998 ?"
    }
   ],
   "sources": [
@@ -10070,7 +10070,7 @@
    {
     "type": "comprendre",
     "id": "droits-civiques-1964",
-    "texte": "Quand la ségrégation a-t-elle été interdite aux États-Unis ?"
+    "texte": "Que change la loi américaine de 1964 sur les droits civiques ?"
    },
    {
     "type": "apres",
@@ -10080,7 +10080,7 @@
    {
     "type": "apres",
     "id": "tet-1968",
-    "texte": "Quand l’Amérique a-t-elle douté de la guerre du Vietnam ?"
+    "texte": "Qu’est-ce que l’offensive du Têt ?"
    },
    {
     "type": "avant",
@@ -10141,7 +10141,7 @@
    {
     "type": "apres",
     "id": "tet-1968",
-    "texte": "Quand l’Amérique a-t-elle douté de la guerre du Vietnam ?"
+    "texte": "Qu’est-ce que l’offensive du Têt ?"
    }
   ],
   "sources": [
@@ -10221,7 +10221,7 @@
    {
     "type": "avant",
     "id": "vote-femmes-usa",
-    "texte": "Quand les Américaines ont-elles obtenu le droit de vote ?"
+    "texte": "Que change le 19e amendement américain ?"
    },
    {
     "type": "avant",
@@ -10607,7 +10607,7 @@
    {
     "type": "apres",
     "id": "liban-1975",
-    "texte": "Pourquoi le Liban a-t-il connu une si longue guerre civile ?"
+    "texte": "Pourquoi le Liban a-t-il connu la guerre civile ?"
    },
    {
     "type": "apres",
@@ -10663,7 +10663,7 @@
    {
     "type": "apres",
     "id": "chypre-1974",
-    "texte": "Quelle île de Méditerranée est encore divisée ?"
+    "texte": "Que s’est-il passé en Méditerranée orientale en juillet 1974 ?"
    },
    {
     "type": "apres",
@@ -10719,7 +10719,7 @@
    {
     "type": "avant",
     "id": "afrique-1960",
-    "texte": "Quand la plupart des colonies d’Afrique sont-elles devenues des pays ?"
+    "texte": "Pourquoi 1960 est-elle une année à part en Afrique ?"
    },
    {
     "type": "apres",
@@ -11024,7 +11024,7 @@
    {
     "type": "avant",
     "id": "tonkin-1964",
-    "texte": "Comment les États-Unis sont-ils entrés en guerre au Vietnam ?"
+    "texte": "Que s’est-il passé dans le golfe du Tonkin en 1964 ?"
    },
    {
     "type": "apres",
@@ -11085,7 +11085,7 @@
    {
     "type": "avant",
     "id": "zapata-1911",
-    "texte": "Qui défendait les paysans dans la révolution mexicaine ?"
+    "texte": "Qui était Emiliano Zapata ?"
    },
    {
     "type": "comprendre",
@@ -11148,22 +11148,22 @@
    {
     "type": "apres",
     "id": "essais-nucleaires-1998",
-    "texte": "Depuis quand l’Inde et le Pakistan se menacent-ils avec l’atome ?"
+    "texte": "Que se passe-t-il entre l’Inde et le Pakistan en 1998 ?"
    },
    {
     "type": "apres",
     "id": "coree-nord-2006",
-    "texte": "Pourquoi la Corée du Nord inquiète-t-elle depuis 2006 ?"
+    "texte": "Que s’est-il passé en Corée du Nord en octobre 2006 ?"
    },
    {
     "type": "apres",
     "id": "iran-nucleaire-2015",
-    "texte": "Qu’est-ce que l’accord sur le nucléaire iranien ?"
+    "texte": "Que prévoit l’accord conclu avec l’Iran en 2015 ?"
    },
    {
     "type": "apres",
     "id": "fni-1987",
-    "texte": "Les deux Grands ont-ils déjà détruit des armes nucléaires ?"
+    "texte": "Que prévoit le traité signé par Reagan et Gorbatchev en 1987 ?"
    },
    {
     "type": "avant",
@@ -11229,7 +11229,7 @@
    {
     "type": "apres",
     "id": "iss-1998",
-    "texte": "Russes et Américains coopèrent-ils dans l’espace ?"
+    "texte": "Quel grand chantier commence en orbite en 1998 ?"
    },
    {
     "type": "avant",
@@ -11239,17 +11239,17 @@
    {
     "type": "apres",
     "id": "lune-chine-2019",
-    "texte": "La Chine est-elle dans la course à la Lune ?"
+    "texte": "Quel exploit spatial la Chine a-t-elle réussi en 2019 ?"
    },
    {
     "type": "apres",
     "id": "lune-inde-2023",
-    "texte": "L’Inde est-elle une puissance spatiale ?"
+    "texte": "Quel exploit spatial l’Inde a-t-elle réussi en 2023 ?"
    },
    {
     "type": "apres",
     "id": "artemis-2026",
-    "texte": "Retourne-t-on sur la Lune ?"
+    "texte": "Qu’est-ce que la mission Artemis II ?"
    }
   ],
   "sources": [
@@ -11293,7 +11293,7 @@
    {
     "type": "avant",
     "id": "droits-civiques-1964",
-    "texte": "Quand la ségrégation a-t-elle été interdite aux États-Unis ?"
+    "texte": "Que change la loi américaine de 1964 sur les droits civiques ?"
    },
    {
     "type": "apres",
@@ -11358,7 +11358,7 @@
    {
     "type": "apres",
     "id": "rana-plaza-2013",
-    "texte": "Quel drame a montré l’envers de la mode bon marché ?"
+    "texte": "Que s’est-il passé au Rana Plaza en 2013 ?"
    },
    {
     "type": "apres",
@@ -11467,7 +11467,7 @@
    {
     "type": "avant",
     "id": "bretton-woods",
-    "texte": "Comment a-t-on reconstruit le système monétaire après la guerre ?"
+    "texte": "Qu’a-t-on décidé à Bretton Woods en 1944 ?"
    },
    {
     "type": "apres",
@@ -11594,12 +11594,12 @@
    {
     "type": "avant",
     "id": "vote-femmes-usa",
-    "texte": "Quand les Américaines ont-elles obtenu le droit de vote ?"
+    "texte": "Que change le 19e amendement américain ?"
    },
    {
     "type": "avant",
     "id": "pilule-1960",
-    "texte": "Quel médicament a changé la vie des femmes en 1960 ?"
+    "texte": "Quel médicament a marqué l’année 1960 ?"
    }
   ],
   "sources": [
@@ -11717,7 +11717,7 @@
    {
     "type": "apres",
     "id": "vendredi-saint-1998",
-    "texte": "Comment la paix est-elle revenue en Irlande du Nord ?"
+    "texte": "Qu’est-ce que l’accord du Vendredi saint ?"
    }
   ],
   "sources": [
@@ -11896,7 +11896,7 @@
    {
     "type": "apres",
     "id": "chili-1988",
-    "texte": "Un dictateur peut-il perdre un référendum ?"
+    "texte": "Qu’ont répondu les Chiliens au général Pinochet en 1988 ?"
    }
   ],
   "sources": [
@@ -11954,7 +11954,7 @@
    {
     "type": "avant",
     "id": "nixon-dollar",
-    "texte": "Quelle décision de Nixon a bouleversé la monnaie mondiale ?"
+    "texte": "Quelle décision Nixon annonce-t-il en août 1971 ?"
    }
   ],
   "sources": [
@@ -12059,12 +12059,12 @@
    {
     "type": "avant",
     "id": "vote-femmes-usa",
-    "texte": "Quand les Américaines ont-elles obtenu le droit de vote ?"
+    "texte": "Que change le 19e amendement américain ?"
    },
    {
     "type": "avant",
     "id": "pilule-1960",
-    "texte": "Quel médicament a changé la vie des femmes en 1960 ?"
+    "texte": "Quel médicament a marqué l’année 1960 ?"
    }
   ],
   "sources": [
@@ -12133,7 +12133,7 @@
    {
     "type": "avant",
     "id": "echange-1923",
-    "texte": "Pourquoi des villes grecques et turques ont-elles changé d’habitants ?"
+    "texte": "Que deviennent les minorités de Grèce et de Turquie en 1923 ?"
    },
    {
     "type": "avant",
@@ -12143,7 +12143,7 @@
    {
     "type": "apres",
     "id": "chypre-annan-2004",
-    "texte": "Pourquoi Chypre est-elle toujours coupée en deux ?"
+    "texte": "Qu’a donné le référendum de 2004 à Chypre ?"
    }
   ],
   "sources": [
@@ -12333,7 +12333,7 @@
    {
     "type": "avant",
     "id": "nixon-dollar",
-    "texte": "Quelle décision de Nixon a bouleversé la monnaie mondiale ?"
+    "texte": "Quelle décision Nixon annonce-t-il en août 1971 ?"
    }
   ],
   "sources": [
@@ -12399,7 +12399,7 @@
    {
     "type": "apres",
     "id": "beyrouth-2020",
-    "texte": "Que s’est-il passé dans le port de Beyrouth ?"
+    "texte": "Que s’est-il passé à Beyrouth le 4 août 2020 ?"
    },
    {
     "type": "avant",
@@ -12409,7 +12409,7 @@
    {
     "type": "apres",
     "id": "drakkar-1983",
-    "texte": "Pourquoi des soldats français sont-ils morts à Beyrouth ?"
+    "texte": "Que s’est-il passé à Beyrouth en octobre 1983 ?"
    }
   ],
   "sources": [
@@ -12527,7 +12527,7 @@
    {
     "type": "apres",
     "id": "espagne-1981",
-    "texte": "La démocratie espagnole a-t-elle failli s’arrêter en 1981 ?"
+    "texte": "Que s’est-il passé au Parlement espagnol en 1981 ?"
    },
    {
     "type": "avant",
@@ -12598,7 +12598,7 @@
    {
     "type": "apres",
     "id": "solidarnosc-1980",
-    "texte": "Quel mouvement a ébranlé le communisme en Pologne ?"
+    "texte": "Qu’est-ce que Solidarność ?"
    }
   ],
   "sources": [
@@ -12707,7 +12707,7 @@
    {
     "type": "avant",
     "id": "tet-1968",
-    "texte": "Quand l’Amérique a-t-elle douté de la guerre du Vietnam ?"
+    "texte": "Qu’est-ce que l’offensive du Têt ?"
    },
    {
     "type": "comprendre",
@@ -12775,7 +12775,7 @@
    {
     "type": "apres",
     "id": "cpi-1998",
-    "texte": "Qui juge les criminels de guerre aujourd’hui ?"
+    "texte": "Que crée le Statut de Rome en 1998 ?"
    }
   ],
   "sources": [
@@ -12843,7 +12843,7 @@
    {
     "type": "apres",
     "id": "argentine-1976",
-    "texte": "Qui étaient les « disparus » d’Argentine ?"
+    "texte": "Qui sont les Mères de la place de Mai ?"
    },
    {
     "type": "avant",
@@ -12899,12 +12899,12 @@
    {
     "type": "avant",
     "id": "statut-westminster",
-    "texte": "Quand le Canada et l’Australie sont-ils devenus vraiment souverains ?"
+    "texte": "Qu’est-ce que le Statut de Westminster ?"
    },
    {
     "type": "apres",
     "id": "barbade-2021",
-    "texte": "Un pays peut-il renvoyer la reine d’Angleterre ?"
+    "texte": "Qu’a changé la Barbade en novembre 2021 ?"
    },
    {
     "type": "apres",
@@ -13078,7 +13078,7 @@
    {
     "type": "apres",
     "id": "malouines-1982",
-    "texte": "Pourquoi le Royaume-Uni s’est-il battu dans l’Atlantique Sud ?"
+    "texte": "Qui s’est battu pour les îles Malouines ?"
    }
   ],
   "sources": [
@@ -13191,7 +13191,7 @@
    {
     "type": "apres",
     "id": "sadate-1981",
-    "texte": "Quel dirigeant arabe a payé de sa vie son rapprochement avec Israël ?"
+    "texte": "Quel président a été assassiné au Caire en 1981 ?"
    }
   ],
   "sources": [
@@ -13336,7 +13336,7 @@
    {
     "type": "comprendre",
     "id": "la-mecque-1979",
-    "texte": "Que s’est-il passé de grave à La Mecque en 1979 ?"
+    "texte": "Quel lieu saint a été occupé par des hommes armés en 1979 ?"
    },
    {
     "type": "apres",
@@ -13412,7 +13412,7 @@
    {
     "type": "apres",
     "id": "iran-nucleaire-2015",
-    "texte": "Qu’est-ce que l’accord sur le nucléaire iranien ?"
+    "texte": "Que prévoit l’accord conclu avec l’Iran en 2015 ?"
    }
   ],
   "sources": [
@@ -13642,7 +13642,7 @@
    {
     "type": "apres",
     "id": "guatemala-1996",
-    "texte": "Quelle longue guerre a frappé les Mayas ?"
+    "texte": "Comment s’est terminée la guerre civile du Guatemala ?"
    }
   ],
   "sources": [
@@ -13709,7 +13709,7 @@
    {
     "type": "avant",
     "id": "nicaragua-1979",
-    "texte": "Pourquoi Washington a-t-il financé des rebelles au Nicaragua ?"
+    "texte": "Qui étaient les « Contras » du Nicaragua ?"
    }
   ],
   "sources": [
@@ -13777,12 +13777,12 @@
    {
     "type": "avant",
     "id": "helsinki-1975",
-    "texte": "Est et Ouest ont-ils coopéré pendant la guerre froide ?"
+    "texte": "À quoi a servi la conférence d’Helsinki ?"
    },
    {
     "type": "apres",
     "id": "ceausescu-1989",
-    "texte": "Quelle chute de régime de 1989 a été sanglante en Europe ?"
+    "texte": "Comment s’est terminé le régime de Ceaușescu ?"
    }
   ],
   "sources": [
@@ -14076,7 +14076,7 @@
    {
     "type": "comprendre",
     "id": "putsch-alger-1961",
-    "texte": "Des militaires français se sont-ils rebellés contre de Gaulle ?"
+    "texte": "Que s’est-il passé à Alger en avril 1961 ?"
    }
   ],
   "sources": [
@@ -14178,12 +14178,12 @@
    {
     "type": "avant",
     "id": "liban-1975",
-    "texte": "Pourquoi le Liban a-t-il connu une si longue guerre civile ?"
+    "texte": "Pourquoi le Liban a-t-il connu la guerre civile ?"
    },
    {
     "type": "apres",
     "id": "drakkar-1983",
-    "texte": "Pourquoi des soldats français sont-ils morts à Beyrouth ?"
+    "texte": "Que s’est-il passé à Beyrouth en octobre 1983 ?"
    }
   ],
   "sources": [
@@ -14291,7 +14291,7 @@
    {
     "type": "avant",
     "id": "argentine-1976",
-    "texte": "Qui étaient les « disparus » d’Argentine ?"
+    "texte": "Qui sont les Mères de la place de Mai ?"
    }
   ],
   "sources": [
@@ -14471,7 +14471,7 @@
    {
     "type": "apres",
     "id": "barbade-2021",
-    "texte": "Un pays peut-il renvoyer la reine d’Angleterre ?"
+    "texte": "Qu’a changé la Barbade en novembre 2021 ?"
    }
   ],
   "sources": [
@@ -14522,7 +14522,7 @@
    {
     "type": "avant",
     "id": "liban-1975",
-    "texte": "Pourquoi le Liban a-t-il connu une si longue guerre civile ?"
+    "texte": "Pourquoi le Liban a-t-il connu la guerre civile ?"
    },
    {
     "type": "avant",
@@ -14642,7 +14642,7 @@
    {
     "type": "comprendre",
     "id": "bhopal-1984",
-    "texte": "Quelle est la pire catastrophe industrielle du siècle ?"
+    "texte": "Que s’est-il passé à Bhopal en 1984 ?"
    },
    {
     "type": "avant",
@@ -14719,7 +14719,7 @@
    {
     "type": "apres",
     "id": "rana-plaza-2013",
-    "texte": "Quel drame a montré l’envers de la mode bon marché ?"
+    "texte": "Que s’est-il passé au Rana Plaza en 2013 ?"
    }
   ],
   "sources": [
@@ -14843,12 +14843,12 @@
    {
     "type": "avant",
     "id": "afghanistan-1979",
-    "texte": "Pourquoi a-t-on parlé d’un « Vietnam soviétique » ?"
+    "texte": "Comment l’Afghanistan a-t-il basculé dans la guerre en 1979 ?"
    },
    {
     "type": "apres",
     "id": "fni-1987",
-    "texte": "Les deux Grands ont-ils déjà détruit des armes nucléaires ?"
+    "texte": "Que prévoit le traité signé par Reagan et Gorbatchev en 1987 ?"
    },
    {
     "type": "apres",
@@ -14985,7 +14985,7 @@
    {
     "type": "avant",
     "id": "bhopal-1984",
-    "texte": "Quelle est la pire catastrophe industrielle du siècle ?"
+    "texte": "Que s’est-il passé à Bhopal en 1984 ?"
    }
   ],
   "sources": [
@@ -15043,7 +15043,7 @@
    {
     "type": "apres",
     "id": "coree-sud-1987",
-    "texte": "Quand la Corée du Sud est-elle devenue une démocratie ?"
+    "texte": "Pourquoi les Sud-Coréens ont-ils manifesté en 1987 ?"
    }
   ],
   "sources": [
@@ -15417,7 +15417,7 @@
    {
     "type": "apres",
     "id": "rio-1992",
-    "texte": "D’où viennent les conférences COP sur le climat ?"
+    "texte": "De quoi a-t-on discuté au sommet de Rio en 1992 ?"
    },
    {
     "type": "apres",
@@ -15780,7 +15780,7 @@
    {
     "type": "comprendre",
     "id": "ceausescu-1989",
-    "texte": "Quelle chute de régime de 1989 a été sanglante en Europe ?"
+    "texte": "Comment s’est terminé le régime de Ceaușescu ?"
    },
    {
     "type": "apres",
@@ -15790,7 +15790,7 @@
    {
     "type": "avant",
     "id": "solidarnosc-1980",
-    "texte": "Quel mouvement a ébranlé le communisme en Pologne ?"
+    "texte": "Qu’est-ce que Solidarność ?"
    },
    {
     "type": "apres",
@@ -15856,7 +15856,7 @@
    {
     "type": "avant",
     "id": "solidarnosc-1980",
-    "texte": "Quel mouvement a ébranlé le communisme en Pologne ?"
+    "texte": "Qu’est-ce que Solidarność ?"
    },
    {
     "type": "comprendre",
@@ -15973,12 +15973,12 @@
    {
     "type": "avant",
     "id": "canal-panama-1977",
-    "texte": "À qui appartient le canal de Panama ?"
+    "texte": "Que prévoient les traités de 1977 sur le canal de Panama ?"
    },
    {
     "type": "apres",
     "id": "maduro-2026",
-    "texte": "Que s’est-il passé au Venezuela en janvier 2026 ?"
+    "texte": "Quel président les États-Unis ont-ils capturé en 2026 ?"
    },
    {
     "type": "avant",
@@ -16133,7 +16133,7 @@
    {
     "type": "apres",
     "id": "maastricht-1992",
-    "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
+    "texte": "Que change le traité de Maastricht ?"
    },
    {
     "type": "apres",
@@ -16334,7 +16334,7 @@
    {
     "type": "avant",
     "id": "revolution-russe",
-    "texte": "Comment le communisme est-il arrivé au pouvoir en Russie ?"
+    "texte": "Que s’est-il passé en Russie à l’automne 1917 ?"
    },
    {
     "type": "apres",
@@ -16344,7 +16344,7 @@
    {
     "type": "apres",
     "id": "haut-karabakh-2020",
-    "texte": "Pourquoi les Arméniens ont-ils fui le Haut-Karabakh ?"
+    "texte": "Qui se bat pour le Haut-Karabakh ?"
    }
   ],
   "sources": [
@@ -16525,7 +16525,7 @@
    {
     "type": "avant",
     "id": "rome-1957",
-    "texte": "Comment est né le marché commun ?"
+    "texte": "Que signe-t-on à Rome en 1957 ?"
    },
    {
     "type": "apres",
@@ -16550,7 +16550,7 @@
    {
     "type": "apres",
     "id": "barcelone-1995",
-    "texte": "L’Europe a-t-elle un projet commun avec la rive sud de la Méditerranée ?"
+    "texte": "Qu’a-t-on lancé à Barcelone en 1995 ?"
    },
    {
     "type": "apres",
@@ -16650,7 +16650,7 @@
    {
     "type": "apres",
     "id": "guatemala-1996",
-    "texte": "Quelle longue guerre a frappé les Mayas ?"
+    "texte": "Comment s’est terminée la guerre civile du Guatemala ?"
    },
    {
     "type": "apres",
@@ -16706,12 +16706,12 @@
    {
     "type": "apres",
     "id": "marrakech-1994",
-    "texte": "Qui fixe les règles du commerce mondial ?"
+    "texte": "Que crée-t-on à Marrakech en 1994 ?"
    },
    {
     "type": "apres",
     "id": "droits-douane-2025",
-    "texte": "Pourquoi parle-t-on de guerre commerciale depuis 2025 ?"
+    "texte": "Qu’a annoncé Donald Trump le 2 avril 2025 ?"
    }
   ],
   "sources": [
@@ -16821,7 +16821,7 @@
    {
     "type": "avant",
     "id": "apartheid-1948",
-    "texte": "Comment l’Afrique du Sud a-t-elle organisé la ségrégation ?"
+    "texte": "D’où vient l’apartheid ?"
    },
    {
     "type": "comprendre",
@@ -16893,12 +16893,12 @@
    {
     "type": "avant",
     "id": "embargo-petrolier",
-    "texte": "Quelle guerre a eu des effets sur le pétrole mondial ?"
+    "texte": "Pourquoi le pétrole a-t-il soudain manqué en 1973 ?"
    },
    {
     "type": "apres",
     "id": "rabin-1995",
-    "texte": "Pourquoi le processus de paix israélo-palestinien a-t-il perdu l’un de ses artisans ?"
+    "texte": "Comment est mort Yitzhak Rabin ?"
    },
    {
     "type": "avant",
@@ -16923,7 +16923,7 @@
    {
     "type": "apres",
     "id": "barcelone-1995",
-    "texte": "L’Europe a-t-elle un projet commun avec la rive sud de la Méditerranée ?"
+    "texte": "Qu’a-t-on lancé à Barcelone en 1995 ?"
    }
   ],
   "sources": [
@@ -17145,7 +17145,7 @@
    {
     "type": "apres",
     "id": "cpi-1998",
-    "texte": "Qui juge les criminels de guerre aujourd’hui ?"
+    "texte": "Que crée le Statut de Rome en 1998 ?"
    },
    {
     "type": "avant",
@@ -17323,12 +17323,12 @@
    {
     "type": "avant",
     "id": "zapata-1911",
-    "texte": "Qui défendait les paysans dans la révolution mexicaine ?"
+    "texte": "Qui était Emiliano Zapata ?"
    },
    {
     "type": "avant",
     "id": "alena-1992",
-    "texte": "L’Amérique du Nord a-t-elle un marché commun ?"
+    "texte": "Qu’est-ce que l’ALENA ?"
    }
   ],
   "sources": [
@@ -17379,7 +17379,7 @@
    {
     "type": "avant",
     "id": "bretton-woods",
-    "texte": "Comment a-t-on reconstruit le système monétaire après la guerre ?"
+    "texte": "Qu’a-t-on décidé à Bretton Woods en 1944 ?"
    },
    {
     "type": "apres",
@@ -17389,12 +17389,12 @@
    {
     "type": "apres",
     "id": "droits-douane-2025",
-    "texte": "Pourquoi parle-t-on de guerre commerciale depuis 2025 ?"
+    "texte": "Qu’a annoncé Donald Trump le 2 avril 2025 ?"
    },
    {
     "type": "avant",
     "id": "alena-1992",
-    "texte": "L’Amérique du Nord a-t-elle un marché commun ?"
+    "texte": "Qu’est-ce que l’ALENA ?"
    }
   ],
   "sources": [
@@ -17506,7 +17506,7 @@
    {
     "type": "apres",
     "id": "cpi-1998",
-    "texte": "Qui juge les criminels de guerre aujourd’hui ?"
+    "texte": "Que crée le Statut de Rome en 1998 ?"
    },
    {
     "type": "apres",
@@ -17688,7 +17688,7 @@
    {
     "type": "avant",
     "id": "maastricht-1992",
-    "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
+    "texte": "Que change le traité de Maastricht ?"
    },
    {
     "type": "apres",
@@ -17749,7 +17749,7 @@
    {
     "type": "avant",
     "id": "afghanistan-1979",
-    "texte": "Pourquoi a-t-on parlé d’un « Vietnam soviétique » ?"
+    "texte": "Comment l’Afghanistan a-t-il basculé dans la guerre en 1979 ?"
    },
    {
     "type": "apres",
@@ -17830,7 +17830,7 @@
    {
     "type": "avant",
     "id": "nicaragua-1979",
-    "texte": "Pourquoi Washington a-t-il financé des rebelles au Nicaragua ?"
+    "texte": "Qui étaient les « Contras » du Nicaragua ?"
    }
   ],
   "sources": [
@@ -17891,7 +17891,7 @@
    {
     "type": "avant",
     "id": "rio-1992",
-    "texte": "D’où viennent les conférences COP sur le climat ?"
+    "texte": "De quoi a-t-on discuté au sommet de Rio en 1992 ?"
    }
   ],
   "sources": [
@@ -17948,7 +17948,7 @@
    {
     "type": "apres",
     "id": "xi-2018",
-    "texte": "Comment Xi Jinping peut-il rester président ?"
+    "texte": "Qu’a changé la Chine dans sa Constitution en 2018 ?"
    }
   ],
   "sources": [
@@ -18022,7 +18022,7 @@
    {
     "type": "apres",
     "id": "coree-nord-2006",
-    "texte": "Pourquoi la Corée du Nord inquiète-t-elle depuis 2006 ?"
+    "texte": "Que s’est-il passé en Corée du Nord en octobre 2006 ?"
    },
    {
     "type": "avant",
@@ -18159,7 +18159,7 @@
    {
     "type": "apres",
     "id": "maduro-2026",
-    "texte": "Que s’est-il passé au Venezuela en janvier 2026 ?"
+    "texte": "Quel président les États-Unis ont-ils capturé en 2026 ?"
    },
    {
     "type": "apres",
@@ -18221,7 +18221,7 @@
    {
     "type": "avant",
     "id": "nuremberg-1945",
-    "texte": "Les dirigeants nazis ont-ils été jugés ?"
+    "texte": "Qu’est-ce que le procès de Nuremberg ?"
    },
    {
     "type": "apres",
@@ -18310,7 +18310,7 @@
    {
     "type": "apres",
     "id": "artemis-2026",
-    "texte": "Retourne-t-on sur la Lune ?"
+    "texte": "Qu’est-ce que la mission Artemis II ?"
    },
    {
     "type": "avant",
@@ -18447,12 +18447,12 @@
    {
     "type": "apres",
     "id": "droits-douane-2025",
-    "texte": "Pourquoi parle-t-on de guerre commerciale depuis 2025 ?"
+    "texte": "Qu’a annoncé Donald Trump le 2 avril 2025 ?"
    },
    {
     "type": "avant",
     "id": "marrakech-1994",
-    "texte": "Qui fixe les règles du commerce mondial ?"
+    "texte": "Que crée-t-on à Marrakech en 1994 ?"
    }
   ],
   "sources": [
@@ -18584,7 +18584,7 @@
    {
     "type": "apres",
     "id": "villepin-2003",
-    "texte": "La France a-t-elle suivi les États-Unis en 2003 ?"
+    "texte": "Que dit la France devant l’ONU en février 2003 ?"
    },
    {
     "type": "apres",
@@ -18702,7 +18702,7 @@
    {
     "type": "avant",
     "id": "maastricht-1992",
-    "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
+    "texte": "Que change le traité de Maastricht ?"
    },
    {
     "type": "apres",
@@ -18752,7 +18752,7 @@
    {
     "type": "avant",
     "id": "indonesie-1965",
-    "texte": "Quel massacre de la guerre froide est resté peu connu ?"
+    "texte": "Quel massacre de masse en Indonésie est resté peu connu ?"
    },
    {
     "type": "apres",
@@ -18818,7 +18818,7 @@
    {
     "type": "comprendre",
     "id": "villepin-2003",
-    "texte": "La France a-t-elle suivi les États-Unis en 2003 ?"
+    "texte": "Que dit la France devant l’ONU en février 2003 ?"
    },
    {
     "type": "apres",
@@ -18950,7 +18950,7 @@
    {
     "type": "avant",
     "id": "cpi-1998",
-    "texte": "Qui juge les criminels de guerre aujourd’hui ?"
+    "texte": "Que crée le Statut de Rome en 1998 ?"
    },
    {
     "type": "apres",
@@ -19114,17 +19114,17 @@
    {
     "type": "avant",
     "id": "maastricht-1992",
-    "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
+    "texte": "Que change le traité de Maastricht ?"
    },
    {
     "type": "comprendre",
     "id": "chypre-annan-2004",
-    "texte": "Pourquoi Chypre est-elle toujours coupée en deux ?"
+    "texte": "Qu’a donné le référendum de 2004 à Chypre ?"
    },
    {
     "type": "apres",
     "id": "otan-suede",
-    "texte": "Quel pays longtemps neutre a rejoint l’OTAN ?"
+    "texte": "Quel pays a rejoint l’OTAN en 2024 ?"
    },
    {
     "type": "apres",
@@ -19134,7 +19134,7 @@
    {
     "type": "avant",
     "id": "chypre-1974",
-    "texte": "Quelle île de Méditerranée est encore divisée ?"
+    "texte": "Que s’est-il passé en Méditerranée orientale en juillet 1974 ?"
    }
   ],
   "sources": [
@@ -19185,7 +19185,7 @@
    {
     "type": "avant",
     "id": "rio-1992",
-    "texte": "D’où viennent les conférences COP sur le climat ?"
+    "texte": "De quoi a-t-on discuté au sommet de Rio en 1992 ?"
    },
    {
     "type": "apres",
@@ -19301,7 +19301,7 @@
    {
     "type": "avant",
     "id": "chypre-1974",
-    "texte": "Quelle île de Méditerranée est encore divisée ?"
+    "texte": "Que s’est-il passé en Méditerranée orientale en juillet 1974 ?"
    },
    {
     "type": "comprendre",
@@ -19377,12 +19377,12 @@
    {
     "type": "avant",
     "id": "lockerbie-1988",
-    "texte": "Quel régime arabe a été accusé d’un attentat en Écosse ?"
+    "texte": "Qui était derrière l’attentat de Lockerbie ?"
    },
    {
     "type": "avant",
     "id": "villepin-2003",
-    "texte": "La France a-t-elle suivi les États-Unis en 2003 ?"
+    "texte": "Que dit la France devant l’ONU en février 2003 ?"
    }
   ],
   "sources": [
@@ -19434,12 +19434,12 @@
    {
     "type": "avant",
     "id": "liban-1975",
-    "texte": "Pourquoi le Liban a-t-il connu une si longue guerre civile ?"
+    "texte": "Pourquoi le Liban a-t-il connu la guerre civile ?"
    },
    {
     "type": "apres",
     "id": "beyrouth-2020",
-    "texte": "Que s’est-il passé dans le port de Beyrouth ?"
+    "texte": "Que s’est-il passé à Beyrouth le 4 août 2020 ?"
    }
   ],
   "sources": [
@@ -19615,7 +19615,7 @@
    {
     "type": "avant",
     "id": "maastricht-1992",
-    "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
+    "texte": "Que change le traité de Maastricht ?"
    },
    {
     "type": "avant",
@@ -19625,7 +19625,7 @@
    {
     "type": "avant",
     "id": "chypre-annan-2004",
-    "texte": "Pourquoi Chypre est-elle toujours coupée en deux ?"
+    "texte": "Qu’a donné le référendum de 2004 à Chypre ?"
    }
   ],
   "sources": [
@@ -19798,7 +19798,7 @@
    {
     "type": "avant",
     "id": "essais-nucleaires-1998",
-    "texte": "Depuis quand l’Inde et le Pakistan se menacent-ils avec l’atome ?"
+    "texte": "Que se passe-t-il entre l’Inde et le Pakistan en 1998 ?"
    }
   ],
   "sources": [
@@ -20016,7 +20016,7 @@
    {
     "type": "avant",
     "id": "droits-civiques-1964",
-    "texte": "Quand la ségrégation a-t-elle été interdite aux États-Unis ?"
+    "texte": "Que change la loi américaine de 1964 sur les droits civiques ?"
    },
    {
     "type": "comprendre",
@@ -20089,7 +20089,7 @@
    {
     "type": "comprendre",
     "id": "harkis-1962",
-    "texte": "Qui la France a-t-elle abandonné en Algérie en 1962 ?"
+    "texte": "Qui étaient les harkis ?"
    },
    {
     "type": "apres",
@@ -20384,7 +20384,7 @@
    {
     "type": "apres",
     "id": "kurdi-2015",
-    "texte": "Quelle photo a montré au monde le drame des réfugiés ?"
+    "texte": "Quelle photo a bouleversé le monde en 2015 ?"
    },
    {
     "type": "apres",
@@ -20452,7 +20452,7 @@
    {
     "type": "avant",
     "id": "sadate-1981",
-    "texte": "Quel dirigeant arabe a payé de sa vie son rapprochement avec Israël ?"
+    "texte": "Quel président a été assassiné au Caire en 1981 ?"
    },
    {
     "type": "comprendre",
@@ -20530,7 +20530,7 @@
    {
     "type": "apres",
     "id": "mali-2013",
-    "texte": "Pourquoi l’armée française est-elle allée au Sahel ?"
+    "texte": "Quelle armée étrangère est intervenue au Mali en 2013 ?"
    },
    {
     "type": "comprendre",
@@ -20540,7 +20540,7 @@
    {
     "type": "avant",
     "id": "lockerbie-1988",
-    "texte": "Quel régime arabe a été accusé d’un attentat en Écosse ?"
+    "texte": "Qui était derrière l’attentat de Lockerbie ?"
    },
    {
     "type": "apres",
@@ -20857,7 +20857,7 @@
    {
     "type": "avant",
     "id": "bhopal-1984",
-    "texte": "Quelle est la pire catastrophe industrielle du siècle ?"
+    "texte": "Que s’est-il passé à Bhopal en 1984 ?"
    }
   ],
   "sources": [
@@ -20914,7 +20914,7 @@
    {
     "type": "apres",
     "id": "kurdi-2015",
-    "texte": "Quelle photo a montré au monde le drame des réfugiés ?"
+    "texte": "Quelle photo a bouleversé le monde en 2015 ?"
    },
    {
     "type": "avant",
@@ -20924,7 +20924,7 @@
    {
     "type": "avant",
     "id": "barcelone-1995",
-    "texte": "L’Europe a-t-elle un projet commun avec la rive sud de la Méditerranée ?"
+    "texte": "Qu’a-t-on lancé à Barcelone en 1995 ?"
    }
   ],
   "sources": [
@@ -21424,7 +21424,7 @@
    {
     "type": "avant",
     "id": "rio-1992",
-    "texte": "D’où viennent les conférences COP sur le climat ?"
+    "texte": "De quoi a-t-on discuté au sommet de Rio en 1992 ?"
    }
   ],
   "sources": [
@@ -21666,7 +21666,7 @@
    {
     "type": "comprendre",
     "id": "kurdi-2015",
-    "texte": "Quelle photo a montré au monde le drame des réfugiés ?"
+    "texte": "Quelle photo a bouleversé le monde en 2015 ?"
    },
    {
     "type": "avant",
@@ -21860,12 +21860,12 @@
    {
     "type": "avant",
     "id": "maastricht-1992",
-    "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
+    "texte": "Que change le traité de Maastricht ?"
    },
    {
     "type": "avant",
     "id": "vendredi-saint-1998",
-    "texte": "Comment la paix est-elle revenue en Irlande du Nord ?"
+    "texte": "Qu’est-ce que l’accord du Vendredi saint ?"
    }
   ],
   "sources": [
@@ -22029,7 +22029,7 @@
    {
     "type": "avant",
     "id": "quebec-1995",
-    "texte": "Le Québec a-t-il failli devenir un pays ?"
+    "texte": "Le Québec a-t-il voté pour son indépendance ?"
    }
   ],
   "sources": [
@@ -22140,7 +22140,7 @@
    {
     "type": "avant",
     "id": "chine-1949",
-    "texte": "Quand la Chine est-elle devenue communiste ?"
+    "texte": "Que s’est-il passé à Pékin le 1er octobre 1949 ?"
    },
    {
     "type": "avant",
@@ -22201,7 +22201,7 @@
    {
     "type": "avant",
     "id": "quebec-1995",
-    "texte": "Le Québec a-t-il failli devenir un pays ?"
+    "texte": "Le Québec a-t-il voté pour son indépendance ?"
    }
   ],
   "sources": [
@@ -22376,12 +22376,12 @@
    {
     "type": "apres",
     "id": "lune-inde-2023",
-    "texte": "L’Inde est-elle une puissance spatiale ?"
+    "texte": "Quel exploit spatial l’Inde a-t-elle réussi en 2023 ?"
    },
    {
     "type": "apres",
     "id": "artemis-2026",
-    "texte": "Retourne-t-on sur la Lune ?"
+    "texte": "Qu’est-ce que la mission Artemis II ?"
    }
   ],
   "sources": [
@@ -22432,7 +22432,7 @@
    {
     "type": "avant",
     "id": "liban-1975",
-    "texte": "Pourquoi le Liban a-t-il connu une si longue guerre civile ?"
+    "texte": "Pourquoi le Liban a-t-il connu la guerre civile ?"
    },
    {
     "type": "avant",
@@ -22615,7 +22615,7 @@
    {
     "type": "avant",
     "id": "droits-civiques-1964",
-    "texte": "Quand la ségrégation a-t-elle été interdite aux États-Unis ?"
+    "texte": "Que change la loi américaine de 1964 sur les droits civiques ?"
    },
    {
     "type": "avant",
@@ -22677,7 +22677,7 @@
    {
     "type": "comprendre",
     "id": "vaccin-arn",
-    "texte": "Comment a-t-on eu un vaccin si vite contre le Covid ?"
+    "texte": "Quelle découverte a reçu le Nobel de médecine 2023 ?"
    },
    {
     "type": "avant",
@@ -22787,7 +22787,7 @@
    {
     "type": "avant",
     "id": "afghanistan-1979",
-    "texte": "Pourquoi a-t-on parlé d’un « Vietnam soviétique » ?"
+    "texte": "Comment l’Afghanistan a-t-il basculé dans la guerre en 1979 ?"
    },
    {
     "type": "avant",
@@ -22909,7 +22909,7 @@
    {
     "type": "apres",
     "id": "droits-douane-2025",
-    "texte": "Pourquoi parle-t-on de guerre commerciale depuis 2025 ?"
+    "texte": "Qu’a annoncé Donald Trump le 2 avril 2025 ?"
    },
    {
     "type": "apres",
@@ -23021,7 +23021,7 @@
    {
     "type": "avant",
     "id": "statut-westminster",
-    "texte": "Quand le Canada et l’Australie sont-ils devenus vraiment souverains ?"
+    "texte": "Qu’est-ce que le Statut de Westminster ?"
    },
    {
     "type": "avant",
@@ -23148,7 +23148,7 @@
    {
     "type": "apres",
     "id": "otan-suede",
-    "texte": "Quel pays longtemps neutre a rejoint l’OTAN ?"
+    "texte": "Quel pays a rejoint l’OTAN en 2024 ?"
    },
    {
     "type": "avant",
@@ -23288,7 +23288,7 @@
    {
     "type": "avant",
     "id": "enfant-unique",
-    "texte": "Combien d’enfants les Chinois avaient-ils le droit d’avoir ?"
+    "texte": "Comment la Chine a-t-elle voulu freiner sa population ?"
    }
   ],
   "sources": [
@@ -23345,12 +23345,12 @@
    {
     "type": "apres",
     "id": "gaza-treve-2025",
-    "texte": "Comment les otages du 7 octobre ont-ils été libérés ?"
+    "texte": "Que prévoit la trêve d’octobre 2025 à Gaza ?"
    },
    {
     "type": "avant",
     "id": "rabin-1995",
-    "texte": "Pourquoi le processus de paix israélo-palestinien a-t-il perdu l’un de ses artisans ?"
+    "texte": "Comment est mort Yitzhak Rabin ?"
    },
    {
     "type": "avant",
@@ -23469,7 +23469,7 @@
    {
     "type": "avant",
     "id": "mali-2013",
-    "texte": "Pourquoi l’armée française est-elle allée au Sahel ?"
+    "texte": "Quelle armée étrangère est intervenue au Mali en 2013 ?"
    },
    {
     "type": "avant",
@@ -23518,7 +23518,7 @@
    {
     "type": "avant",
     "id": "lune-chine-2019",
-    "texte": "La Chine est-elle dans la course à la Lune ?"
+    "texte": "Quel exploit spatial la Chine a-t-elle réussi en 2019 ?"
    },
    {
     "type": "avant",
@@ -23583,7 +23583,7 @@
    {
     "type": "avant",
     "id": "bretton-woods",
-    "texte": "Comment a-t-on reconstruit le système monétaire après la guerre ?"
+    "texte": "Qu’a-t-on décidé à Bretton Woods en 1944 ?"
    },
    {
     "type": "avant",
@@ -23752,7 +23752,7 @@
    {
     "type": "avant",
     "id": "coree-sud-1987",
-    "texte": "Quand la Corée du Sud est-elle devenue une démocratie ?"
+    "texte": "Pourquoi les Sud-Coréens ont-ils manifesté en 1987 ?"
    }
   ],
   "sources": [
@@ -23815,7 +23815,7 @@
    {
     "type": "comprendre",
     "id": "essais-nucleaires-1998",
-    "texte": "Depuis quand l’enjeu est-il aussi nucléaire ?"
+    "texte": "Pourquoi ce conflit inquiète-t-il davantage depuis 1998 ?"
    },
    {
     "type": "avant",
@@ -23934,7 +23934,7 @@
    {
     "type": "comprendre",
     "id": "gaza-treve-2025",
-    "texte": "Comment les otages du 7 octobre ont-ils été libérés ?"
+    "texte": "Que prévoit la trêve d’octobre 2025 à Gaza ?"
    }
   ],
   "sources": [
@@ -24049,7 +24049,7 @@
    {
     "type": "avant",
     "id": "nepal-2001",
-    "texte": "Quel drame a frappé une famille royale en 2001 ?"
+    "texte": "Que s’est-il passé au palais royal du Népal en 2001 ?"
    },
    {
     "type": "avant",
@@ -24105,7 +24105,7 @@
    {
     "type": "avant",
     "id": "alena-1992",
-    "texte": "L’Amérique du Nord a-t-elle un marché commun ?"
+    "texte": "Qu’est-ce que l’ALENA ?"
    },
    {
     "type": "avant",
@@ -24115,7 +24115,7 @@
    {
     "type": "avant",
     "id": "marrakech-1994",
-    "texte": "Qui fixe les règles du commerce mondial ?"
+    "texte": "Que crée-t-on à Marrakech en 1994 ?"
    },
    {
     "type": "avant",
@@ -24176,7 +24176,7 @@
    {
     "type": "avant",
     "id": "iran-nucleaire-2015",
-    "texte": "Qu’est-ce que l’accord sur le nucléaire iranien ?"
+    "texte": "Que prévoit l’accord conclu avec l’Iran en 2015 ?"
    },
    {
     "type": "avant",
@@ -24308,12 +24308,12 @@
    {
     "type": "avant",
     "id": "lune-chine-2019",
-    "texte": "La Chine est-elle dans la course à la Lune ?"
+    "texte": "Quel exploit spatial la Chine a-t-elle réussi en 2019 ?"
    },
    {
     "type": "avant",
     "id": "iss-1998",
-    "texte": "Russes et Américains coopèrent-ils dans l’espace ?"
+    "texte": "Quel grand chantier commence en orbite en 1998 ?"
    }
   ],
   "sources": [
