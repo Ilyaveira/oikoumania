@@ -1,5 +1,138 @@
 [
  {
+  "id": "federation-1901",
+  "annee": 1901,
+  "periode": "1901-1918",
+  "theme": "independances",
+  "zone": "oceanie",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que deviennent les colonies britanniques d’Australie le 1er janvier 1901 ?",
+  "choix": [
+   "Un seul État fédéral",
+   "Une république",
+   "Des départements français",
+   "Six pays indépendants"
+  ],
+  "contexte": "Les colonies avaient grandi séparément, avec peu de relations entre elles. Leurs habitants approuvent une Constitution commune par référendum. Le nouveau pays reste lié à la couronne britannique, et chaque État garde beaucoup de pouvoirs.",
+  "carte": {
+   "pays": [
+    "AUS"
+   ],
+   "lieux": [
+    [
+     151.21,
+     -33.87,
+     "Sydney"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "australie-blanche-1901",
+    "texte": "La même année, comment le nouveau pays choisit-il ses immigrés ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "union-sud-africaine-1910",
+    "texte": "En Afrique australe, que deviennent quatre colonies quelques années plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "australie-vote-1902",
+    "texte": "L’année suivante, qui reste à l’écart de la nouvelle démocratie ?"
+   },
+   {
+    "type": "apres",
+    "id": "nz-dominion-1907",
+    "texte": "Six ans plus tard, quel chemin prend la Nouvelle-Zélande voisine ?"
+   },
+   {
+    "type": "apres",
+    "id": "canberra-1913",
+    "texte": "Douze ans plus tard, pourquoi faut-il bâtir une nouvelle ville ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Australie : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Australie_histoire/187019",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Histoire de l'Australie",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_l'Australie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "australie-blanche-1901",
+  "annee": 1901,
+  "periode": "1901-1918",
+  "theme": "droits",
+  "zone": "oceanie",
+  "niveau": 3,
+  "question": "Que peut exiger l’Australie des candidats à l’immigration à partir de 1901, pour écarter les non-Européens ?",
+  "choix": [
+   "Une dictée dans une langue européenne",
+   "Un certificat de baptême",
+   "Dix ans de service militaire",
+   "L’achat d’une ferme"
+  ],
+  "contexte": "Les personnes à écarter devaient écrire une cinquantaine de mots dans une langue choisie parmi les langues européennes. La loi ne parlait donc pas de couleur de peau, mais tel était bien son but. On appelle cette politique « l’Australie blanche ».",
+  "carte": {
+   "pays": [
+    "AUS"
+   ],
+   "lieux": [
+    [
+     144.96,
+     -37.81,
+     "Melbourne"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "federation-1901",
+    "texte": "Dans quel pays tout neuf cette loi est-elle votée ?"
+   },
+   {
+    "type": "apres",
+    "id": "australie-1973",
+    "texte": "Que devient cette politique au début des années 1970 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "quotas-1924",
+    "texte": "Aux États-Unis, quelle autre méthode trie les immigrés ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Australie : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Australie_histoire/187019",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Politique de l'Australie blanche",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Politique_de_l'Australie_blanche",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "australie-vote-1902",
   "annee": 1902,
   "periode": "1901-1918",
@@ -44,6 +177,16 @@
     "type": "apres",
     "id": "vote-femmes-uk-1918",
     "texte": "Quand les femmes votent-elles à Londres ?"
+   },
+   {
+    "type": "avant",
+    "id": "federation-1901",
+    "texte": "Que venait de devenir l’Australie un an plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "deuil-1938",
+    "texte": "Trente-six ans plus tard, comment les Aborigènes protestent-ils ?"
    }
   ],
   "sources": [
@@ -827,6 +970,72 @@
   ]
  },
  {
+  "id": "nz-dominion-1907",
+  "annee": 1907,
+  "periode": "1901-1918",
+  "theme": "independances",
+  "zone": "oceanie",
+  "niveau": 3,
+  "question": "Quel statut la Nouvelle-Zélande obtient-elle en 1907 ?",
+  "choix": [
+   "Dominion, un pays autonome dans l’Empire britannique",
+   "État de la fédération australienne",
+   "Protectorat allemand",
+   "République indépendante"
+  ],
+  "contexte": "Sa voisine l’Australie est devenue un pays fédéral six ans plus tôt, sans elle. La Nouvelle-Zélande se gouverne, mais reste liée à Londres. Ses soldats partent se battre en Europe dès la Première Guerre mondiale.",
+  "carte": {
+   "pays": [
+    "NZL"
+   ],
+   "lieux": [
+    [
+     174.78,
+     -41.29,
+     "Wellington"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "federation-1901",
+    "texte": "Qu’avaient fait les colonies voisines d’Australie six ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "gallipoli-1915",
+    "texte": "Huit ans plus tard, où ce jeune pays envoie-t-il ses soldats ?"
+   },
+   {
+    "type": "apres",
+    "id": "statut-westminster",
+    "texte": "Vingt-quatre ans plus tard, que gagnent ces pays autonomes ?"
+   },
+   {
+    "type": "apres",
+    "id": "waitangi-1975",
+    "texte": "Bien plus tard, que réclament les Maoris à cet État ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Nouvelle-Zélande en anglais New Zealand",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/pays/Nouvelle-Z%C3%A9lande/135680",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "New Zealand profile, Timeline",
+    "editeur": "BBC News",
+    "url": "https://www.bbc.co.uk/news/world-asia-pacific-15370160",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "congo-1908",
   "annee": 1908,
   "periode": "1901-1918",
@@ -1124,6 +1333,11 @@
     "type": "apres",
     "id": "anc-1912",
     "texte": "Comment réagissent des Noirs exclus de ce nouveau pays ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "federation-1901",
+    "texte": "En Australie, comment d’autres colonies britanniques s’étaient-elles organisées ?"
    },
    {
     "type": "apres",
@@ -1944,6 +2158,77 @@
   ]
  },
  {
+  "id": "canberra-1913",
+  "annee": 1913,
+  "periode": "1901-1918",
+  "theme": "regimes",
+  "zone": "oceanie",
+  "niveau": 2,
+  "question": "Pourquoi l’Australie choisit-elle de bâtir une capitale toute neuve, Canberra, à partir de 1913 ?",
+  "choix": [
+   "Pour départager Sydney et Melbourne, deux villes rivales",
+   "Pour fuir une épidémie",
+   "Pour exploiter une mine d’or",
+   "Pour remplacer Sydney, détruite par un incendie"
+  ],
+  "contexte": "Les deux plus grandes villes du pays voulaient chacune être la capitale. Le site choisi se trouve entre les deux. Un concours international est remporté par Walter Burley Griffin et Marion Mahony Griffin, un couple d’architectes américains.",
+  "carte": {
+   "pays": [
+    "AUS"
+   ],
+   "lieux": [
+    [
+     149.13,
+     -35.28,
+     "Canberra"
+    ],
+    [
+     151.21,
+     -33.87,
+     "Sydney"
+    ],
+    [
+     144.96,
+     -37.81,
+     "Melbourne"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "federation-1901",
+    "texte": "Quand cette rivalité entre villes devient-elle un problème national ?"
+   },
+   {
+    "type": "apres",
+    "id": "deuil-1938",
+    "texte": "Vingt-cinq ans plus tard, quelle voix trouble les fêtes nationales ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "brasilia-1960",
+    "texte": "Au Brésil, quelle capitale naît à son tour ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Canberra",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/Canberra/111078",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Canberra",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Canberra",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "sarajevo-1914",
   "annee": 1914,
   "periode": "1901-1918",
@@ -2284,6 +2569,7 @@
   "theme": "conflits",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "Quels soldats débarquent à Gallipoli, en Turquie, le 25 avril 1915, date toujours commémorée chez eux ?",
   "choix": [
    "Les Australiens et les Néo-Zélandais",
@@ -2324,6 +2610,16 @@
     "type": "apres",
     "id": "samsun-1919",
     "texte": "Que fait ensuite un officier turc devenu célèbre pendant cette bataille ?"
+   },
+   {
+    "type": "avant",
+    "id": "nz-dominion-1907",
+    "texte": "Quel était alors le statut de la Nouvelle-Zélande ?"
+   },
+   {
+    "type": "apres",
+    "id": "passchendaele-1917",
+    "texte": "Deux ans plus tard, dans quel enfer se retrouvent les mêmes soldats ?"
    }
   ],
   "sources": [
@@ -2453,6 +2749,11 @@
     "type": "avant",
     "id": "paques-1916",
     "texte": "Au même moment, quelle révolte éclate chez un allié de la France ?"
+   },
+   {
+    "type": "apres",
+    "id": "passchendaele-1917",
+    "texte": "L’année suivante, en Belgique, qu’est-ce qui rend les combats si durs ?"
    }
   ],
   "sources": [
@@ -2889,6 +3190,67 @@
   ]
  },
  {
+  "id": "passchendaele-1917",
+  "annee": 1917,
+  "periode": "1901-1918",
+  "theme": "conflits",
+  "zone": "oceanie",
+  "niveau": 3,
+  "question": "Qu’est-ce qui marque les mémoires dans la bataille de Passchendaele, en Belgique, en 1917 ?",
+  "choix": [
+   "La boue, où des soldats se noient",
+   "Les premiers avions à réaction",
+   "Une trêve de Noël",
+   "Une victoire en une seule journée"
+  ],
+  "contexte": "Britanniques, Australiens, Néo-Zélandais, Canadiens et Français attaquent près d’Ypres. Après de longues semaines, les Alliés prennent le village, mais n’avancent que de quelques kilomètres. Le Premier ministre britannique Lloyd George la rangera parmi les batailles les plus inutiles de l’histoire.",
+  "carte": {
+   "pays": [
+    "BEL"
+   ],
+   "lieux": [
+    [
+     3.02,
+     50.9,
+     "Passchendaele"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "verdun-1916",
+    "texte": "Quelle autre longue bataille avait eu lieu l’année précédente ?"
+   },
+   {
+    "type": "apres",
+    "id": "armistice-1918",
+    "texte": "Un an plus tard, comment la guerre s’arrête-t-elle ?"
+   },
+   {
+    "type": "avant",
+    "id": "gallipoli-1915",
+    "texte": "Quel débarquement de 1915 avait déjà coûté cher à l’Empire britannique ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Passendale",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/Passendale/137197",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Bataille de Passchendaele",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Passchendaele",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "quatorze-points",
   "annee": 1918,
   "periode": "1901-1918",
@@ -3002,6 +3364,11 @@
     "type": "avant",
     "id": "republique-allemagne-1918",
     "texte": "Deux jours avant, que s’était-il passé à Berlin ?"
+   },
+   {
+    "type": "avant",
+    "id": "passchendaele-1917",
+    "texte": "Quelle offensive alliée avait piétiné en Belgique un an plus tôt ?"
    }
   ],
   "sources": [
@@ -5226,6 +5593,11 @@
     "texte": "L’année suivante, quel procès passionne tout le pays ?"
    },
    {
+    "type": "ailleurs",
+    "id": "australie-blanche-1901",
+    "texte": "En Australie, quel moyen détourné servait déjà à trier les immigrés ?"
+   },
+   {
     "type": "apres",
     "id": "decret-9066",
     "texte": "Dix-huit ans plus tard, quelle minorité subit la méfiance de l’État ?"
@@ -6008,6 +6380,11 @@
     "type": "apres",
     "id": "vargas-1930",
     "texte": "Au Brésil, qui arrive au pouvoir l’année suivante ?"
+   },
+   {
+    "type": "apres",
+    "id": "nz-securite-1938",
+    "texte": "En Nouvelle-Zélande, quelle réforme répond à la misère des années 1930 ?"
    }
   ],
   "sources": [
@@ -6447,6 +6824,7 @@
   "theme": "independances",
   "zone": "monde",
   "niveau": 3,
+  "repere": true,
   "question": "Que reconnaît le Statut de Westminster, adopté à Londres en 1931 ?",
   "choix": [
    "La souveraineté des dominions, comme le Canada",
@@ -6495,6 +6873,11 @@
     "type": "apres",
     "id": "charte-canada-1982",
     "texte": "Cinquante ans plus tard, que manquait-il encore au Canada ?"
+   },
+   {
+    "type": "avant",
+    "id": "nz-dominion-1907",
+    "texte": "Quel statut avait déjà la Nouvelle-Zélande ?"
    }
   ],
   "sources": [
@@ -8179,6 +8562,128 @@
   ]
  },
  {
+  "id": "deuil-1938",
+  "annee": 1938,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "oceanie",
+  "niveau": 3,
+  "question": "Que font des militants aborigènes à Sydney, le 26 janvier 1938, pendant la fête des 150 ans de la colonisation ?",
+  "choix": [
+   "Ils organisent une journée de deuil",
+   "Ils défilent avec l’armée",
+   "Ils proclament un État indépendant",
+   "Ils reçoivent le droit de vote"
+  ],
+  "contexte": "Une centaine de personnes se réunissent, mais on leur interdit d’entrer par la porte principale de la salle. Elles dénoncent la perte de leurs terres et réclament l’égalité. Le 26 janvier reste la fête nationale australienne, et sa date est toujours contestée.",
+  "carte": {
+   "pays": [
+    "AUS"
+   ],
+   "lieux": [
+    [
+     151.21,
+     -33.87,
+     "Sydney"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "canberra-1913",
+    "texte": "Quel grand chantier devait unir les Australiens avant la guerre ?"
+   },
+   {
+    "type": "apres",
+    "id": "australie-1967",
+    "texte": "Trente ans plus tard, les autres Australiens entendent-ils leur demande ?"
+   },
+   {
+    "type": "avant",
+    "id": "australie-vote-1902",
+    "texte": "Que changeait une loi australienne de 1902 sur le droit de vote ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Day of Mourning, the birth of modern First Nations protest",
+    "editeur": "SBS NITV",
+    "url": "https://www.sbs.com.au/nitv/article/explainer-day-of-mourning-the-birth-of-modern-first-nations-protest/j6ccrqkgb",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "The Day of Mourning (1938)",
+    "editeur": "Université Monash",
+    "url": "https://williamcooper.monash.edu/collection/the-day-of-mourning/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "nz-securite-1938",
+  "annee": 1938,
+  "periode": "1919-1938",
+  "theme": "economie",
+  "zone": "oceanie",
+  "niveau": 3,
+  "question": "Que prévoit la loi de sécurité sociale votée en Nouvelle-Zélande en 1938 ?",
+  "choix": [
+   "Des soins gratuits pour tous",
+   "La fin des retraites",
+   "Une médecine réservée aux soldats",
+   "Des hôpitaux tenus par les Églises"
+  ],
+  "contexte": "Le Premier ministre travailliste Michael Joseph Savage la défend après la grande crise des années 1930. La loi améliore aussi les pensions des plus pauvres. Son gouvernement avait déjà instauré la semaine de 40 heures.",
+  "carte": {
+   "pays": [
+    "NZL"
+   ],
+   "lieux": [
+    [
+     174.78,
+     -41.29,
+     "Wellington"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "krach-1929",
+    "texte": "Quelle crise avait appauvri le pays avant cette réforme ?"
+   },
+   {
+    "type": "apres",
+    "id": "nz-1984",
+    "texte": "Quarante-six ans plus tard, que fait le même parti de l’économie ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "beveridge-1942",
+    "texte": "Au Royaume-Uni, quel rapport défend une idée proche ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Nouvelle-Zélande en anglais New Zealand",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/pays/Nouvelle-Z%C3%A9lande/135680",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Michael Joseph Savage",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Michael_Joseph_Savage",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "pacte-germano-sovietique",
   "annee": 1939,
   "periode": "1939-1945",
@@ -8815,6 +9320,16 @@
     "type": "apres",
     "id": "manhattan-1942",
     "texte": "L’année suivante, quel projet secret les États-Unis accélèrent-ils ?"
+   },
+   {
+    "type": "apres",
+    "id": "darwin-1942",
+    "texte": "Deux mois plus tard, quelle ville d’Australie est frappée à son tour ?"
+   },
+   {
+    "type": "apres",
+    "id": "singapour-1942",
+    "texte": "En Asie, que devient la grande base britannique deux mois plus tard ?"
    }
   ],
   "sources": [
@@ -9066,6 +9581,11 @@
     "type": "avant",
     "id": "pearl-harbor",
     "texte": "Où cette guerre du Pacifique avait-elle commencé pour l’Amérique ?"
+   },
+   {
+    "type": "apres",
+    "id": "kokoda-1942",
+    "texte": "Au même moment, où les Australiens affrontent-ils les Japonais ?"
    }
   ],
   "sources": [
@@ -9426,6 +9946,11 @@
     "type": "ailleurs",
     "id": "cnr-1944",
     "texte": "En France, que prépare aussi la Résistance en pleine guerre ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "nz-securite-1938",
+    "texte": "Quel pays lointain avait déjà tenté l’expérience quatre ans plus tôt ?"
    }
   ],
   "sources": [
@@ -9575,6 +10100,208 @@
     "titre": "Projet Manhattan",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Projet_Manhattan",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "darwin-1942",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "oceanie",
+  "niveau": 2,
+  "repere": true,
+  "question": "Quel pays bombarde la ville australienne de Darwin le 19 février 1942 ?",
+  "choix": [
+   "Le Japon",
+   "L’Allemagne",
+   "L’Italie",
+   "La Chine"
+  ],
+  "contexte": "Plus de 200 avions frappent le port en deux vagues, et font au moins 236 morts. C’est la plus grande attaque étrangère jamais subie par l’Australie. D’autres raids suivent dans la région jusqu’en 1943.",
+  "carte": {
+   "pays": [
+    "AUS"
+   ],
+   "lieux": [
+    [
+     130.84,
+     -12.46,
+     "Darwin"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "singapour-1942",
+    "texte": "Quelle défaite, quatre jours plus tôt, avait laissé l’Australie sans protection ?"
+   },
+   {
+    "type": "apres",
+    "id": "kokoda-1942",
+    "texte": "Quelques mois plus tard, où les Australiens arrêtent-ils l’avancée ennemie ?"
+   },
+   {
+    "type": "avant",
+    "id": "pearl-harbor",
+    "texte": "Quelle attaque surprise avait lancé cette guerre deux mois plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "anzus-1951",
+    "texte": "Après la guerre, vers quel allié l’Australie se tourne-t-elle ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Darwin Air Raids",
+    "editeur": "Australian War Memorial",
+    "url": "https://www.awm.gov.au/articles/encyclopedia/air_raids/darwin",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Australie : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Australie_histoire/187019",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Bombardement de Darwin",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bombardement_de_Darwin",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "singapour-1942",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "oceanie",
+  "niveau": 2,
+  "question": "Que se passe-t-il à Singapour, grande base britannique, le 15 février 1942 ?",
+  "choix": [
+   "L’armée britannique capitule devant le Japon",
+   "Les Américains débarquent",
+   "Les Britanniques repoussent les Japonais",
+   "La ville proclame son indépendance"
+  ],
+  "contexte": "On disait la forteresse imprenable, mais les Japonais arrivent par la terre, depuis la Malaisie. Des dizaines de milliers de soldats britanniques, indiens et australiens sont faits prisonniers. C’est l’une des plus lourdes défaites de l’histoire britannique.",
+  "carte": {
+   "pays": [
+    "SGP",
+    "MYS"
+   ],
+   "lieux": [
+    [
+     103.82,
+     1.35,
+     "Singapour"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "pearl-harbor",
+    "texte": "Quelle attaque avait ouvert la guerre du Pacifique deux mois plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "darwin-1942",
+    "texte": "Quatre jours plus tard, quelle attaque frappe l’Australie elle-même ?"
+   },
+   {
+    "type": "apres",
+    "id": "retrait-britannique-1947",
+    "texte": "Cinq ans plus tard, que devient l’Empire britannique en Asie ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The Fall of Singapore",
+    "editeur": "Australian War Memorial",
+    "url": "https://www.awm.gov.au/articles/blog/fall-of-singapore",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Bataille de Singapour",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Singapour",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "kokoda-1942",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "oceanie",
+  "niveau": 3,
+  "question": "Où se trouve la piste Kokoda, où Australiens et Japonais se battent en 1942 ?",
+  "choix": [
+   "Dans les montagnes de Nouvelle-Guinée",
+   "Dans le désert australien",
+   "Dans la jungle birmane",
+   "Sur une île du Japon"
+  ],
+  "contexte": "Les Japonais veulent prendre Port Moresby, au nord de l’Australie. De jeunes miliciens australiens reculent, puis repoussent l’ennemi, avec l’aide de Papous. Plus de 600 Australiens sont tués, et beaucoup d’autres tombent malades.",
+  "carte": {
+   "pays": [
+    "PNG"
+   ],
+   "lieux": [
+    [
+     147.74,
+     -8.88,
+     "Kokoda"
+    ],
+    [
+     147.18,
+     -9.44,
+     "Port Moresby"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "darwin-1942",
+    "texte": "Quelle attaque avait fait craindre une invasion ?"
+   },
+   {
+    "type": "apres",
+    "id": "papouasie-1975",
+    "texte": "Que devient ce territoire trente-trois ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "guadalcanal",
+    "texte": "Sur quelles îles les Américains se battent-ils au même moment ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Kokoda Trail Campaign",
+    "editeur": "Australian War Memorial",
+    "url": "https://www.awm.gov.au/papua-campaign/kokoda",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Campagne de la piste Kokoda",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Campagne_de_la_piste_Kokoda",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -9866,6 +10593,7 @@
   "theme": "economie",
   "zone": "monde",
   "niveau": 2,
+  "repere": true,
   "question": "Quelles institutions la conférence de Bretton Woods décide-t-elle de créer en 1944 ?",
   "choix": [
    "Le FMI et la future Banque mondiale",
@@ -10229,6 +10957,7 @@
   "theme": "diplomatie",
   "zone": "monde",
   "niveau": 2,
+  "repere": true,
   "question": "Dans quelle ville se tient, d’avril à juin 1945, la conférence qui met au point la Charte des Nations unies ?",
   "choix": [
    "San Francisco",
@@ -10551,6 +11280,7 @@
   "theme": "diplomatie",
   "zone": "monde",
   "niveau": 2,
+  "repere": true,
   "question": "Quels trois dirigeants se réunissent à Yalta, en février 1945 ?",
   "choix": [
    "Roosevelt, Churchill et Staline",
@@ -11086,6 +11816,11 @@
     "type": "apres",
     "id": "rainbow-warrior",
     "texte": "Quel pays sabote un navire venu protester dans le Pacifique ?"
+   },
+   {
+    "type": "apres",
+    "id": "nz-nucleaire-1987",
+    "texte": "Quarante et un ans plus tard, que décide un pays du Pacifique ?"
    }
   ],
   "sources": [
@@ -11443,6 +12178,11 @@
     "type": "avant",
     "id": "quit-india-1942",
     "texte": "Quel appel Gandhi avait-il lancé cinq ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "singapour-1942",
+    "texte": "Quelle défaite avait abîmé le prestige britannique en Asie ?"
    }
   ],
   "sources": [
@@ -12221,6 +12961,7 @@
   "theme": "droits",
   "zone": "monde",
   "niveau": 1,
+  "repere": true,
   "question": "Dans quelle ville est adoptée la Déclaration universelle des droits de l’homme, en décembre 1948 ?",
   "choix": [
    "Paris",
@@ -12587,6 +13328,7 @@
   "theme": "diplomatie",
   "zone": "monde",
   "niveau": 1,
+  "repere": true,
   "question": "Que promettent les membres de l’OTAN, créée en avril 1949 ?",
   "choix": [
    "De se défendre mutuellement en cas d’attaque",
@@ -13417,6 +14159,7 @@
   "theme": "diplomatie",
   "zone": "oceanie",
   "niveau": 3,
+  "repere": true,
   "question": "Quels trois pays signent le pacte militaire ANZUS en septembre 1951 ?",
   "choix": [
    "L’Australie, la Nouvelle-Zélande et les États-Unis",
@@ -13452,6 +14195,16 @@
     "type": "apres",
     "id": "san-francisco-1951",
     "texte": "Une semaine plus tard, quelle paix, redoutée par l’Australie, est signée ?"
+   },
+   {
+    "type": "avant",
+    "id": "darwin-1942",
+    "texte": "Quelle attaque avait montré à l’Australie qu’elle était vulnérable ?"
+   },
+   {
+    "type": "apres",
+    "id": "nz-nucleaire-1987",
+    "texte": "Trente-six ans plus tard, quelle décision fâche deux de ces alliés ?"
    }
   ],
   "sources": [
@@ -16794,6 +17547,11 @@
     "type": "apres",
     "id": "bresil-1964",
     "texte": "Quatre ans plus tard, qu’est-ce qui brise cet optimisme ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "canberra-1913",
+    "texte": "En Australie, pourquoi avait-on aussi créé une capitale de toutes pièces ?"
    }
   ],
   "sources": [
@@ -17746,6 +18504,7 @@
   "theme": "independances",
   "zone": "oceanie",
   "niveau": 3,
+  "repere": true,
   "question": "Quel est le premier pays insulaire du Pacifique à devenir indépendant au XXe siècle, en 1962 ?",
   "choix": [
    "Les Samoa",
@@ -17781,6 +18540,11 @@
     "type": "apres",
     "id": "caledonie-2018",
     "texte": "Et la Nouvelle-Calédonie, que choisit-elle en 2018 ?"
+   },
+   {
+    "type": "apres",
+    "id": "dawn-raids-1976",
+    "texte": "En Nouvelle-Zélande, qui la police poursuit-elle dans les années 1970 ?"
    }
   ],
   "sources": [
@@ -19207,6 +19971,11 @@
     "texte": "Vingt-sept ans plus tard, quel accord rapproche le pays de ses voisins ?"
    },
    {
+    "type": "ailleurs",
+    "id": "australie-1973",
+    "texte": "En Australie, que devient la politique d’immigration huit ans plus tard ?"
+   },
+   {
     "type": "avant",
     "id": "quotas-1924",
     "texte": "Quel système était en place depuis quarante et un ans ?"
@@ -19783,6 +20552,7 @@
   "theme": "droits",
   "zone": "oceanie",
   "niveau": 3,
+  "repere": true,
   "question": "Quelle part des votants australiens approuve, en 1967, la réforme de la Constitution en faveur des Aborigènes ?",
   "choix": [
    "Environ 91 %",
@@ -19821,6 +20591,11 @@
     "type": "ailleurs",
     "id": "voting-rights-1965",
     "texte": "Aux États-Unis, quelle loi venait de protéger une minorité ?"
+   },
+   {
+    "type": "avant",
+    "id": "deuil-1938",
+    "texte": "Quelle grande protestation avait ouvert la voie en 1938 ?"
    }
   ],
   "sources": [
@@ -20264,6 +21039,7 @@
   "theme": "diplomatie",
   "zone": "monde",
   "niveau": 2,
+  "repere": true,
   "question": "Quels États ont le droit de posséder l’arme nucléaire selon le traité de non-prolifération de 1968 ?",
   "choix": [
    "Ceux qui l’avaient testée avant 1967",
@@ -20316,6 +21092,11 @@
     "type": "avant",
     "id": "manhattan-1942",
     "texte": "Quel programme secret américain avait tout déclenché ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "nz-nucleaire-1987",
+    "texte": "Un petit pays va plus loin en 1987 : que décide-t-il ?"
    }
   ],
   "sources": [
@@ -21632,6 +22413,11 @@
     "type": "avant",
     "id": "petrole-algerie-1971",
     "texte": "Quel pays d’Afrique du Nord avait déjà repris cette richesse aux Français ?"
+   },
+   {
+    "type": "apres",
+    "id": "dawn-raids-1976",
+    "texte": "En Nouvelle-Zélande, à qui s’en prend-on pendant la crise ?"
    }
   ],
   "sources": [
@@ -21834,6 +22620,80 @@
     "titre": "Accords de paix de Paris",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Accords_de_paix_de_Paris",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "australie-1973",
+  "annee": 1973,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "oceanie",
+  "niveau": 2,
+  "repere": true,
+  "question": "À quoi l’Australie met-elle fin en 1973, sous le Premier ministre Gough Whitlam ?",
+  "choix": [
+   "À la sélection des immigrés selon leur origine",
+   "Au lien avec la couronne britannique",
+   "Au droit de grève",
+   "À la fédération des États"
+  ],
+  "contexte": "Les règles avaient déjà été assouplies depuis 1966. Le gouvernement Whitlam supprime les derniers obstacles et défend une société multiculturelle. L’immigration venue d’Asie augmente ensuite fortement. La même période voit la fin de la peine de mort au niveau fédéral et des études universitaires gratuites.",
+  "carte": {
+   "pays": [
+    "AUS"
+   ],
+   "lieux": [
+    [
+     149.13,
+     -35.28,
+     "Canberra"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "australie-blanche-1901",
+    "texte": "Comment triait-on les immigrés au début du siècle ?"
+   },
+   {
+    "type": "apres",
+    "id": "australie-1975",
+    "texte": "Deux ans plus tard, comment ce gouvernement tombe-t-il ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "immigration-1965",
+    "texte": "Aux États-Unis, quelle loi avait déjà changé l’immigration ?"
+   },
+   {
+    "type": "apres",
+    "id": "saigon-1975",
+    "texte": "Quel événement pousse bientôt des réfugiés d’Asie à prendre la mer ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Australie : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Australie_histoire/187019",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Politique de l'Australie blanche",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Politique_de_l'Australie_blanche",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Gough Whitlam",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Gough_Whitlam",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -22489,6 +23349,11 @@
     "type": "apres",
     "id": "doi-moi-1986",
     "texte": "Onze ans plus tard, quel virage prend le pays ?"
+   },
+   {
+    "type": "avant",
+    "id": "australie-1973",
+    "texte": "En Australie, comment les règles d’immigration venaient-elles de changer ?"
    }
   ],
   "sources": [
@@ -22687,6 +23552,11 @@
     "type": "avant",
     "id": "statut-westminster",
     "texte": "Quel texte de 1931 avait changé la place de l’Australie dans l’Empire ?"
+   },
+   {
+    "type": "avant",
+    "id": "australie-1973",
+    "texte": "Quel changement ce gouvernement avait-il apporté à l’immigration ?"
    }
   ],
   "sources": [
@@ -22744,6 +23614,11 @@
     "type": "apres",
     "id": "australie-1975",
     "texte": "Deux mois plus tard, que se passe-t-il chez l’ancien tuteur ? La crise de 1975"
+   },
+   {
+    "type": "avant",
+    "id": "kokoda-1942",
+    "texte": "Quels combats de la Seconde Guerre mondiale avaient traversé ce pays ?"
    }
   ],
   "sources": [
@@ -22992,6 +23867,73 @@
   ]
  },
  {
+  "id": "waitangi-1975",
+  "annee": 1975,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "oceanie",
+  "niveau": 2,
+  "repere": true,
+  "question": "À quoi sert le tribunal de Waitangi, créé en Nouvelle-Zélande en 1975 ?",
+  "choix": [
+   "À examiner les plaintes des Maoris sur le traité de 1840",
+   "À juger des criminels de guerre",
+   "À régler les conflits de pêche avec l’Australie",
+   "À contrôler les élections"
+  ],
+  "contexte": "En 1840, des chefs maoris avaient signé un traité avec les Britanniques. Beaucoup de terres leur avaient ensuite été prises, malgré ce texte. Le tribunal enquête et fait des recommandations au gouvernement. Depuis 1985, il peut remonter jusqu’à 1840.",
+  "carte": {
+   "pays": [
+    "NZL"
+   ],
+   "lieux": [
+    [
+     174.08,
+     -35.27,
+     "Waitangi"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "nz-dominion-1907",
+    "texte": "Quel était le statut du pays au début du siècle ?"
+   },
+   {
+    "type": "apres",
+    "id": "dawn-raids-1976",
+    "texte": "L’année suivante, quelle autre injustice touche des habitants du pays ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "oka-1990",
+    "texte": "Au Canada, quel conflit de terres éclate quinze ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "mabo-1992",
+    "texte": "En Australie, que décident les juges sur les terres des premiers habitants ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The Tribunal",
+    "editeur": "Waitangi Tribunal",
+    "url": "https://waitangitribunal.govt.nz/about/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Tribunal de Waitangi",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Tribunal_de_Waitangi",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "soweto-1976",
   "annee": 1976,
   "periode": "1969-1991",
@@ -23044,6 +23986,11 @@
     "type": "ailleurs",
     "id": "langue-bengali-1952",
     "texte": "Au Pakistan, pourquoi des étudiants avaient-ils déjà été tués vingt-quatre ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "springbok-1981",
+    "texte": "En Nouvelle-Zélande, qu’est-ce qui provoque des manifestations cinq ans plus tard ?"
    }
   ],
   "sources": [
@@ -23195,6 +24142,70 @@
     "titre": "Raid d'Entebbe",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Raid_d'Entebbe",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "dawn-raids-1976",
+  "annee": 1976,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "oceanie",
+  "niveau": 3,
+  "question": "Qui la police néo-zélandaise vise-t-elle surtout lors de ses descentes à l’aube, entre 1974 et 1976 ?",
+  "choix": [
+   "Les immigrés des îles du Pacifique",
+   "Les trafiquants d’opium",
+   "Les espions soviétiques",
+   "Les pêcheurs japonais"
+  ],
+  "contexte": "Ces travailleurs étaient venus des Samoa, des Tonga ou des Fidji quand les usines manquaient de bras. Avec la crise, on les accuse de prendre les emplois. Ils représentaient un tiers des étrangers sans titre de séjour, mais 86 % des poursuites. La Première ministre Jacinda Ardern présente des excuses en 2021.",
+  "carte": {
+   "pays": [
+    "NZL",
+    "WSM",
+    "TON",
+    "FJI"
+   ],
+   "lieux": [
+    [
+     174.76,
+     -36.85,
+     "Auckland"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "waitangi-1975",
+    "texte": "Quelle institution cherchait déjà à réparer une autre injustice ?"
+   },
+   {
+    "type": "avant",
+    "id": "embargo-petrolier",
+    "texte": "Quelle crise mondiale avait frappé l’économie peu avant ?"
+   },
+   {
+    "type": "avant",
+    "id": "samoa-1962",
+    "texte": "De quel pays voisin venaient beaucoup de ces travailleurs ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "New Zealand apologises for 1970s ‘Dawn Raids’",
+    "editeur": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2021/8/1/new-zealand-apologizes-for-1970s-dawn-raids",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "New Zealand government apologizes for dawn raids",
+    "editeur": "Global Voices",
+    "url": "https://globalvoices.org/2021/08/06/new-zealand-government-apologizes-for-dawn-raids-targeting-pacific-communities-in-the-1970s/",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -24199,6 +25210,11 @@
    },
    {
     "type": "ailleurs",
+    "id": "nz-1984",
+    "texte": "En Nouvelle-Zélande, que fait un gouvernement de gauche cinq ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
     "id": "benazir-1988",
     "texte": "Au Pakistan, quelle autre femme arrive au pouvoir neuf ans plus tard ?"
    },
@@ -25109,6 +26125,61 @@
     "titre": "Ronald Reagan",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Ronald_Reagan",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "springbok-1981",
+  "annee": 1981,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "oceanie",
+  "niveau": 2,
+  "question": "Pourquoi des milliers de Néo-Zélandais manifestent-ils contre la venue de l’équipe de rugby sud-africaine en 1981 ?",
+  "choix": [
+   "Pour dénoncer l’apartheid",
+   "Pour protester contre le prix des billets",
+   "Pour défendre le football",
+   "Pour refuser des joueurs professionnels"
+  ],
+  "contexte": "À Hamilton, plus de 300 manifestants envahissent le terrain, et le match est annulé. Le pays se divise entre amateurs de rugby et opposants. Nelson Mandela, alors en prison, dira que cette annulation fut comme un rayon de soleil.",
+  "carte": {
+   "pays": [
+    "NZL",
+    "ZAF"
+   ],
+   "lieux": [
+    [
+     175.28,
+     -37.79,
+     "Hamilton"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "soweto-1976",
+    "texte": "Quel drame avait choqué le monde cinq ans plus tôt en Afrique du Sud ?"
+   },
+   {
+    "type": "apres",
+    "id": "mandela-1994",
+    "texte": "Que se passe-t-il en Afrique du Sud treize ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "rugby-1995",
+    "texte": "Quatorze ans plus tard, qui réconcilie son pays grâce à cette équipe ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "New Zealanders protest against Springbok rugby tour, 1981",
+    "editeur": "Global Nonviolent Action Database, Swarthmore College",
+    "url": "https://nvdatabase.swarthmore.edu/content/new-zealanders-protest-against-springbok-rugby-tour-1981",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -26050,12 +27121,81 @@
   ]
  },
  {
+  "id": "nz-1984",
+  "annee": 1984,
+  "periode": "1969-1991",
+  "theme": "economie",
+  "zone": "oceanie",
+  "niveau": 3,
+  "question": "Que fait le gouvernement travailliste élu en Nouvelle-Zélande en 1984 ?",
+  "choix": [
+   "Il libéralise fortement l’économie",
+   "Il nationalise les banques",
+   "Il ferme les frontières au commerce",
+   "Il instaure le rationnement"
+  ],
+  "contexte": "Ce choix surprend, car il vient d’un parti de gauche. Le ministre Roger Douglas supprime des aides à l’agriculture et vend des entreprises publiques. L’inflation recule, mais le chômage monte. Le Premier ministre David Lange finit par se fâcher avec lui.",
+  "carte": {
+   "pays": [
+    "NZL"
+   ],
+   "lieux": [
+    [
+     174.78,
+     -41.29,
+     "Wellington"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "nz-securite-1938",
+    "texte": "Quelle grande loi sociale ce parti avait-il fait voter autrefois ?"
+   },
+   {
+    "type": "apres",
+    "id": "nz-nucleaire-1987",
+    "texte": "Sur quel autre sujet ce gouvernement tient-il tête à ses alliés ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "thatcher-1979",
+    "texte": "Au Royaume-Uni, quelle dirigeante menait déjà une politique proche ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Nouvelle-Zélande en anglais New Zealand",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/pays/Nouvelle-Z%C3%A9lande/135680",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "New Zealand profile, Timeline",
+    "editeur": "BBC News",
+    "url": "https://www.bbc.co.uk/news/world-asia-pacific-15370160",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Rogernomics",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Rogernomics",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "rainbow-warrior",
   "annee": 1985,
   "periode": "1969-1991",
   "theme": "diplomatie",
   "zone": "oceanie",
   "niveau": 2,
+  "repere": true,
   "question": "En juillet 1985, les services secrets de quel pays sabotent le Rainbow Warrior, navire de Greenpeace amarré en Nouvelle-Zélande ?",
   "choix": [
    "La France",
@@ -26096,6 +27236,11 @@
     "type": "avant",
     "id": "bikini-1946",
     "texte": "Que se passait-il déjà à Bikini quarante ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "nz-nucleaire-1987",
+    "texte": "Deux ans plus tard, quelle décision radicale prend le pays ?"
    }
   ],
   "sources": [
@@ -26826,6 +27971,92 @@
     "titre": "Protocole de Montréal",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Protocole_de_Montr%C3%A9al",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "nz-nucleaire-1987",
+  "annee": 1987,
+  "periode": "1969-1991",
+  "theme": "diplomatie",
+  "zone": "oceanie",
+  "niveau": 2,
+  "repere": true,
+  "question": "Qu’est-ce que la Nouvelle-Zélande interdit chez elle par une loi de 1987 ?",
+  "choix": [
+   "Les armes nucléaires et les navires à propulsion nucléaire",
+   "La pêche à la baleine et au thon",
+   "Les bateaux français",
+   "Les centrales à charbon"
+  ],
+  "contexte": "Les ports étaient déjà fermés aux navires américains concernés depuis 1985. Les États-Unis avaient alors suspendu leurs engagements militaires envers le pays. Aucun gouvernement n’est revenu sur cette interdiction.",
+  "carte": {
+   "pays": [
+    "NZL"
+   ],
+   "lieux": [
+    [
+     174.76,
+     -36.85,
+     "Auckland"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "rainbow-warrior",
+    "texte": "Quel attentat avait choqué le pays deux ans plus tôt ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "tnp-1968",
+    "texte": "Quel traité mondial cherchait déjà à limiter ces armes ?"
+   },
+   {
+    "type": "avant",
+    "id": "nz-1984",
+    "texte": "Quel virage économique ce gouvernement avait-il pris ?"
+   },
+   {
+    "type": "avant",
+    "id": "anzus-1951",
+    "texte": "Quelle alliance militaire cette décision met-elle à mal ?"
+   },
+   {
+    "type": "avant",
+    "id": "bikini-1946",
+    "texte": "Que s’était-il passé dans l’atoll de Bikini après la guerre ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "New Zealand Closes Ports to U.S. Nuclear Warships",
+    "editeur": "EBSCO",
+    "url": "https://www.ebsco.com/research-starters/history/new-zealand-closes-ports-us-nuclear-warships/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Nuclear Free NZ",
+    "editeur": "Greenpeace Aotearoa",
+    "url": "https://www.greenpeace.org/aotearoa/explore/nuclear/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Nouvelle-Zélande en anglais New Zealand",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/pays/Nouvelle-Z%C3%A9lande/135680",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "David Lange",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/David_Lange",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -28103,6 +29334,11 @@
     "texte": "Au Mexique, qui prend les armes quatre ans plus tard ?"
    },
    {
+    "type": "ailleurs",
+    "id": "waitangi-1975",
+    "texte": "En Nouvelle-Zélande, quelle solution existait déjà pour ce genre de conflit ?"
+   },
+   {
     "type": "apres",
     "id": "pensionnats-2015",
     "texte": "Vingt-cinq ans plus tard, quel passé le Canada reconnaît-il ?"
@@ -28783,6 +30019,7 @@
   "theme": "sciences",
   "zone": "monde",
   "niveau": 2,
+  "repere": true,
   "question": "Quel sujet réunit plus de cent chefs d’État à Rio de Janeiro en juin 1992 ?",
   "choix": [
    "L’environnement",
@@ -28849,6 +30086,7 @@
   "theme": "droits",
   "zone": "oceanie",
   "niveau": 3,
+  "repere": true,
   "question": "Que reconnaît la Haute Cour d’Australie en 1992, dans l’affaire Eddie Mabo ?",
   "choix": [
    "Que des peuples possédaient ces terres avant les colons",
@@ -28884,6 +30122,11 @@
     "type": "ailleurs",
     "id": "oka-1990",
     "texte": "Au Canada, quel conflit avait éclaté deux ans plus tôt ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "waitangi-1975",
+    "texte": "En Nouvelle-Zélande, à quoi servait une institution créée dix-sept ans plus tôt ?"
    }
   ],
   "sources": [
@@ -29575,6 +30818,11 @@
     "type": "ailleurs",
     "id": "argentine-1983",
     "texte": "En Argentine, qu’avait-on fait des anciens dirigeants ?"
+   },
+   {
+    "type": "avant",
+    "id": "springbok-1981",
+    "texte": "À l’autre bout du monde, comment avait-on soutenu ce combat ?"
    }
   ],
   "sources": [
@@ -30280,6 +31528,11 @@
     "type": "apres",
     "id": "verite-1996",
     "texte": "L’année suivante, comment le pays affronte-t-il son passé ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "springbok-1981",
+    "texte": "En Nouvelle-Zélande, pourquoi une tournée de cette équipe avait-elle fait scandale ?"
    }
   ],
   "sources": [
@@ -30513,6 +31766,7 @@
   "theme": "sciences",
   "zone": "monde",
   "niveau": 2,
+  "repere": true,
   "question": "Quel protocole, signé en 1997, fixe des objectifs de réduction des gaz à effet de serre ?",
   "choix": [
    "Le protocole de Kyoto",
@@ -35228,6 +36482,7 @@
   "theme": "sciences",
   "zone": "monde",
   "niveau": 2,
+  "repere": true,
   "question": "L’accord de Paris de 2015 veut contenir le réchauffement nettement en dessous de quel seuil, par rapport à l’ère préindustrielle ?",
   "choix": [
    "2 °C",
@@ -36540,6 +37795,7 @@
   "theme": "sciences",
   "zone": "monde",
   "niveau": 1,
+  "repere": true,
   "question": "Dans quelle ville de Chine les premiers cas de Covid-19 sont-ils repérés, fin 2019 ?",
   "choix": [
    "Wuhan",
