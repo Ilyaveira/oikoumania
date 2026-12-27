@@ -4,11 +4,13 @@
   --fond:#eaf1f1;--carte:#fff;--encre:#10272f;--doux:#4d666d;--ligne:#cbdadb;
   --juste:#17694a;--juste-fond:#dcf1e6;--faux:#a93327;--faux-fond:#fae3df;
   --debat:#fff3d9;--lien:#0b5f75;--barres:#a86500;
+  --mer:#d5e6ea;--terre:#f7f9f4;--sujet:#f4b23c;--lieu:#a93327;
   color-scheme:light dark;
 }
 @media (prefers-color-scheme:dark){:root{
   --nuit:#09242d;--fond:#0c1c22;--carte:#142c35;--encre:#e6f0f0;--doux:#a0b7bb;--ligne:#2c4a54;
   --juste:#6fd3a4;--juste-fond:#123c2d;--faux:#ff9c8e;--faux-fond:#45211d;--debat:#3b3217;--lien:#8fd0de;--barres:#f4b23c;
+  --mer:#0c1c22;--terre:#34525c;--sujet:#b67c14;--lieu:#ff9c8e;
 }}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;min-height:100vh;background:var(--fond);color:var(--encre);font:17px/1.5 Bricolage,system-ui,sans-serif}
@@ -85,6 +87,21 @@ details.filtre summary span{font-weight:400;color:var(--doux);text-align:right}
 .sources{padding-left:18px;font-size:15px;color:var(--doux)}
 .sources li+li{margin-top:6px}
 
+/* Mini carte de la réponse */
+.carte{margin:0;display:grid;gap:6px}
+.carte>div{position:relative;border-radius:10px;overflow:hidden;background:var(--mer);border:1px solid var(--ligne)}
+.carte svg{display:block;width:100%;height:auto}
+.carte path{fill:var(--terre);stroke:var(--mer);stroke-width:1;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.carte .sujet{fill:var(--sujet)}
+.carte circle{fill:var(--lieu);stroke:var(--carte);stroke-width:2;vector-effect:non-scaling-stroke}
+.carte text{fill:var(--encre);stroke:var(--carte);stroke-width:3px;vector-effect:non-scaling-stroke;paint-order:stroke;stroke-linejoin:round}
+.carte .lieu{font-weight:700}
+.carte .medaillon{position:absolute;width:26%;background:var(--mer);border:1px solid var(--doux);border-radius:4px}
+.carte .medaillon path{stroke:none}
+.carte .medaillon rect{fill:none;stroke:var(--lieu);stroke-width:2;vector-effect:non-scaling-stroke}
+.hg{top:6px;left:6px}.hd{top:6px;right:6px}.bg{bottom:6px;left:6px}.bd{bottom:6px;right:6px}
+.carte figcaption{font-size:14px;line-height:1.4;color:var(--doux)}
+
 /* Questions liées */
 .suite{display:grid;gap:10px}
 .suite h2{font-size:19px;line-height:1.3}
@@ -99,8 +116,8 @@ details.filtre summary span{font-weight:400;color:var(--doux);text-align:right}
 .ciel .anneau{fill:none;stroke:#1d4350;stroke-width:1.5}
 .ciel .an{font-size:16px;fill:#7ea3a9;stroke:#09242d;stroke-width:8px;paint-order:stroke}
 .ciel .zone{font-size:46px;font-weight:700;letter-spacing:-.02em;fill:#47737e}
-.ciel.recul .zone{fill:#86adb5}
-.ciel.recul .an{font-size:30px}
+.ciel.recul .zone{fill:#b9d3d8;stroke:#09242d;stroke-width:calc(4px*var(--recul));paint-order:stroke}
+.ciel.recul .an{font-size:max(30px,calc(11px*var(--recul)))}
 .ciel.recul .coeur-an{font-size:18px}
 .ciel .branche{stroke:#24505d;stroke-width:3}
 .ciel .lien{fill:none;stroke:#3f7785;stroke-width:2.5}

@@ -1,6 +1,6 @@
 // À chaque version : incrémenter V (et APP_V dans app.js) pour que les téléphones reçoivent la mise à jour.
-const V='oikoumania-v4-2';
-const FILES=['./','index.html','style.css','app.js','arbre.js','questions.json','taxonomie.json','manifest.webmanifest','icone.svg','icone-192.png','icone-512.png','polices/bricolage-grotesque.woff2'];
+const V='oikoumania-v5';
+const FILES=['./','index.html','style.css','app.js','arbre.js','carte.js','carte.json','questions.json','taxonomie.json','manifest.webmanifest','icone.svg','icone-192.png','icone-512.png','polices/bricolage-grotesque.woff2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 // Les autres jeux partagent le même domaine : ne supprimer que les anciens caches d'Oikoumania.
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('oikoumania-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});

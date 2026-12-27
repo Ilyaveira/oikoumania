@@ -5,11 +5,12 @@
 - Partie sans fin (27/12/2026, à la place des 10 questions du prototype) : les questions s'enchaînent, « Arrêter » mène au bilan. Toutes les questions sont posées avant qu'une revienne. Seule la révision des erreurs a une fin. « Précédent » rouvre les questions déjà répondues de la partie, réponse affichée et non modifiable.
 - Questions liées (27/12/2026) : depuis « Pour aller plus loin », on peut continuer sur le même sujet avec une question plus précise ou qui ajoute du contexte (ce qui précède, les responsabilités, les suites jusqu'à aujourd'hui).
 - L'arbre (27/12/2026) : la progression se voit comme un immense arbre de questions reliées, dans l'esprit de l'arbre de talents de Path of Exile.
+- Vérification croisée (27/12/2026) : Wikipédia est acceptée, mais chaque question a au moins une source hors Wikipédia, consultée. Le validateur le contrôle.
+- Mini cartes (27/12/2026) : chaque réponse montre où se passe le sujet dans le monde.
 - C'est avant tout un jeu de quiz ; chaque question est suivie d'un petit « Pour aller plus loin » qui donne du contexte.
 
 ## Cadrage proposé (à confirmer par Apolline)
 - Questions à 4 choix, sans chrono.
-- Environ 50 questions pour le prototype, puis environ 300 si le format convient.
 
 ## Classement
 Chaque question a **une seule** période, un seul thème, une seule zone et un seul niveau (`taxonomie.json`).
@@ -29,7 +30,7 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 ## Contenu
 - Aucun fait de mémoire : chaque affirmation de la question et du contexte vient d'une source citée.
 - `verification` : `page` si la page a été consultée, `extrait` si seul l'extrait d'un moteur de recherche l'a été (affiché « page non relue » dans le jeu).
-- Préférer une source institutionnelle ou universitaire ; Wikipédia est acceptée en complément ou à défaut. Une source officielle d'un État reflète son point de vue : croiser sur les sujets sensibles.
+- Préférer une source institutionnelle ou universitaire ; Wikipédia est acceptée en complément, jamais seule. Une source officielle d'un État reflète son point de vue : croiser sur les sujets sensibles.
 - Énoncé compréhensible seul (demande d'Apolline, 27/12/2026) : on peut arriver sur une question par le tirage, l'arbre ou un lien. Nommer le pays, l'événement et l'époque (« le partage de l'Empire britannique des Indes », pas « la partition »).
 - Fourchettes : donner les deux bornes quand les bilans varient.
 - `debat` : à remplir quand les faits, les causes ou le statut juridique sont contestés. Attribuer chaque position, sans trancher à la place du lecteur, mais sans mettre un fait établi au rang d'opinion.
@@ -44,6 +45,12 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Ne relier que des sujets qui s'éclairent vraiment. Si aucune question ne convient, en écrire une.
 - Modèle à suivre : `partition-indes` et ses 8 pistes.
 
+## Mini carte (`carte.js`, `carte.json`)
+- Champ `carte` : `pays` (codes ISO à 3 lettres, colorés) et `lieux` (`[longitude, latitude, nom]`, un point). `texte` remplace la légende si besoin. Pas de carte pour un sujet sans lieu (génome, vaccins à ARN).
+- Coordonnées : vérifier que le point tombe dans le bon pays. Le cadrage, les étiquettes et le médaillon du monde sont calculés.
+- Tracés : Natural Earth 1:50 000 000 (domaine public), via world-atlas, simplifiés. Frontières **actuelles**, même pour un événement ancien : la légende le dit.
+- Écart assumé avec Natural Earth : la Crimée est dessinée avec l'Ukraine, comme dans la résolution 68/262 de l'Assemblée générale de l'ONU. Le Sahara occidental, la Palestine, le Kosovo, Taïwan, le Somaliland et Chypre du Nord ont leur propre tracé, sans que le jeu prenne position sur leur statut.
+
 ## L'arbre (`arbre.js`)
 - Distance au centre = époque ; secteur = zone du monde ; traits fins = branche de la zone ; courbes = `liens`. Plus une question a de liens, plus elle est grosse.
 - États : à découvrir, à portée (liée à une question réussie), réussie, à revoir. Un trait s'allume quand ses deux bouts sont réussis.
@@ -52,6 +59,6 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Le placement est calculé à partir des questions : rien à saisir à la main quand on en ajoute.
 
 ## Format d'une question (`questions.json`)
-`id`, `annee`, `periode`, `theme`, `zone`, `niveau` (1 à 3), `question`, `choix` (4, **la bonne réponse en premier**, l'ordre est mélangé dans le jeu), `contexte`, `debat` (facultatif), `liens` (facultatif : `type`, `id`, `texte`), `sources` (`titre`, `editeur`, `url`, `verification`, `consulte`).
+`id`, `annee`, `periode`, `theme`, `zone`, `niveau` (1 à 3), `question`, `choix` (4, **la bonne réponse en premier**, l'ordre est mélangé dans le jeu), `contexte`, `debat` (facultatif), `carte` (facultatif), `liens` (facultatif : `type`, `id`, `texte`), `sources` (`titre`, `editeur`, `url`, `verification`, `consulte`).
 
 `node scripts/valider.mjs` contrôle ce format. Le fichier garde un retrait de 1 espace et les accents en clair.

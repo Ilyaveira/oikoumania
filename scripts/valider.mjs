@@ -1,7 +1,7 @@
 // Vérifie questions.json contre SPEC.md : node scripts/valider.mjs
 import {readFileSync} from 'node:fs';
 const lire=f=>JSON.parse(readFileSync(new URL(`../${f}`,import.meta.url),'utf8'));
-const Q=lire('questions.json'),T=lire('taxonomie.json');
+const Q=lire('questions.json'),T=lire('taxonomie.json'),PAYS=lire('carte.json').pays;
 const err=[],ids=new Set(),enonces=new Set();
 const texte=v=>typeof v==='string'&&v.trim().length>0;
 const bornes=id=>{const[a,b]=id.split('-');return[+a,b?+b:Infinity]};
@@ -18,6 +18,12 @@ for(const q of Q){
   if(!Array.isArray(q.choix)||q.choix.length!==4||!q.choix.every(texte)||new Set(q.choix).size!==4)e('4 choix différents attendus');
   if(!texte(q.contexte))e('contexte manquant');
   if('debat'in q&&!texte(q.debat))e('debat vide');
+  if('carte'in q){
+    const{pays=[],lieux=[]}=q.carte;
+    if(!pays.length&&!lieux.length)e('carte vide');
+    for(const c of pays)if(!PAYS[c])e(`pays inconnu sur la carte (${c})`);
+    for(const[lon,lat,nom]of lieux)if(!(Math.abs(lon)<=180&&Math.abs(lat)<=80&&texte(nom)))e(`lieu de carte incorrect (${nom})`);
+  }
   if(!Array.isArray(q.sources)||!q.sources.length)e('au moins une source attendue');
   else for(const s of q.sources){
     if(!texte(s.titre)||!texte(s.editeur))e('source sans titre ou éditeur');
@@ -25,6 +31,7 @@ for(const q of Q){
     if(!['page','extrait'].includes(s.verification))e('verification « page » ou « extrait » attendue');
     if(!/^\d{4}-\d{2}-\d{2}$/.test(s.consulte??''))e('date consulte AAAA-MM-JJ attendue');
   }
+  if(q.sources?.every(s=>/wikipedia\.org/.test(s.url)))e('au moins une source hors Wikipédia attendue');
 }
 for(const q of Q)if('liens'in q){
   const e=m=>err.push(`${q.id} : ${m}`);

@@ -78,13 +78,20 @@ function arbre(centrerSur=null){
     for(const c of[-1,1])monde.append(s('text',{class:'an',x:0,y:c*rAn(an)*ey+5},String(an)));
   }
   // Noms des zones, comme sur une carte : grands et discrets, sous les questions.
+  const nomsZones=[];
   for(const z of zones){
     const a=(z.a0+z.a1)/2,lignes=['']; // couper les noms longs en lignes courtes
     for(const m of z.nom.split(' ')){if((lignes.at(-1)+' '+m).trim().length>13)lignes.push('');lignes[lignes.length-1]=(lignes.at(-1)+' '+m).trim()}
-    const demi=Math.max(...lignes.map(l=>l.length))*13,x=Math.max(demi-bord,Math.min(bord-demi,bord*.84*Math.cos(a))),y=bord*.84*Math.sin(a)*ey;
+    const long=Math.max(...lignes.map(l=>l.length));
     const t=s('text',{class:'zone'});
-    lignes.forEach((l,i)=>t.append(s('tspan',{x,y:y+(i-(lignes.length-1)/2)*48+14},l)));
+    lignes.forEach(l=>t.append(s('tspan',{},l)));
     monde.append(t);
+    // De loin, le nom grossit pour rester lisible, sans sortir de l'arbre.
+    nomsZones.push(taille=>{
+      const demi=long*taille*.28,x=Math.max(demi-bord,Math.min(bord-demi,bord*.84*Math.cos(a))),y=bord*.84*Math.sin(a)*ey;
+      t.style.fontSize=`${taille}px`;
+      [...t.children].forEach((l,i)=>{l.setAttribute('x',x);l.setAttribute('y',y+(i-(lignes.length-1)/2)*taille*1.04+taille*.3)});
+    });
   }
   for(const[a,b]of branches)monde.append(s('line',{class:'branche'+classe(a,b),x1:a.x,y1:a.y,x2:b.x,y2:b.y}));
   for(const[a,b]of liens){
@@ -125,6 +132,8 @@ function arbre(centrerSur=null){
     vue.x=Math.max(-bord,Math.min(bord,vue.x));vue.y=Math.max(-bord*ey,Math.min(bord*ey,vue.y));
     monde.setAttribute('transform',`translate(${L/2} ${H/2}) scale(${vue.k}) translate(${-vue.x} ${-vue.y})`);
     svg.classList.toggle('recul',vue.k<.5);
+    svg.style.setProperty('--recul',1/vue.k);
+    for(const f of nomsZones)f(Math.max(46,13/vue.k));
   };
   function aller(x,y,k){
     cancelAnimationFrame(anim);

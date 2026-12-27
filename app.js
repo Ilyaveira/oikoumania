@@ -1,5 +1,5 @@
 'use strict';
-const APP_V='0.4.2';
+const APP_V='0.5.0';
 const DEBUT=1901,FIN=Math.max(2026,new Date().getFullYear());
 const CLE='oikoumania:v1';
 const AXES=[['periodes','periode','Périodes','toutes'],['themes','theme','Thèmes','tous'],['zones','zone','Zones du monde','toutes'],['niveaux','niveau','Niveaux','tous']];
@@ -220,6 +220,7 @@ function plusLoin(q,verdict){
   return h('section',{class:'loin'},
     verdict&&h('p',{class:'repere'},verdict),
     h('h2',{},'Pour aller plus loin'),
+    carte(q),
     h('p',{},q.contexte),
     q.debat&&h('div',{class:'debat'},h('h3',{},'Ce qui fait débat'),h('p',{},q.debat)),
     h('h3',{},q.sources.length>1?'Sources':'Source'),
@@ -243,9 +244,8 @@ function bilan(){
       ratees.length>0&&h('button',{class:'second',onclick:()=>lancer(ratees,true)},`Reprendre ${ratees.length>1?`les ${ratees.length} questions ratées`:'la question ratée'}`),
       h('button',{class:'second',onclick:()=>arbre()},'Mon arbre de questions'),
       h('h2',{},'Ta partie, dans l’ordre du temps'),
-      h('div',{class:'recap'},chrono.map(r=>h('details',{class:r.ok?'ok':'ko'},
-        h('summary',{},h('b',{},String(r.q.annee)),h('span',{},r.q.question,h('small',{},r.ok?`Juste : ${r.q.choix[0]}`:`Raté. Réponse : ${r.q.choix[0]}`))),
-        plusLoin(r.q))))));
+      h('div',{class:'recap'},chrono.map(r=>h('details',{class:r.ok?'ok':'ko',ontoggle:e=>{const d=e.currentTarget;if(d.open&&!d.querySelector('.loin'))d.append(plusLoin(r.q))}},
+        h('summary',{},h('b',{},String(r.q.annee)),h('span',{},r.q.question,h('small',{},r.ok?`Juste : ${r.q.choix[0]}`:`Raté. Réponse : ${r.q.choix[0]}`))))))));
 }
 
 /* ---------- Progression ---------- */
@@ -266,6 +266,7 @@ function progression(){
 }
 
 /* ---------- Démarrage ---------- */
+fetchCarte();
 Promise.all(['questions.json','taxonomie.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw new Error(f);return r.json()})))
   .then(([q,t])=>{
     Q=q.map(typo);T=t;
