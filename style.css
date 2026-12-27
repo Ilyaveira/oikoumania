@@ -3,12 +3,12 @@
   --nuit:#0e3440;--nuit-doux:#a9c8cc;--or:#f4b23c;
   --fond:#eaf1f1;--carte:#fff;--encre:#10272f;--doux:#4d666d;--ligne:#cbdadb;
   --juste:#17694a;--juste-fond:#dcf1e6;--faux:#a93327;--faux-fond:#fae3df;
-  --debat:#fff3d9;--lien:#0b5f75;--jauge:#a86500;
+  --debat:#fff3d9;--lien:#0b5f75;--barres:#a86500;
   color-scheme:light dark;
 }
 @media (prefers-color-scheme:dark){:root{
   --nuit:#09242d;--fond:#0c1c22;--carte:#142c35;--encre:#e6f0f0;--doux:#a0b7bb;--ligne:#2c4a54;
-  --juste:#6fd3a4;--juste-fond:#123c2d;--faux:#ff9c8e;--faux-fond:#45211d;--debat:#3b3217;--lien:#8fd0de;--jauge:#f4b23c;
+  --juste:#6fd3a4;--juste-fond:#123c2d;--faux:#ff9c8e;--faux-fond:#45211d;--debat:#3b3217;--lien:#8fd0de;--barres:#f4b23c;
 }}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;min-height:100vh;background:var(--fond);color:var(--encre);font:17px/1.5 Bricolage,system-ui,sans-serif}
@@ -61,11 +61,11 @@ details.filtre summary span{font-weight:400;color:var(--doux);text-align:right}
 .repere{color:var(--doux);font-size:15px}
 .entete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 12px}
 .niveau{display:inline-flex;align-items:center;gap:8px;justify-self:start;align-self:center;border:1.5px solid var(--ligne);border-radius:999px;background:var(--carte);padding:4px 12px 4px 10px;font-size:14px;font-weight:650;line-height:1.3;white-space:nowrap}
-.jauge{display:inline-flex;align-items:flex-end;gap:2.5px;height:14px}
-.jauge i{width:4px;height:6px;border-radius:1px;background:var(--ligne)}
-.jauge i:nth-child(2){height:10px}
-.jauge i:nth-child(3){height:14px}
-.jauge i.plein{background:var(--jauge)}
+.barres{display:inline-flex;align-items:flex-end;gap:2.5px;height:14px}
+.barres i{width:4px;height:6px;border-radius:1px;background:var(--ligne)}
+.barres i:nth-child(2){height:10px}
+.barres i:nth-child(3){height:14px}
+.barres i.plein{background:var(--barres)}
 .cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .enonce{font-size:23px;line-height:1.28;font-weight:680;letter-spacing:-.01em;text-wrap:pretty}
 .choix{display:grid;gap:10px}

@@ -185,7 +185,7 @@
   "theme": "regimes",
   "zone": "asie-sud",
   "niveau": 3,
-  "question": "Que prévoit la réforme britannique de 1909 pour les musulmans des Indes ?",
+  "question": "Que prévoit la réforme britannique de 1909 pour les musulmans de l’Empire des Indes ?",
   "choix": [
    "Des électorats séparés de ceux des autres Indiens",
    "Un État indépendant",
@@ -782,7 +782,7 @@
   "theme": "conflits",
   "zone": "asie-sud",
   "niveau": 3,
-  "question": "En août 1946, un an avant la partition, dans quelle ville des émeutes entre hindous et musulmans font-elles des milliers de morts ?",
+  "question": "En août 1946, un an avant le partage de l’Empire britannique des Indes, dans quelle ville des émeutes entre hindous et musulmans font-elles des milliers de morts ?",
   "choix": [
    "Calcutta",
    "Bombay",
@@ -899,7 +899,7 @@
   "theme": "independances",
   "zone": "asie-sud",
   "niveau": 2,
-  "question": "Londres avait prévu de quitter les Indes au plus tard en juin 1948. Que fait le vice-roi Mountbatten en 1947 ?",
+  "question": "Le Royaume-Uni avait prévu de quitter les Indes, sa colonie, au plus tard en juin 1948. Que fait Mountbatten, le dernier vice-roi, en 1947 ?",
   "choix": [
    "Il avance le départ de dix mois",
    "Il le repousse d’un an",
@@ -949,7 +949,7 @@
   "theme": "independances",
   "zone": "asie-sud",
   "niveau": 3,
-  "question": "Quand le tracé de la frontière entre l’Inde et le Pakistan est-il rendu public ?",
+  "question": "Lors du partage de l’Empire britannique des Indes, en août 1947, quand le tracé de la frontière entre l’Inde et le Pakistan est-il rendu public ?",
   "choix": [
    "Deux jours après l’indépendance",
    "Un an avant l’indépendance",
@@ -1192,7 +1192,7 @@
   "theme": "conflits",
   "zone": "amerique-latine",
   "niveau": 3,
-  "question": "Pendant la crise de Cuba, Washington promet en secret de retirer ses propres missiles d’un pays. Lequel ?",
+  "question": "Pendant la crise des missiles de Cuba, en 1962, Washington promet en secret de retirer ses propres missiles d’un pays. Lequel ?",
   "choix": [
    "La Turquie",
    "L’Allemagne de l’Ouest",
@@ -1367,7 +1367,7 @@
   "theme": "economie",
   "zone": "mena",
   "niveau": 2,
-  "question": "Quel événement déclenche l’embargo pétrolier de 1973 ?",
+  "question": "Quel événement pousse des pays arabes à décider l’embargo pétrolier de 1973 ?",
   "choix": [
    "La guerre israélo-arabe d’octobre 1973",
    "La révolution iranienne",

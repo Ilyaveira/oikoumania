@@ -1,5 +1,5 @@
 'use strict';
-const APP_V='0.4.1';
+const APP_V='0.4.2';
 const DEBUT=1901,FIN=Math.max(2026,new Date().getFullYear());
 const CLE='oikoumania:v1';
 const AXES=[['periodes','periode','Périodes','toutes'],['themes','theme','Thèmes','tous'],['zones','zone','Zones du monde','toutes'],['niveaux','niveau','Niveaux','tous']];
@@ -28,8 +28,8 @@ function h(tag,attrs={},...enfants){
 function afficher(...n){app.replaceChildren(...n);scrollTo(0,0);app.querySelector('[tabindex="-1"]')?.focus({preventScroll:true})}
 function melanger(t){t=[...t];for(let i=t.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[t[i],t[j]]=[t[j],t[i]]}return t}
 const nom=(axe,id)=>T[axe].find(x=>x.id===id).nom;
-// Niveau : étiquette avec une jauge à trois barres, pour ne pas le confondre avec le thème
-const niveau=n=>h('span',{class:'niveau'},h('span',{class:'jauge','aria-hidden':'true'},[1,2,3].map(i=>h('i',{class:i<=n&&'plein'}))),h('span',{class:'cache'},'Niveau : '),nom('niveaux',n));
+// Niveau : étiquette avec trois barres, pour ne pas le confondre avec le thème
+const niveau=n=>h('span',{class:'niveau'},h('span',{class:'barres','aria-hidden':'true'},[1,2,3].map(i=>h('i',{class:i<=n&&'plein'}))),h('span',{class:'cache'},'Niveau : '),nom('niveaux',n));
 const pluriel=(n,mot)=>`${n} ${mot}${n>1?'s':''}`;
 
 /* ---------- Tirage ---------- */
@@ -85,12 +85,16 @@ function blocFiltre([axe,,titre,tout],maj){
   return h('details',{class:'filtre'},h('summary',{},titre,resume),h('div',{class:'puces'},puces));
 }
 
+// Espaces insécables autour de la ponctuation française, pour éviter un « ou un ? seul en bout de ligne.
+const typo=x=>typeof x==='string'?(/^https?:/.test(x)?x:x.replace(/« /g,'«\u00a0').replace(/ ([»?!:;%])/g,'\u00a0$1'))
+  :Array.isArray(x)?x.map(typo):x&&typeof x==='object'?Object.fromEntries(Object.entries(x).map(([k,v])=>[k,typo(v)])):x;
+
 /* ---------- Partie ---------- */
 // Partie sans fin : les questions s'enchaînent jusqu'à « Arrêter ». Une fois toutes posées, un nouveau tour commence.
 // Révision des erreurs (unTour) : chaque question est posée une seule fois, puis le bilan s'affiche.
 function lancer(pool,unTour=false){
   if(!pool.length)return;
-  partie={pool,unTour,posees:new Set(),q:null,res:[],fil:null};
+  partie={pool,unTour,posees:new Set(),q:null,res:[],fil:null,attente:false};
   avancer();
 }
 const restantes=()=>partie.pool.filter(q=>!partie.posees.has(q.id));
@@ -108,23 +112,21 @@ function avancer(){
   poser();
 }
 // Suivre une piste depuis « Pour aller plus loin » : la question compte dans la partie, puis « Question suivante » reprend le tirage.
-function suivrePiste(id){
-  partie.fil.suivi=true;
+function suivrePiste(id,fil){
+  // Une question en cours, laissée sans réponse, pourra revenir plus tard.
+  if(partie.attente)partie.posees.delete(partie.q.id);
+  partie.fil=fil;
+  fil.suivi=true;
   partie.q=Q.find(q=>q.id===id);
   partie.posees.add(id);
   poser();
 }
 const TYPES={avant:'Avant',comprendre:'Comprendre',apres:'Après'};
-function blocPistes(q){
-  const fil=partie.fil;
-  fil.faites.add(q.id);
-  const propres=(q.liens||[]).filter(l=>!fil.faites.has(l.id));
-  // Les pistes laissées de côté depuis le début du sujet restent proposées.
-  const autres=fil.pistes.filter(l=>!fil.faites.has(l.id)&&!propres.some(p=>p.id===l.id));
-  fil.pistes=[...propres,...autres];
-  if(!fil.pistes.length)return null;
-  const ligne=(l,type)=>h('button',{type:'button',class:'piste',onclick:()=>suivrePiste(l.id)},type&&h('small',{},TYPES[l.type]),h('span',{},l.texte));
+// Questions liées : les trois premières, puis les autres à la demande.
+function sectionPistes(propres,autres,suivre){
+  const ligne=(l,type)=>h('button',{type:'button',class:'piste',onclick:()=>suivre(l.id)},type&&h('small',{},TYPES[l.type]),h('span',{},l.texte));
   const lignes=[...propres.map(l=>ligne(l,true)),...autres.map(l=>ligne(l,false))];
+  if(!lignes.length)return null;
   const liste=h('div',{class:'pistes'},lignes.slice(0,3));
   if(lignes.length>3){
     const plus=h('button',{type:'button',class:'discret',onclick:()=>{plus.remove();liste.append(...lignes.slice(3));lignes[3].focus()}},`Voir ${lignes.length-3>1?`${lignes.length-3} autres pistes`:'une autre piste'}`);
@@ -132,43 +134,82 @@ function blocPistes(q){
   }
   return h('section',{class:'suite'},h('h2',{},'Continuer sur ce sujet'),liste);
 }
-function barre(){
-  const quitter=()=>partie.res.length?bilan():accueil();
-  return h('div',{class:'barre'},h('button',{onclick:quitter},'Arrêter'),
-    h('span',{},partie.fil.suivi?'Sur le même sujet':partie.unTour?`Question ${partie.pool.filter(q=>partie.posees.has(q.id)).length} sur ${partie.pool.length}`:`Question ${partie.res.length+1}`));
+function blocPistes(q,fil){
+  fil.faites.add(q.id);
+  const propres=(q.liens||[]).filter(l=>!fil.faites.has(l.id));
+  // Les pistes laissées de côté depuis le début du sujet restent proposées.
+  const autres=fil.pistes.filter(l=>!fil.faites.has(l.id)&&!propres.some(p=>p.id===l.id));
+  fil.pistes=[...propres,...autres];
+  return sectionPistes(propres,autres,id=>suivrePiste(id,fil));
 }
-function poser(){
-  const q=partie.q;
-  const faites=partie.res.map(r=>({an:r.q.annee,ok:r.ok}));
-  const zoneFrise=h('div',{},frise(faites));
-  const suite=h('div',{class:'corps',style:'padding:0','aria-live':'polite'});
-  // Dans questions.json, la bonne réponse est toujours la première : l'ordre est mélangé ici.
-  const boutons=melanger(q.choix).map(c=>h('button',{type:'button',onclick:()=>repondre(c)},h('span',{},c)));
-  function repondre(c){
-    const ok=c===q.choix[0];
-    noter(q,ok);
-    partie.res.push({q,ok,donnee:c});
-    for(const b of boutons){
-      const t=b.firstChild.textContent;
-      b.disabled=true;
-      if(t===q.choix[0]){b.classList.add('bonne');b.append(h('em',{},ok?'Bonne réponse':'La réponse'))}
-      else if(t===c){b.classList.add('mauvaise');b.append(h('em',{},'Ton choix'))}
-      else b.classList.add('autre');
-    }
-    zoneFrise.replaceChildren(frise([...faites,{an:q.annee,ok,neuf:true}]));
-    const derniere=partie.unTour&&!restantes().length;
-    const suivant=h('button',{class:'principal',onclick:avancer},derniere?'Voir le bilan':'Question suivante');
-    const pistes=blocPistes(q);
-    suite.replaceChildren(plusLoin(q,ok?'Bonne réponse.':`La réponse était : ${q.choix[0]}.`),...(pistes?[pistes]:[]),suivant,
-      ...(derniere?[]:[partie.arbre?h('button',{class:'second',onclick:()=>arbre(q.id)},'Retour à mon arbre'):h('button',{class:'second',onclick:bilan},'Arrêter et voir le bilan')]));
-  }
+// `rang` : position de la question affichée dans la partie (partie.res.length pour une question sans réponse).
+function barre(rang,etiquette){
+  const quitter=()=>partie.res.length?bilan():accueil();
+  return h('div',{class:'barre'},
+    rang>0?h('button',{onclick:()=>revoir(rang-1)},'← Précédent'):h('span'),
+    h('span',{},etiquette),
+    h('button',{onclick:quitter},'Arrêter'));
+}
+const pointsFrise=n=>partie.res.slice(0,n).map(r=>({an:r.q.annee,ok:r.ok}));
+function ecranQuestion(q,rang,etiquette,zoneFrise,boutons,suite){
   afficher(
-    h('header',{class:'bandeau'},barre(),zoneFrise),
+    h('header',{class:'bandeau'},barre(rang,etiquette),zoneFrise),
     h('div',{class:'corps'},
       h('div',{class:'entete'},h('p',{class:'repere'},nom('themes',q.theme)),niveau(q.niveau)),
       h('h1',{class:'enonce',tabindex:'-1'},q.question),
       h('div',{class:'choix'},boutons),
       suite));
+}
+const boutonsChoix=(ordre,clic)=>ordre.map(c=>h('button',{type:'button',onclick:()=>clic(c)},h('span',{},c)));
+const zoneSuite=()=>h('div',{class:'corps',style:'padding:0','aria-live':'polite'});
+function poser(){
+  const q=partie.q,rang=partie.res.length;
+  // Dans questions.json, la bonne réponse est toujours la première : l'ordre est mélangé ici, et gardé si on revient à la question.
+  if(!partie.attente||partie.ordre?.q!==q)partie.ordre={q,choix:melanger(q.choix)};
+  partie.attente=true;
+  const etiquette=partie.fil.suivi?'Même sujet':partie.unTour?`Question ${partie.pool.filter(q=>partie.posees.has(q.id)).length} sur ${partie.pool.length}`:`Question ${rang+1}`;
+  const zoneFrise=h('div',{},frise(pointsFrise(rang))),suite=zoneSuite();
+  const boutons=boutonsChoix(partie.ordre.choix,c=>{
+    const ok=c===q.choix[0];
+    noter(q,ok);
+    partie.res.push({q,ok,donnee:c,choix:partie.ordre.choix,fil:partie.fil,etiquette});
+    partie.attente=false;
+    marquer(boutons,q,c);
+    zoneFrise.replaceChildren(frise([...pointsFrise(rang),{an:q.annee,ok,neuf:true}]));
+    suite.replaceChildren(...apresReponse(rang));
+  });
+  ecranQuestion(q,rang,etiquette,zoneFrise,boutons,suite);
+}
+// Revenir sur une question déjà répondue : la réponse donnée reste affichée et ne peut plus changer.
+function revoir(rang){
+  const{q,donnee,choix,etiquette}=partie.res[rang],boutons=boutonsChoix(choix,()=>{}),suite=zoneSuite();
+  marquer(boutons,q,donnee);
+  suite.append(...apresReponse(rang));
+  ecranQuestion(q,rang,etiquette,h('div',{},frise(pointsFrise(rang+1))),boutons,suite);
+}
+function marquer(boutons,q,donnee){
+  const ok=donnee===q.choix[0];
+  for(const b of boutons){
+    const t=b.firstChild.textContent;
+    b.disabled=true;
+    if(t===q.choix[0]){b.classList.add('bonne');b.append(h('em',{},ok?'Bonne réponse':'La réponse'))}
+    else if(t===donnee){b.classList.add('mauvaise');b.append(h('em',{},'Ton choix'))}
+    else b.classList.add('autre');
+  }
+}
+function apresReponse(rang){
+  const{q,ok,fil}=partie.res[rang];
+  const dernierRang=rang===partie.res.length-1;
+  const fin=dernierRang&&!partie.attente&&partie.unTour&&!restantes().length;
+  const[texte,clic]=!dernierRang?['Question suivante',()=>revoir(rang+1)]
+    :partie.attente?['Revenir à la question en cours',poser]
+    :[fin?'Voir le bilan':'Question suivante',avancer];
+  return[
+    plusLoin(q,ok?'Bonne réponse.':`La réponse était : ${q.choix[0]}.`),
+    blocPistes(q,fil),
+    h('button',{class:'principal',onclick:clic},texte),
+    !fin&&(partie.arbre?h('button',{class:'second',onclick:()=>arbre(q.id)},'Retour à mon arbre'):h('button',{class:'second',onclick:bilan},'Arrêter et voir le bilan'))
+  ].filter(Boolean);
 }
 function noter(q,ok){
   const s=mem.suivi[q.id]||{vues:0,justes:0};
@@ -227,7 +268,7 @@ function progression(){
 /* ---------- Démarrage ---------- */
 Promise.all(['questions.json','taxonomie.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw new Error(f);return r.json()})))
   .then(([q,t])=>{
-    Q=q;T=t;
+    Q=q.map(typo);T=t;
     // Oublier les filtres qui n'existent plus dans la taxonomie.
     for(const[axe]of AXES)mem.filtres[axe]=filtre(axe).filter(id=>T[axe].some(x=>x.id===id));
     accueil();

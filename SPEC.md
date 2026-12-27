@@ -2,7 +2,7 @@
 
 ## Décisions d'Apolline
 - Nom : Oikoumania. Mode solo. Langue : français.
-- Partie sans fin (27/12/2026, à la place des 10 questions du prototype) : les questions s'enchaînent, « Arrêter » mène au bilan. Toutes les questions sont posées avant qu'une revienne. Seule la révision des erreurs a une fin.
+- Partie sans fin (27/12/2026, à la place des 10 questions du prototype) : les questions s'enchaînent, « Arrêter » mène au bilan. Toutes les questions sont posées avant qu'une revienne. Seule la révision des erreurs a une fin. « Précédent » rouvre les questions déjà répondues de la partie, réponse affichée et non modifiable.
 - Questions liées (27/12/2026) : depuis « Pour aller plus loin », on peut continuer sur le même sujet avec une question plus précise ou qui ajoute du contexte (ce qui précède, les responsabilités, les suites jusqu'à aujourd'hui).
 - L'arbre (27/12/2026) : la progression se voit comme un immense arbre de questions reliées, dans l'esprit de l'arbre de talents de Path of Exile.
 - C'est avant tout un jeu de quiz ; chaque question est suivie d'un petit « Pour aller plus loin » qui donne du contexte.
@@ -30,6 +30,7 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Aucun fait de mémoire : chaque affirmation de la question et du contexte vient d'une source citée.
 - `verification` : `page` si la page a été consultée, `extrait` si seul l'extrait d'un moteur de recherche l'a été (affiché « page non relue » dans le jeu).
 - Préférer une source institutionnelle ou universitaire ; Wikipédia est acceptée en complément ou à défaut. Une source officielle d'un État reflète son point de vue : croiser sur les sujets sensibles.
+- Énoncé compréhensible seul (demande d'Apolline, 27/12/2026) : on peut arriver sur une question par le tirage, l'arbre ou un lien. Nommer le pays, l'événement et l'époque (« le partage de l'Empire britannique des Indes », pas « la partition »).
 - Fourchettes : donner les deux bornes quand les bilans varient.
 - `debat` : à remplir quand les faits, les causes ou le statut juridique sont contestés. Attribuer chaque position, sans trancher à la place du lecteur, mais sans mettre un fait établi au rang d'opinion.
 - Vocabulaire simple et neutre ; contexte de 2 à 4 phrases.
@@ -46,6 +47,7 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 ## L'arbre (`arbre.js`)
 - Distance au centre = époque ; secteur = zone du monde ; traits fins = branche de la zone ; courbes = `liens`. Plus une question a de liens, plus elle est grosse.
 - États : à découvrir, à portée (liée à une question réussie), réussie, à revoir. Un trait s'allume quand ses deux bouts sont réussis.
+- La fiche d'une question réussie montre le contexte et les questions liées, comme juste après une réponse.
 - Aucune question n'est verrouillée. L'année et l'énoncé d'une question jamais vue ne sont pas montrés : l'année peut être la réponse.
 - Le placement est calculé à partir des questions : rien à saisir à la main quand on en ajoute.
 

@@ -187,7 +187,8 @@ function arbre(centrerSur=null){
       niveau(q.niveau),
       e==='juste'&&h('p',{},`Réponse : ${q.choix[0]}`)||'',
       h('button',{class:'principal',onclick:()=>jouerDepuisArbre(q)},e==='inconnu'?'Jouer cette question':'Rejouer cette question'),
-      ...(e==='juste'?[plusLoin(q)]:[]));
+      // Une fois la question réussie, on retrouve le contexte et les questions liées, comme après une réponse.
+      ...(e==='juste'?[plusLoin(q),sectionPistes(q.liens||[],[],id=>{const v=parId.get(id);etat(v)==='juste'?choisir(v):jouerDepuisArbre(v.q)})].filter(Boolean):[]));
     fiche.hidden=false;fiche.scrollTop=0;
     const k=Math.max(vue.k,.8);
     aller(n.x,n.y+Math.min(fiche.offsetHeight,H*.55)/2/k,k); // garder la question visible au-dessus de la fiche
