@@ -384,6 +384,11 @@
     "type": "apres",
     "id": "nuit-de-cristal",
     "texte": "Quand les nazis sont-ils passés à la violence de masse contre les Juifs ?"
+   },
+   {
+    "type": "apres",
+    "id": "balfour-1917",
+    "texte": "Qu’avait promis Londres au mouvement sioniste ?"
    }
   ],
   "sources": [
@@ -398,6 +403,63 @@
     "titre": "Affaire Dreyfus",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Affaire_Dreyfus",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "algesiras-1906",
+  "annee": 1906,
+  "periode": "1901-1918",
+  "theme": "diplomatie",
+  "zone": "europe",
+  "niveau": 3,
+  "question": "De quel pays douze États européens et les États-Unis discutent-ils à Algésiras, en Espagne, en 1906 ?",
+  "choix": [
+   "Du Maroc",
+   "De l’Égypte",
+   "De la Tunisie",
+   "De la Libye"
+  ],
+  "contexte": "La conférence fait suite à une crise entre la France et l’Allemagne, l’année précédente. Elle place l’économie du Maroc sous un régime international, tout en reconnaissant une position privilégiée à la France et à l’Espagne.",
+  "carte": {
+   "pays": [
+    "MAR",
+    "ESP"
+   ],
+   "lieux": [
+    [
+     -5.45,
+     36.13,
+     "Algésiras"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "agadir-1911",
+    "texte": "Quel bateau a failli mettre le feu à l’Europe en 1911 ?"
+   },
+   {
+    "type": "apres",
+    "id": "protectorat-maroc-1912",
+    "texte": "Comment le Maroc est-il passé sous domination étrangère ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Conférence d’Algésiras",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/conf%C3%A9rence_d_Alg%C3%A9siras/104811",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Conférence d'Algésiras",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_d'Alg%C3%A9siras",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -742,6 +804,134 @@
   ]
  },
  {
+  "id": "agadir-1911",
+  "annee": 1911,
+  "periode": "1901-1918",
+  "theme": "diplomatie",
+  "zone": "mena",
+  "niveau": 3,
+  "question": "Qu’envoie l’Allemagne à Agadir, au Maroc, en juillet 1911, pour impressionner la France ?",
+  "choix": [
+   "Une canonnière",
+   "Un dirigeable",
+   "Un sous-marin",
+   "Une armée de 10 000 hommes"
+  ],
+  "contexte": "L’arrivée de la « Panther » provoque la deuxième crise marocaine entre la France et l’Allemagne. Un accord est signé le 4 novembre 1911 : l’Allemagne obtient un accès au Congo et ne s’oppose plus à un protectorat français sur le Maroc.",
+  "carte": {
+   "pays": [
+    "MAR"
+   ],
+   "lieux": [
+    [
+     -9.6,
+     30.42,
+     "Agadir"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "algesiras-1906",
+    "texte": "Pourquoi les grandes puissances se sont-elles réunies à Algésiras ?"
+   },
+   {
+    "type": "apres",
+    "id": "protectorat-maroc-1912",
+    "texte": "Comment le Maroc est-il passé sous domination étrangère ?"
+   },
+   {
+    "type": "apres",
+    "id": "sarajevo-1914",
+    "texte": "Quel attentat a déclenché la Première Guerre mondiale ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Agadir",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/Agadir/104201",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Coup d'Agadir",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coup_d'Agadir",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "libye-1911",
+  "annee": 1911,
+  "periode": "1901-1918",
+  "theme": "conflits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel pays européen déclare la guerre à l’Empire ottoman en septembre 1911 pour s’emparer de l’actuelle Libye ?",
+  "choix": [
+   "L’Italie",
+   "La France",
+   "L’Espagne",
+   "L’Allemagne"
+  ],
+  "contexte": "L’Italie veut elle aussi un territoire en Afrique du Nord, après la France en Tunisie et le Royaume-Uni en Égypte. Pendant cette guerre, un pilote italien largue quatre grenades sur les troupes ottomanes : c’est le premier bombardement aérien de l’histoire. Vaincu en 1912, l’Empire ottoman cède la région.",
+  "carte": {
+   "pays": [
+    "LBY",
+    "ITA"
+   ],
+   "lieux": [
+    [
+     13.18,
+     32.88,
+     "Tripoli"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "sarajevo-1914",
+    "texte": "Quel attentat a déclenché la Première Guerre mondiale ?"
+   },
+   {
+    "type": "apres",
+    "id": "mussolini-1922",
+    "texte": "Comment le fascisme est-il arrivé au pouvoir en Italie ?"
+   },
+   {
+    "type": "apres",
+    "id": "libye-2011",
+    "texte": "Quel dirigeant la révolte libyenne a-t-elle renversé ?"
+   },
+   {
+    "type": "apres",
+    "id": "el-alamein-1942",
+    "texte": "Quelle bataille a sauvé l’Égypte de l’armée allemande ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Guerre italo-turque (1911-1912)",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/guerre_italo-turque/125340",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Guerre italo-turque",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_italo-turque",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "chine-republique",
   "annee": 1912,
   "periode": "1901-1918",
@@ -900,6 +1090,79 @@
   ]
  },
  {
+  "id": "protectorat-maroc-1912",
+  "annee": 1912,
+  "periode": "1901-1918",
+  "theme": "independances",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Que devient le Maroc par le traité de Fès, signé en mars 1912 ?",
+  "choix": [
+   "Un protectorat français",
+   "Une république",
+   "Une province ottomane",
+   "Une colonie allemande"
+  ],
+  "contexte": "Le traité est signé par le sultan Moulay Abdelhafid et un diplomate français. Hubert Lyautey est nommé résident général. Le nord du pays est administré par l’Espagne.",
+  "carte": {
+   "pays": [
+    "MAR"
+   ],
+   "lieux": [
+    [
+     -5.0,
+     34.03,
+     "Fès"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "agadir-1911",
+    "texte": "Quel bateau a failli mettre le feu à l’Europe en 1911 ?"
+   },
+   {
+    "type": "apres",
+    "id": "rif-1926",
+    "texte": "Qui s’est révolté contre les Espagnols et les Français au Maroc ?"
+   },
+   {
+    "type": "apres",
+    "id": "maroc-tunisie-1956",
+    "texte": "Quand la France a-t-elle dû renoncer à ses protectorats d’Afrique du Nord ?"
+   },
+   {
+    "type": "avant",
+    "id": "algesiras-1906",
+    "texte": "Pourquoi les grandes puissances se sont-elles réunies à Algésiras ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Maroc",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/pays/Maroc/132004",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Signature d'une déclaration commune reconnaissant l'indépendance du Maroc",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/341",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Traité de Fès",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_F%C3%A8s",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "sarajevo-1914",
   "annee": 1914,
   "periode": "1901-1918",
@@ -928,6 +1191,11 @@
   },
   "liens": [
    {
+    "type": "avant",
+    "id": "agadir-1911",
+    "texte": "Quel bateau a failli mettre le feu à l’Europe en 1911 ?"
+   },
+   {
     "type": "apres",
     "id": "sdn-etats-unis",
     "texte": "Quelle organisation naît après la guerre pour préserver la paix ?"
@@ -946,6 +1214,11 @@
     "type": "apres",
     "id": "gallipoli-1915",
     "texte": "Pourquoi l’Australie se souvient-elle d’une bataille en Turquie ?"
+   },
+   {
+    "type": "avant",
+    "id": "libye-1911",
+    "texte": "Qui a colonisé la Libye ?"
    }
   ],
   "sources": [
@@ -1007,6 +1280,11 @@
     "type": "apres",
     "id": "haut-karabakh-2020",
     "texte": "Pourquoi les Arméniens ont-ils fui le Haut-Karabakh ?"
+   },
+   {
+    "type": "apres",
+    "id": "echange-1923",
+    "texte": "Pourquoi des villes grecques et turques ont-elles changé d’habitants ?"
    },
    {
     "type": "apres",
@@ -1141,6 +1419,11 @@
     "type": "apres",
     "id": "anzus-1951",
     "texte": "L’Océanie a-t-elle son « OTAN » ?"
+   },
+   {
+    "type": "apres",
+    "id": "verdun-1916",
+    "texte": "Quelle bataille symbolise la Grande Guerre en France ?"
    }
   ],
   "sources": [
@@ -1197,6 +1480,21 @@
     "type": "apres",
     "id": "balfour-1917",
     "texte": "Qu’avait promis Londres au mouvement sioniste ?"
+   },
+   {
+    "type": "apres",
+    "id": "versailles-1919",
+    "texte": "Qu’imposait à l’Allemagne la paix de 1919 ?"
+   },
+   {
+    "type": "apres",
+    "id": "lawrence-1918",
+    "texte": "Un Britannique a-t-il aidé la révolte arabe contre les Ottomans ?"
+   },
+   {
+    "type": "apres",
+    "id": "san-remo-1920",
+    "texte": "Comment l’Europe s’est-elle partagé le Proche-Orient après 1918 ?"
    }
   ],
   "sources": [
@@ -1253,6 +1551,11 @@
     "type": "apres",
     "id": "armistice-1918",
     "texte": "Comment les combats de 14-18 se sont-ils arrêtés ?"
+   },
+   {
+    "type": "avant",
+    "id": "gallipoli-1915",
+    "texte": "Pourquoi l’Australie se souvient-elle d’une bataille en Turquie ?"
    }
   ],
   "sources": [
@@ -1304,6 +1607,21 @@
     "type": "apres",
     "id": "israel-1948",
     "texte": "Comment est né l’État d’Israël ?"
+   },
+   {
+    "type": "avant",
+    "id": "dreyfus-1906",
+    "texte": "Quelle erreur judiciaire a divisé la France au début du siècle ?"
+   },
+   {
+    "type": "apres",
+    "id": "san-remo-1920",
+    "texte": "Comment l’Europe s’est-elle partagé le Proche-Orient après 1918 ?"
+   },
+   {
+    "type": "apres",
+    "id": "exodus-1947",
+    "texte": "Quel navire a ému le monde entier en 1947 ?"
    }
   ],
   "sources": [
@@ -1546,6 +1864,11 @@
     "texte": "Quelle bataille symbolise la Grande Guerre en France ?"
    },
    {
+    "type": "comprendre",
+    "id": "lawrence-1918",
+    "texte": "Un Britannique a-t-il aidé la révolte arabe contre les Ottomans ?"
+   },
+   {
     "type": "apres",
     "id": "versailles-1919",
     "texte": "Qu’imposait à l’Allemagne la paix de 1919 ?"
@@ -1626,6 +1949,84 @@
   ]
  },
  {
+  "id": "lawrence-1918",
+  "annee": 1918,
+  "periode": "1901-1918",
+  "theme": "conflits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel agent britannique accompagne la révolte arabe contre les Ottomans jusqu’à la prise de Damas, en octobre 1918 ?",
+  "choix": [
+   "Thomas Edward Lawrence",
+   "Winston Churchill",
+   "Arthur Balfour",
+   "Bernard Montgomery"
+  ],
+  "contexte": "« Lawrence d’Arabie » agit aux côtés de Fayçal, fils de Hussein, le chérif de La Mecque. Les Arabes espèrent un grand royaume indépendant. Mais Londres et Paris refusent de reconnaître Fayçal comme roi de Syrie, et les Français le chassent de Damas en 1920.",
+  "carte": {
+   "pays": [
+    "SYR"
+   ],
+   "lieux": [
+    [
+     39.83,
+     21.42,
+     "La Mecque"
+    ],
+    [
+     36.29,
+     33.51,
+     "Damas"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "sykes-picot",
+    "texte": "Qui a dessiné le Proche-Orient pendant la Première Guerre mondiale ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "armistice-1918",
+    "texte": "Comment les combats de 14-18 se sont-ils arrêtés ?"
+   },
+   {
+    "type": "apres",
+    "id": "san-remo-1920",
+    "texte": "Comment l’Europe s’est-elle partagé le Proche-Orient après 1918 ?"
+   },
+   {
+    "type": "apres",
+    "id": "arabie-1932",
+    "texte": "Quel pays doit son nom à une famille royale ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Thomas Edward Lawrence, dit Lawrence d’Arabie",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Thomas_Edward_Lawrence/129110",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Faysal Ier",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Faysal_I_er/119176",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolte arabe de 1916-1918",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_arabe_de_1916-1918",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "versailles-1919",
   "annee": 1919,
   "periode": "1919-1938",
@@ -1673,6 +2074,21 @@
     "type": "avant",
     "id": "quatorze-points",
     "texte": "Quelle paix voulait le président Wilson ?"
+   },
+   {
+    "type": "apres",
+    "id": "san-remo-1920",
+    "texte": "Comment l’Europe s’est-elle partagé le Proche-Orient après 1918 ?"
+   },
+   {
+    "type": "avant",
+    "id": "sykes-picot",
+    "texte": "Qui a dessiné le Proche-Orient pendant la Première Guerre mondiale ?"
+   },
+   {
+    "type": "apres",
+    "id": "lausanne-1923",
+    "texte": "Comment sont nées les frontières de la Turquie ?"
    }
   ],
   "sources": [
@@ -1828,6 +2244,88 @@
   ]
  },
  {
+  "id": "san-remo-1920",
+  "annee": 1920,
+  "periode": "1919-1938",
+  "theme": "diplomatie",
+  "zone": "europe",
+  "niveau": 3,
+  "question": "Que se répartissent la France et le Royaume-Uni à la conférence de San Remo, en Italie, en avril 1920 ?",
+  "choix": [
+   "Des territoires arabes de l’ancien Empire ottoman",
+   "Les colonies allemandes d’Afrique",
+   "Les îles grecques",
+   "Les mines de charbon de la Ruhr"
+  ],
+  "contexte": "Le Royaume-Uni reçoit un mandat sur la Palestine et la Mésopotamie, l’actuel Irak. La France en reçoit un sur la Syrie et le Liban. En principe, ces mandats sont exercés au nom de la Société des Nations.",
+  "carte": {
+   "pays": [
+    "SYR",
+    "LBN",
+    "IRQ",
+    "ISR",
+    "PSE"
+   ],
+   "lieux": [
+    [
+     7.77,
+     43.82,
+     "San Remo"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "sykes-picot",
+    "texte": "Qui a dessiné le Proche-Orient pendant la Première Guerre mondiale ?"
+   },
+   {
+    "type": "apres",
+    "id": "syrie-1946",
+    "texte": "Quand la Syrie est-elle devenue indépendante ?"
+   },
+   {
+    "type": "avant",
+    "id": "versailles-1919",
+    "texte": "Qu’imposait à l’Allemagne la paix de 1919 ?"
+   },
+   {
+    "type": "avant",
+    "id": "balfour-1917",
+    "texte": "Qu’avait promis Londres au mouvement sioniste ?"
+   },
+   {
+    "type": "avant",
+    "id": "lawrence-1918",
+    "texte": "Un Britannique a-t-il aidé la révolte arabe contre les Ottomans ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Conférence de San Remo (avril 1920)",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/conf%C3%A9rence_de_San_Remo/143086",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Proclamation d'indépendance de la Syrie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/653",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Conférence de San Remo",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_San_Remo",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mussolini-1922",
   "annee": 1922,
   "periode": "1919-1938",
@@ -1856,6 +2354,11 @@
   },
   "liens": [
    {
+    "type": "avant",
+    "id": "libye-1911",
+    "texte": "Qui a colonisé la Libye ?"
+   },
+   {
     "type": "apres",
     "id": "ethiopie-1935",
     "texte": "Quel pays d’Afrique a été envahi à la veille de la Seconde Guerre mondiale ?"
@@ -1864,6 +2367,11 @@
     "type": "apres",
     "id": "hitler-1933",
     "texte": "Comment Hitler est-il arrivé au pouvoir ?"
+   },
+   {
+    "type": "apres",
+    "id": "el-alamein-1942",
+    "texte": "Quelle bataille a sauvé l’Égypte de l’armée allemande ?"
    }
   ],
   "sources": [
@@ -1878,6 +2386,74 @@
     "titre": "Marche sur Rome",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Marche_sur_Rome",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "egypte-1922",
+  "annee": 1922,
+  "periode": "1919-1938",
+  "theme": "independances",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "De quel pays l’Égypte devient-elle indépendante en février 1922, avec une souveraineté encore limitée ?",
+  "choix": [
+   "Du Royaume-Uni",
+   "De la France",
+   "De l’Italie",
+   "De la Turquie"
+  ],
+  "contexte": "Londres met fin à son protectorat après la révolution égyptienne de 1919, mais garde son influence dans plusieurs domaines importants. Le roi Fouad Ier s’efforce de gouverner en accord avec Londres et s’oppose au Wafd, le parti favorable à l’indépendance.",
+  "carte": {
+   "pays": [
+    "EGY"
+   ],
+   "lieux": [
+    [
+     31.24,
+     30.04,
+     "Le Caire"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "suez-nasser",
+    "texte": "Pourquoi Suez a-t-il provoqué une crise mondiale ?"
+   },
+   {
+    "type": "apres",
+    "id": "el-alamein-1942",
+    "texte": "Quelle bataille a sauvé l’Égypte de l’armée allemande ?"
+   },
+   {
+    "type": "apres",
+    "id": "statut-westminster",
+    "texte": "Quand le Canada et l’Australie sont-ils devenus vraiment souverains ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Fuad Ier",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Fuad_I_er/120497",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise du canal de Suez",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/56",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Déclaration unilatérale d'indépendance de l'Égypte",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_unilat%C3%A9rale_d'ind%C3%A9pendance_de_l'%C3%89gypte",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -1917,6 +2493,11 @@
     "texte": "Quel crime de 1915 a contribué à créer le mot « génocide » ?"
    },
    {
+    "type": "comprendre",
+    "id": "echange-1923",
+    "texte": "Pourquoi des villes grecques et turques ont-elles changé d’habitants ?"
+   },
+   {
     "type": "apres",
     "id": "turquie-alphabet",
     "texte": "Jusqu’où Mustafa Kemal a-t-il transformé la Turquie ?"
@@ -1927,9 +2508,19 @@
     "texte": "Pourquoi l’Australie se souvient-elle d’une bataille en Turquie ?"
    },
    {
+    "type": "avant",
+    "id": "versailles-1919",
+    "texte": "Qu’imposait à l’Allemagne la paix de 1919 ?"
+   },
+   {
     "type": "apres",
     "id": "turquie-2016",
     "texte": "Que s’est-il passé en Turquie dans la nuit du 15 juillet 2016 ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-ue-2005",
+    "texte": "Qui attend depuis des décennies à la porte de l’Union européenne ?"
    }
   ],
   "sources": [
@@ -1951,6 +2542,139 @@
     "titre": "Traité de Lausanne (1923)",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Lausanne_(1923)",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "echange-1923",
+  "annee": 1923,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 3,
+  "question": "Que décident la Grèce et la Turquie pour leurs minorités, avec le traité de Lausanne de 1923 ?",
+  "choix": [
+   "De les échanger de force",
+   "De leur accorder l’autonomie",
+   "De leur donner la double nationalité",
+   "De les installer à Chypre"
+  ],
+  "contexte": "La Grèce vient de perdre une guerre contre la Turquie de Mustafa Kemal. Plus d’un million de chrétiens d’Anatolie partent pour la Grèce, et environ 500 000 musulmans font le chemin inverse. Les Grecs d’Istanbul et les Turcs de Thrace occidentale peuvent rester.",
+  "carte": {
+   "pays": [
+    "GRC",
+    "TUR"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "genocide-armenien",
+    "texte": "Quel crime de 1915 a contribué à créer le mot « génocide » ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "lausanne-1923",
+    "texte": "Comment sont nées les frontières de la Turquie ?"
+   },
+   {
+    "type": "apres",
+    "id": "chypre-1974",
+    "texte": "Quelle île de Méditerranée est encore divisée ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "partition-indes",
+    "texte": "Que sont devenues les Indes britanniques ?"
+   },
+   {
+    "type": "apres",
+    "id": "chypre-1960",
+    "texte": "Pourquoi Grecs et Turcs s’opposent-ils à Chypre ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Grèce, histoire de la Grèce moderne",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Gr%C3%A8ce_histoire_de_la_Gr%C3%A8ce_moderne/185876",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Grande Catastrophe",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Grande_Catastrophe",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "rif-1926",
+  "annee": 1926,
+  "periode": "1919-1938",
+  "theme": "conflits",
+  "zone": "mena",
+  "niveau": 3,
+  "question": "Quel chef de la révolte du Rif, dans le nord du Maroc, se rend aux Français en mai 1926 ?",
+  "choix": [
+   "Abd el-Krim",
+   "Habib Bourguiba",
+   "Omar al-Mokhtar",
+   "Messali Hadj"
+  ],
+  "contexte": "Il avait infligé aux Espagnols une lourde défaite à Anoual, en 1921. La France et l’Espagne unissent leurs armées pour le vaincre, avec le maréchal Pétain côté français. L’armée espagnole emploie des armes chimiques.",
+  "carte": {
+   "pays": [
+    "MAR"
+   ],
+   "lieux": [
+    [
+     -3.58,
+     34.98,
+     "Anoual"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "protectorat-maroc-1912",
+    "texte": "Comment le Maroc est-il passé sous domination étrangère ?"
+   },
+   {
+    "type": "apres",
+    "id": "maroc-tunisie-1956",
+    "texte": "Quand la France a-t-elle dû renoncer à ses protectorats d’Afrique du Nord ?"
+   },
+   {
+    "type": "apres",
+    "id": "franco-1975",
+    "texte": "Comment l’Espagne est-elle sortie de la dictature ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Abd el-Krim",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Abd_el-Krim/103761",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Campagnes du Rif (1921-1926)",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/campagnes_du_Rif/141004",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Guerre du Rif",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_du_Rif",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -2259,6 +2983,11 @@
   },
   "liens": [
    {
+    "type": "avant",
+    "id": "egypte-1922",
+    "texte": "Quand l’Égypte est-elle devenue indépendante ?"
+   },
+   {
     "type": "apres",
     "id": "barbade-2021",
     "texte": "Un pays peut-il renvoyer la reine d’Angleterre ?"
@@ -2380,6 +3109,11 @@
    ]
   },
   "liens": [
+   {
+    "type": "avant",
+    "id": "lawrence-1918",
+    "texte": "Un Britannique a-t-il aidé la révolte arabe contre les Ottomans ?"
+   },
    {
     "type": "apres",
     "id": "la-mecque-1979",
@@ -3073,6 +3807,21 @@
     "type": "apres",
     "id": "vel-dhiv-1942",
     "texte": "Quelle rafle rappelle la complicité de Vichy ?"
+   },
+   {
+    "type": "apres",
+    "id": "torch-1942",
+    "texte": "Quel débarquement allié a précédé celui de Normandie ?"
+   },
+   {
+    "type": "apres",
+    "id": "syrie-1946",
+    "texte": "Quand la Syrie est-elle devenue indépendante ?"
+   },
+   {
+    "type": "apres",
+    "id": "de-gaulle-1958",
+    "texte": "Pourquoi la France a-t-elle rappelé de Gaulle en 1958 ?"
    }
   ],
   "sources": [
@@ -3372,6 +4121,11 @@
     "type": "apres",
     "id": "ghetto-varsovie",
     "texte": "Comment le ghetto de Varsovie a-t-il réagi à sa destruction ?"
+   },
+   {
+    "type": "apres",
+    "id": "eichmann-1961",
+    "texte": "Qui Israël a-t-il jugé pour la Shoah ?"
    }
   ],
   "sources": [
@@ -3433,6 +4187,11 @@
     "type": "apres",
     "id": "auschwitz-1945",
     "texte": "Qu’ont découvert les soldats entrés à Auschwitz ?"
+   },
+   {
+    "type": "apres",
+    "id": "octobre-1961",
+    "texte": "Que s’est-il passé à Paris le 17 octobre 1961 ?"
    }
   ],
   "sources": [
@@ -3447,6 +4206,168 @@
     "titre": "Rafle du Vélodrome d'Hiver",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Rafle_du_V%C3%A9lodrome_d'Hiver",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "el-alamein-1942",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel général allemand est battu par les Britanniques à El-Alamein, en Égypte, à l’automne 1942 ?",
+  "choix": [
+   "Erwin Rommel",
+   "Heinz Guderian",
+   "Friedrich Paulus",
+   "Hermann Göring"
+  ],
+  "contexte": "Ses troupes menaçaient le canal de Suez. L’armée britannique de Bernard Montgomery attaque le 23 octobre et repousse les Allemands et les Italiens. La campagne d’Afrique du Nord coûte en tout 620 000 hommes aux Allemands et aux Italiens, en comptant les morts, les blessés et les prisonniers.",
+  "carte": {
+   "pays": [
+    "EGY"
+   ],
+   "lieux": [
+    [
+     28.95,
+     30.83,
+     "El-Alamein"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mussolini-1922",
+    "texte": "Comment le fascisme est-il arrivé au pouvoir en Italie ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "torch-1942",
+    "texte": "Quel débarquement allié a précédé celui de Normandie ?"
+   },
+   {
+    "type": "apres",
+    "id": "stalingrad",
+    "texte": "Quelle bataille a changé le cours de la guerre à l’Est ?"
+   },
+   {
+    "type": "avant",
+    "id": "egypte-1922",
+    "texte": "Quand l’Égypte est-elle devenue indépendante ?"
+   },
+   {
+    "type": "avant",
+    "id": "libye-1911",
+    "texte": "Qui a colonisé la Libye ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "El-Alamein",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/El-_Alamein/104519",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Allied Military Operations in North Africa",
+    "editeur": "Holocaust Encyclopedia, USHMM (en anglais)",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/allied-military-operations-in-north-africa",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Seconde bataille d'El Alamein",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Seconde_bataille_d'El_Alamein",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "torch-1942",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Où Américains et Britanniques débarquent-ils le 8 novembre 1942 ?",
+  "choix": [
+   "Au Maroc et en Algérie",
+   "En Sicile",
+   "En Normandie",
+   "En Grèce"
+  ],
+  "contexte": "L’opération Torch vise à chasser l’Axe d’Afrique du Nord et à préparer un débarquement en Italie. Les territoires français y obéissent alors au régime de Vichy, et ses troupes résistent, surtout à Casablanca et à Oran. Le cessez-le-feu est ordonné le 10 novembre.",
+  "carte": {
+   "pays": [
+    "MAR",
+    "DZA"
+   ],
+   "lieux": [
+    [
+     -7.59,
+     33.57,
+     "Casablanca"
+    ],
+    [
+     -0.63,
+     35.7,
+     "Oran"
+    ],
+    [
+     3.06,
+     36.75,
+     "Alger"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "appel-18-juin",
+    "texte": "Comment est née la France libre ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "el-alamein-1942",
+    "texte": "Quelle bataille a sauvé l’Égypte de l’armée allemande ?"
+   },
+   {
+    "type": "apres",
+    "id": "debarquement-1944",
+    "texte": "Comment la France a-t-elle commencé à être libérée ?"
+   },
+   {
+    "type": "apres",
+    "id": "setif-1945",
+    "texte": "Que s’est-il passé en Algérie le jour de la victoire de 1945 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Débarquement anglo-américain en Afrique du Nord (novembre 1942)",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/d%C3%A9barquement_anglo-am%C3%A9ricain_en_Afrique_du_Nord/104187",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Allied Military Operations in North Africa",
+    "editeur": "Holocaust Encyclopedia, USHMM (en anglais)",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/allied-military-operations-in-north-africa",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Opération Torch",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Torch",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -3489,6 +4410,11 @@
     "type": "apres",
     "id": "debarquement-1944",
     "texte": "Comment la France a-t-elle commencé à être libérée ?"
+   },
+   {
+    "type": "avant",
+    "id": "el-alamein-1942",
+    "texte": "Quelle bataille a sauvé l’Égypte de l’armée allemande ?"
    }
   ],
   "sources": [
@@ -3728,6 +4654,11 @@
     "type": "avant",
     "id": "stalingrad",
     "texte": "Quelle bataille a changé le cours de la guerre à l’Est ?"
+   },
+   {
+    "type": "avant",
+    "id": "torch-1942",
+    "texte": "Quel débarquement allié a précédé celui de Normandie ?"
    }
   ],
   "sources": [
@@ -3879,6 +4810,11 @@
     "type": "apres",
     "id": "bikini-1946",
     "texte": "Que cache le nom du maillot « bikini » ?"
+   },
+   {
+    "type": "apres",
+    "id": "gerboise-bleue-1960",
+    "texte": "Comment la France a-t-elle obtenu la bombe atomique ?"
    }
   ],
   "sources": [
@@ -3926,6 +4862,11 @@
    ]
   },
   "liens": [
+   {
+    "type": "avant",
+    "id": "torch-1942",
+    "texte": "Quel débarquement allié a précédé celui de Normandie ?"
+   },
    {
     "type": "apres",
     "id": "toussaint-1954",
@@ -3993,9 +4934,24 @@
     "texte": "Les dirigeants nazis ont-ils été jugés ?"
    },
    {
+    "type": "apres",
+    "id": "exodus-1947",
+    "texte": "Quel navire a ému le monde entier en 1947 ?"
+   },
+   {
     "type": "avant",
     "id": "vel-dhiv-1942",
     "texte": "Quelle rafle rappelle la complicité de Vichy ?"
+   },
+   {
+    "type": "apres",
+    "id": "eichmann-1961",
+    "texte": "Qui Israël a-t-il jugé pour la Shoah ?"
+   },
+   {
+    "type": "apres",
+    "id": "israel-1948",
+    "texte": "Comment est né l’État d’Israël ?"
    }
   ],
   "sources": [
@@ -4197,6 +5153,11 @@
     "type": "apres",
     "id": "ddh-1948",
     "texte": "D’où vient la Déclaration universelle des droits de l’homme ?"
+   },
+   {
+    "type": "apres",
+    "id": "eichmann-1961",
+    "texte": "Qui Israël a-t-il jugé pour la Shoah ?"
    }
   ],
   "sources": [
@@ -4468,6 +5429,72 @@
   ]
  },
  {
+  "id": "syrie-1946",
+  "annee": 1946,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "De quel pays la Syrie voit-elle partir les derniers soldats le 17 avril 1946, jour de son indépendance ?",
+  "choix": [
+   "De la France",
+   "Du Royaume-Uni",
+   "De la Turquie",
+   "De l’Italie"
+  ],
+  "contexte": "La Syrie était sous mandat français depuis 1920. En 1941, les Forces françaises libres avaient promis l’indépendance, au Liban aussi, mais sans rien changer à l’administration. Des troubles avaient éclaté entre nationalistes syriens et militaires étrangers.",
+  "carte": {
+   "pays": [
+    "SYR"
+   ],
+   "lieux": [
+    [
+     36.29,
+     33.51,
+     "Damas"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "san-remo-1920",
+    "texte": "Comment l’Europe s’est-elle partagé le Proche-Orient après 1918 ?"
+   },
+   {
+    "type": "apres",
+    "id": "hama-1982",
+    "texte": "La Syrie avait-elle déjà connu une répression massive ?"
+   },
+   {
+    "type": "avant",
+    "id": "appel-18-juin",
+    "texte": "Comment est née la France libre ?"
+   },
+   {
+    "type": "apres",
+    "id": "liban-1975",
+    "texte": "Pourquoi le Liban a-t-il connu une si longue guerre civile ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Proclamation d'indépendance de la Syrie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/653",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mandat français en Syrie et au Liban",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mandat_fran%C3%A7ais_en_Syrie_et_au_Liban",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "partition-indes",
   "annee": 1947,
   "periode": "1946-1968",
@@ -4534,6 +5561,11 @@
     "type": "apres",
     "id": "indira-gandhi-1984",
     "texte": "Pourquoi Indira Gandhi a-t-elle été tuée ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "echange-1923",
+    "texte": "Pourquoi des villes grecques et turques ont-elles changé d’habitants ?"
    }
   ],
   "sources": [
@@ -4877,6 +5909,80 @@
   ]
  },
  {
+  "id": "exodus-1947",
+  "annee": 1947,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Qui transportait l’« Exodus 1947 », le navire arrêté par la marine britannique au large de la Palestine en juillet 1947 ?",
+  "choix": [
+   "Des rescapés juifs de la Shoah",
+   "Des soldats arabes",
+   "Des prisonniers allemands",
+   "Des réfugiés grecs"
+  ],
+  "contexte": "Parti de Sète, en France, le navire porte plus de 4 500 personnes. Le Royaume-Uni, qui administre la Palestine, leur interdit d’y entrer et les renvoie en Europe, jusqu’en Allemagne. L’affaire fait le tour du monde.",
+  "carte": {
+   "pays": [
+    "FRA",
+    "ISR"
+   ],
+   "lieux": [
+    [
+     3.7,
+     43.4,
+     "Sète"
+    ],
+    [
+     34.99,
+     32.82,
+     "Haïfa"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "auschwitz-1945",
+    "texte": "Qu’ont découvert les soldats entrés à Auschwitz ?"
+   },
+   {
+    "type": "apres",
+    "id": "israel-1948",
+    "texte": "Comment est né l’État d’Israël ?"
+   },
+   {
+    "type": "avant",
+    "id": "balfour-1917",
+    "texte": "Qu’avait promis Londres au mouvement sioniste ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Exodus 1947",
+    "editeur": "Holocaust Encyclopedia, USHMM (en anglais)",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/exodus-1947",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Exodus",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Exodus/118852",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Exodus 1947",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Exodus_1947",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "israel-1948",
   "annee": 1948,
   "periode": "1946-1968",
@@ -4916,9 +6022,24 @@
     "texte": "Pourquoi Suez a-t-il provoqué une crise mondiale ?"
    },
    {
+    "type": "avant",
+    "id": "auschwitz-1945",
+    "texte": "Qu’ont découvert les soldats entrés à Auschwitz ?"
+   },
+   {
     "type": "apres",
     "id": "six-jours-1967",
     "texte": "D’où viennent les territoires occupés par Israël ?"
+   },
+   {
+    "type": "avant",
+    "id": "exodus-1947",
+    "texte": "Quel navire a ému le monde entier en 1947 ?"
+   },
+   {
+    "type": "apres",
+    "id": "eichmann-1961",
+    "texte": "Qui Israël a-t-il jugé pour la Shoah ?"
    }
   ],
   "sources": [
@@ -5395,6 +6516,11 @@
     "type": "apres",
     "id": "cpi-1998",
     "texte": "Qui juge les criminels de guerre aujourd’hui ?"
+   },
+   {
+    "type": "apres",
+    "id": "alger-1957",
+    "texte": "Quels crimes l’État français a-t-il reconnus en Algérie ?"
    }
   ],
   "sources": [
@@ -5584,6 +6710,11 @@
     "type": "apres",
     "id": "rohingyas-2017",
     "texte": "Qui sont les Rohingyas ?"
+   },
+   {
+    "type": "apres",
+    "id": "kurdi-2015",
+    "texte": "Quelle photo a montré au monde le drame des réfugiés ?"
    }
   ],
   "sources": [
@@ -5750,6 +6881,11 @@
     "type": "apres",
     "id": "guatemala-1954",
     "texte": "Qui a renversé un président réformateur au Guatemala ?"
+   },
+   {
+    "type": "apres",
+    "id": "khomeini-france-1978",
+    "texte": "D’où Khomeini a-t-il préparé son retour en Iran ?"
    }
   ],
   "sources": [
@@ -5984,6 +7120,31 @@
     "type": "apres",
     "id": "evian-1962",
     "texte": "Comment s’est terminée la guerre d’Algérie ?"
+   },
+   {
+    "type": "apres",
+    "id": "maroc-tunisie-1956",
+    "texte": "Quand la France a-t-elle dû renoncer à ses protectorats d’Afrique du Nord ?"
+   },
+   {
+    "type": "apres",
+    "id": "alger-1957",
+    "texte": "Quels crimes l’État français a-t-il reconnus en Algérie ?"
+   },
+   {
+    "type": "apres",
+    "id": "de-gaulle-1958",
+    "texte": "Pourquoi la France a-t-elle rappelé de Gaulle en 1958 ?"
+   },
+   {
+    "type": "apres",
+    "id": "octobre-1961",
+    "texte": "Que s’est-il passé à Paris le 17 octobre 1961 ?"
+   },
+   {
+    "type": "apres",
+    "id": "pieds-noirs-1962",
+    "texte": "Que sont devenus les Européens d’Algérie ?"
    }
   ],
   "sources": [
@@ -6424,6 +7585,16 @@
     "type": "apres",
     "id": "six-jours-1967",
     "texte": "D’où viennent les territoires occupés par Israël ?"
+   },
+   {
+    "type": "avant",
+    "id": "egypte-1922",
+    "texte": "Quand l’Égypte est-elle devenue indépendante ?"
+   },
+   {
+    "type": "apres",
+    "id": "chypre-1960",
+    "texte": "Pourquoi Grecs et Turcs s’opposent-ils à Chypre ?"
    }
   ],
   "sources": [
@@ -6558,6 +7729,83 @@
     "titre": "Révolution hongroise de 1956",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_hongroise_de_1956",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "maroc-tunisie-1956",
+  "annee": 1956,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "mena",
+  "niveau": 1,
+  "question": "Quels deux pays d’Afrique du Nord mettent fin au protectorat français en mars 1956 ?",
+  "choix": [
+   "Le Maroc et la Tunisie",
+   "L’Algérie et la Libye",
+   "L’Égypte et le Soudan",
+   "La Libye et la Tunisie"
+  ],
+  "contexte": "La France avait exilé le sultan marocain Mohammed Ben Youssef en 1953, ce qui avait attisé la révolte. Il revient en 1955 et devient le roi Mohammed V. En Tunisie, le parti de Habib Bourguiba remporte les élections, et la république est proclamée en 1957.",
+  "carte": {
+   "pays": [
+    "MAR",
+    "TUN"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "protectorat-maroc-1912",
+    "texte": "Comment le Maroc est-il passé sous domination étrangère ?"
+   },
+   {
+    "type": "apres",
+    "id": "bizerte-1961",
+    "texte": "La France s’est-elle battue en Tunisie après l’indépendance ?"
+   },
+   {
+    "type": "avant",
+    "id": "toussaint-1954",
+    "texte": "Comment a commencé la guerre d’Algérie ?"
+   },
+   {
+    "type": "apres",
+    "id": "marche-verte",
+    "texte": "Quel territoire africain est encore disputé depuis le départ des Espagnols ?"
+   },
+   {
+    "type": "apres",
+    "id": "tunisie-2011",
+    "texte": "Où le Printemps arabe a-t-il commencé ?"
+   },
+   {
+    "type": "avant",
+    "id": "rif-1926",
+    "texte": "Qui s’est révolté contre les Espagnols et les Français au Maroc ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Signature d'une déclaration commune reconnaissant l'indépendance du Maroc",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/341",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Proclamation de l'indépendance de la Tunisie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/340",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Protectorat français de Tunisie",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Protectorat_fran%C3%A7ais_de_Tunisie",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -6740,6 +7988,74 @@
   ]
  },
  {
+  "id": "alger-1957",
+  "annee": 1957,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quelle pratique l’armée française utilise-t-elle pendant la « bataille d’Alger », en 1957 ?",
+  "choix": [
+   "La torture",
+   "Les tribunaux populaires",
+   "Le bombardement au napalm d’Alger",
+   "L’échange de prisonniers"
+  ],
+  "contexte": "Les parachutistes du général Massu doivent démanteler le FLN, qui commet des attentats dans la ville. En 2018, la présidence française reconnaît qu’un système légal a favorisé les disparitions et permis la torture. Elle le fait à propos de Maurice Audin, un jeune mathématicien disparu en 1957.",
+  "carte": {
+   "pays": [
+    "DZA"
+   ],
+   "lieux": [
+    [
+     3.06,
+     36.75,
+     "Alger"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "toussaint-1954",
+    "texte": "Comment a commencé la guerre d’Algérie ?"
+   },
+   {
+    "type": "apres",
+    "id": "de-gaulle-1958",
+    "texte": "Pourquoi la France a-t-elle rappelé de Gaulle en 1958 ?"
+   },
+   {
+    "type": "avant",
+    "id": "geneve-1949",
+    "texte": "La guerre a-t-elle des règles ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Déclaration du président de la République sur la mort de Maurice Audin",
+    "editeur": "Présidence de la République française",
+    "url": "https://www.elysee.fr/emmanuel-macron/2018/09/13/declaration-du-president-de-la-republique-sur-la-mort-de-maurice-audin",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Guerre d’Algérie",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/guerre_d_Alg%C3%A9rie/104808",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Bataille d'Alger",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_d'Alger",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "guinee-1958",
   "annee": 1958,
   "periode": "1946-1968",
@@ -6864,6 +8180,83 @@
     "titre": "Grand Bond en avant",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Grand_Bond_en_avant",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "de-gaulle-1958",
+  "annee": 1958,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Quel événement ramène Charles de Gaulle au pouvoir en France, en juin 1958 ?",
+  "choix": [
+   "Une insurrection à Alger",
+   "Une grève générale",
+   "La mort du président Coty",
+   "Une défaite en Indochine"
+  ],
+  "contexte": "Le 13 mai 1958, des partisans de l’Algérie française se soulèvent à Alger et réclament son retour. L’Assemblée l’investit le 1er juin, par 329 voix contre 224. Il est chargé de régler la crise algérienne et de préparer une nouvelle Constitution.",
+  "carte": {
+   "pays": [
+    "FRA",
+    "DZA"
+   ],
+   "lieux": [
+    [
+     2.35,
+     48.86,
+     "Paris"
+    ],
+    [
+     3.06,
+     36.75,
+     "Alger"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "appel-18-juin",
+    "texte": "Comment est née la France libre ?"
+   },
+   {
+    "type": "apres",
+    "id": "putsch-alger-1961",
+    "texte": "Des militaires français se sont-ils rebellés contre de Gaulle ?"
+   },
+   {
+    "type": "avant",
+    "id": "toussaint-1954",
+    "texte": "Comment a commencé la guerre d’Algérie ?"
+   },
+   {
+    "type": "avant",
+    "id": "alger-1957",
+    "texte": "Quels crimes l’État français a-t-il reconnus en Algérie ?"
+   },
+   {
+    "type": "apres",
+    "id": "elysee-1963",
+    "texte": "Quand la France et l’Allemagne ont-elles scellé leur réconciliation ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Investiture de Charles de Gaulle à la présidence du Conseil, en France",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/244",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise de mai 1958",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_de_mai_1958",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -7350,6 +8743,127 @@
   ]
  },
  {
+  "id": "gerboise-bleue-1960",
+  "annee": 1960,
+  "periode": "1946-1968",
+  "theme": "conflits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Où la France fait-elle exploser sa première bombe atomique, en février 1960 ?",
+  "choix": [
+   "Dans le Sahara algérien",
+   "En Polynésie",
+   "En Nouvelle-Calédonie",
+   "En Bretagne"
+  ],
+  "contexte": "L’essai, appelé « Gerboise bleue », a lieu près de Reggane, le 13 février 1960, en pleine guerre d’Algérie. La France procède à 17 essais nucléaires au Sahara. Elle poursuit ses essais en Polynésie à partir de 1966.",
+  "carte": {
+   "pays": [
+    "DZA"
+   ],
+   "lieux": [
+    [
+     0.17,
+     26.72,
+     "Reggane"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "hiroshima",
+    "texte": "Où la première bombe atomique a-t-elle été larguée ?"
+   },
+   {
+    "type": "apres",
+    "id": "evian-1962",
+    "texte": "Comment s’est terminée la guerre d’Algérie ?"
+   },
+   {
+    "type": "apres",
+    "id": "tnp-1968",
+    "texte": "Qui a le droit d’avoir la bombe atomique ?"
+   },
+   {
+    "type": "apres",
+    "id": "rainbow-warrior",
+    "texte": "Qui a coulé un bateau de Greenpeace ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Reggane",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/Reggane/140536",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Gerboise bleue",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Gerboise_bleue",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "chypre-1960",
+  "annee": 1960,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "mena",
+  "niveau": 3,
+  "question": "De quel pays l’île de Chypre devient-elle indépendante en août 1960 ?",
+  "choix": [
+   "Du Royaume-Uni",
+   "De la Grèce",
+   "De la Turquie",
+   "De l’Italie"
+  ],
+  "contexte": "La majorité grecque de l’île voulait un rattachement à la Grèce, ce que refusait la minorité turque. Le compromis de 1959 prévoit un président chypriote grec et un vice-président chypriote turc. De nouvelles violences éclatent trois ans après l’indépendance.",
+  "carte": {
+   "pays": [
+    "CYP",
+    "CYN"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "echange-1923",
+    "texte": "Pourquoi des villes grecques et turques ont-elles changé d’habitants ?"
+   },
+   {
+    "type": "apres",
+    "id": "chypre-1974",
+    "texte": "Quelle île de Méditerranée est encore divisée ?"
+   },
+   {
+    "type": "avant",
+    "id": "suez-nasser",
+    "texte": "Pourquoi Suez a-t-il provoqué une crise mondiale ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Proclamation de l'indépendance de Chypre",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/66",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Accords de Zurich et de Londres",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Accords_de_Zurich_et_de_Londres",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mur-1961",
   "annee": 1961,
   "periode": "1946-1968",
@@ -7381,6 +8895,11 @@
     "type": "avant",
     "id": "blocus-berlin",
     "texte": "Quelle a été la première grande crise de la guerre froide en Allemagne ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "turcs-allemagne-1961",
+    "texte": "Où l’Allemagne de l’Ouest a-t-elle cherché des ouvriers ?"
    },
    {
     "type": "apres",
@@ -7599,6 +9118,311 @@
   ]
  },
  {
+  "id": "putsch-alger-1961",
+  "annee": 1961,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Qui tente un coup de force à Alger, en avril 1961, pour empêcher l’indépendance de l’Algérie ?",
+  "choix": [
+   "Des généraux français",
+   "Des chefs du FLN",
+   "Des officiers égyptiens",
+   "Des légionnaires espagnols"
+  ],
+  "contexte": "Raoul Salan, Maurice Challe, Edmond Jouhaud et André Zeller prennent le contrôle d’Alger. Dans un discours télévisé, de Gaulle demande aux soldats de ne pas les suivre. Le coup d’État échoue le 26 avril.",
+  "carte": {
+   "pays": [
+    "DZA"
+   ],
+   "lieux": [
+    [
+     3.06,
+     36.75,
+     "Alger"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "de-gaulle-1958",
+    "texte": "Pourquoi la France a-t-elle rappelé de Gaulle en 1958 ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "espagne-1981",
+    "texte": "La démocratie espagnole a-t-elle failli s’arrêter en 1981 ?"
+   },
+   {
+    "type": "apres",
+    "id": "evian-1962",
+    "texte": "Comment s’est terminée la guerre d’Algérie ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Putsch des généraux en Algérie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/568",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Putsch des généraux",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Putsch_des_g%C3%A9n%C3%A9raux",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "bizerte-1961",
+  "annee": 1961,
+  "periode": "1946-1968",
+  "theme": "conflits",
+  "zone": "mena",
+  "niveau": 3,
+  "question": "Pourquoi Français et Tunisiens se battent-ils à Bizerte en juillet 1961 ?",
+  "choix": [
+   "La France refuse de quitter sa base navale",
+   "La Tunisie a saisi des navires de pêche",
+   "La France veut reprendre toute la Tunisie",
+   "Du pétrole vient d’y être découvert"
+  ],
+  "contexte": "La Tunisie est indépendante depuis cinq ans, mais l’armée française est restée dans ce port. Le président Bourguiba fait bloquer la base, et la France envoie des milliers de soldats. Elle quitte finalement Bizerte en octobre 1963.",
+  "debat": "Le bilan tunisien varie beaucoup : Perspective Monde donne 1 300 morts, d’autres estimations vont jusqu’à plusieurs milliers. Côté français, il est d’une vingtaine de morts.",
+  "carte": {
+   "pays": [
+    "TUN"
+   ],
+   "lieux": [
+    [
+     9.87,
+     37.27,
+     "Bizerte"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "maroc-tunisie-1956",
+    "texte": "Quand la France a-t-elle dû renoncer à ses protectorats d’Afrique du Nord ?"
+   },
+   {
+    "type": "apres",
+    "id": "evian-1962",
+    "texte": "Comment s’est terminée la guerre d’Algérie ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Crise de Bizerte, en Tunisie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/948",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise de Bizerte",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_de_Bizerte",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "eichmann-1961",
+  "annee": 1961,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel organisateur de l’extermination des Juifs d’Europe est jugé à Jérusalem en 1961 ?",
+  "choix": [
+   "Adolf Eichmann",
+   "Hermann Göring",
+   "Klaus Barbie",
+   "Joseph Goebbels"
+  ],
+  "contexte": "Il s’était réfugié en Argentine, où des agents israéliens l’enlèvent en 1960. Il affirme n’avoir fait qu’obéir aux ordres. Condamné à mort en décembre 1961, il est pendu l’année suivante.",
+  "carte": {
+   "pays": [
+    "ISR"
+   ],
+   "lieux": [
+    [
+     35.21,
+     31.77,
+     "Jérusalem"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "wannsee-1942",
+    "texte": "Comment les nazis ont-ils organisé la Shoah ?"
+   },
+   {
+    "type": "avant",
+    "id": "nuremberg-1945",
+    "texte": "Les dirigeants nazis ont-ils été jugés ?"
+   },
+   {
+    "type": "avant",
+    "id": "auschwitz-1945",
+    "texte": "Qu’ont découvert les soldats entrés à Auschwitz ?"
+   },
+   {
+    "type": "avant",
+    "id": "israel-1948",
+    "texte": "Comment est né l’État d’Israël ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Condamnation à mort d'Adolf Eichmann",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/70",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Adolf Eichmann",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Adolf_Eichmann/117765",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "octobre-1961",
+  "annee": 1961,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Comment la police réagit-elle à la manifestation d’Algériens organisée à Paris le 17 octobre 1961 ?",
+  "choix": [
+   "Par une répression meurtrière",
+   "Elle rejoint le cortège",
+   "Elle laisse passer le cortège",
+   "Elle se met en grève"
+  ],
+  "contexte": "À l’appel du FLN, des dizaines de milliers d’Algériens bravent pacifiquement un couvre-feu qui ne vise qu’eux. Le préfet de police est Maurice Papon. Les historiens parlent de dizaines à des centaines de morts, longtemps passés sous silence.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     2.35,
+     48.86,
+     "Paris"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "toussaint-1954",
+    "texte": "Comment a commencé la guerre d’Algérie ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "bloody-sunday-1972",
+    "texte": "Quel dimanche a marqué le conflit nord-irlandais ?"
+   },
+   {
+    "type": "apres",
+    "id": "evian-1962",
+    "texte": "Comment s’est terminée la guerre d’Algérie ?"
+   },
+   {
+    "type": "avant",
+    "id": "vel-dhiv-1942",
+    "texte": "Quelle rafle rappelle la complicité de Vichy ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Manifestation du Front de libération nationale à Paris",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/918",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Massacre du 17 octobre 1961",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/massacre_du_17_octobre_1961/185837",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Massacre du 17 octobre 1961",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Massacre_du_17_octobre_1961",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "turcs-allemagne-1961",
+  "annee": 1961,
+  "periode": "1946-1968",
+  "theme": "economie",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Avec quel pays l’Allemagne de l’Ouest signe-t-elle, en octobre 1961, un accord pour faire venir des travailleurs ?",
+  "choix": [
+   "La Turquie",
+   "L’Algérie",
+   "L’Égypte",
+   "La Pologne"
+  ],
+  "contexte": "L’industrie allemande est en plein essor et manque de bras. Le séjour de ces ouvriers devait être temporaire. Environ 750 000 Turcs sont embauchés jusqu’en 1973, et la moitié reste en Allemagne.",
+  "carte": {
+   "pays": [
+    "DEU",
+    "TUR"
+   ]
+  },
+  "liens": [
+   {
+    "type": "comprendre",
+    "id": "mur-1961",
+    "texte": "Pourquoi a-t-on bâti un mur à Berlin ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-ue-2005",
+    "texte": "Qui attend depuis des décennies à la porte de l’Union européenne ?"
+   },
+   {
+    "type": "apres",
+    "id": "refugies-2015",
+    "texte": "Où sont allés les réfugiés de la guerre en Syrie ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Turkish guest workers transformed German society",
+    "editeur": "Deutsche Welle (en anglais)",
+    "url": "https://www.dw.com/en/turkish-guest-workers-transformed-german-society/a-15489210",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "missiles-turquie",
   "annee": 1962,
   "periode": "1946-1968",
@@ -7696,6 +9520,11 @@
     "texte": "Comment a commencé la guerre d’Algérie ?"
    },
    {
+    "type": "comprendre",
+    "id": "harkis-1962",
+    "texte": "Qui la France a-t-elle abandonné en Algérie en 1962 ?"
+   },
+   {
     "type": "apres",
     "id": "algerie-1992",
     "texte": "Pourquoi l’Algérie a-t-elle connu une « décennie noire » ?"
@@ -7704,6 +9533,31 @@
     "type": "avant",
     "id": "afrique-1960",
     "texte": "Quand la plupart des colonies d’Afrique sont-elles devenues des pays ?"
+   },
+   {
+    "type": "avant",
+    "id": "gerboise-bleue-1960",
+    "texte": "Comment la France a-t-elle obtenu la bombe atomique ?"
+   },
+   {
+    "type": "avant",
+    "id": "putsch-alger-1961",
+    "texte": "Des militaires français se sont-ils rebellés contre de Gaulle ?"
+   },
+   {
+    "type": "avant",
+    "id": "bizerte-1961",
+    "texte": "La France s’est-elle battue en Tunisie après l’indépendance ?"
+   },
+   {
+    "type": "avant",
+    "id": "octobre-1961",
+    "texte": "Que s’est-il passé à Paris le 17 octobre 1961 ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "pieds-noirs-1962",
+    "texte": "Que sont devenus les Européens d’Algérie ?"
    }
   ],
   "sources": [
@@ -7842,6 +9696,123 @@
   ]
  },
  {
+  "id": "harkis-1962",
+  "annee": 1962,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Qui étaient les harkis, victimes de massacres après l’indépendance de l’Algérie, en 1962 ?",
+  "choix": [
+   "Des Algériens engagés aux côtés de l’armée française",
+   "Des soldats marocains",
+   "Des dirigeants du FLN",
+   "Des colons européens"
+  ],
+  "contexte": "Paris freine leur départ vers la France, et beaucoup sont abandonnés sur place. Ils sont considérés comme des traîtres. En 2021, le président Emmanuel Macron leur demande « pardon ».",
+  "debat": "Le nombre de victimes est très discuté : Perspective Monde cite des estimations de 50 000 à plus de 100 000 morts, familles comprises.",
+  "carte": {
+   "pays": [
+    "DZA"
+   ]
+  },
+  "liens": [
+   {
+    "type": "comprendre",
+    "id": "evian-1962",
+    "texte": "Comment s’est terminée la guerre d’Algérie ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "pieds-noirs-1962",
+    "texte": "Que sont devenus les Européens d’Algérie ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "pardon-2008",
+    "texte": "Pourquoi l’Australie a-t-elle demandé pardon ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Répression contre les harkis et les Européens en Algérie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/913",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Harki",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Harki",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "pieds-noirs-1962",
+  "annee": 1962,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Comment appelle-t-on les Européens d’Algérie, arrivés en masse en France en 1962 ?",
+  "choix": [
+   "Les pieds-noirs",
+   "Les harkis",
+   "Les porteurs de valises",
+   "Les bérets verts"
+  ],
+  "contexte": "Ils étaient environ un million en Algérie, soit une personne sur dix. La plupart partent autour de l’indépendance, par crainte des représailles. En mai et juin 1962, près de 450 000 personnes quittent le pays.",
+  "carte": {
+   "pays": [
+    "DZA",
+    "FRA"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "toussaint-1954",
+    "texte": "Comment a commencé la guerre d’Algérie ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "evian-1962",
+    "texte": "Comment s’est terminée la guerre d’Algérie ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "harkis-1962",
+    "texte": "Qui la France a-t-elle abandonné en Algérie en 1962 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Proclamation de l'indépendance de l'Algérie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/305",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Guerre d’Algérie",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/guerre_d_Alg%C3%A9rie/104808",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Exode des pieds-noirs",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Exode_des_pieds-noirs",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "elysee-1963",
   "annee": 1963,
   "periode": "1946-1968",
@@ -7872,6 +9843,11 @@
     "type": "apres",
     "id": "helsinki-1975",
     "texte": "Est et Ouest ont-ils coopéré pendant la guerre froide ?"
+   },
+   {
+    "type": "avant",
+    "id": "de-gaulle-1958",
+    "texte": "Pourquoi la France a-t-elle rappelé de Gaulle en 1958 ?"
    }
   ],
   "sources": [
@@ -8632,6 +10608,11 @@
     "type": "apres",
     "id": "liban-1975",
     "texte": "Pourquoi le Liban a-t-il connu une si longue guerre civile ?"
+   },
+   {
+    "type": "apres",
+    "id": "munich-1972",
+    "texte": "Quel drame a frappé les Jeux olympiques de 1972 ?"
    }
   ],
   "sources": [
@@ -9188,6 +11169,11 @@
     "type": "avant",
     "id": "bikini-1946",
     "texte": "Que cache le nom du maillot « bikini » ?"
+   },
+   {
+    "type": "avant",
+    "id": "gerboise-bleue-1960",
+    "texte": "Comment la France a-t-elle obtenu la bombe atomique ?"
    }
   ],
   "sources": [
@@ -9724,6 +11710,11 @@
   },
   "liens": [
    {
+    "type": "comprendre",
+    "id": "octobre-1961",
+    "texte": "Que s’est-il passé à Paris le 17 octobre 1961 ?"
+   },
+   {
     "type": "apres",
     "id": "vendredi-saint-1998",
     "texte": "Comment la paix est-elle revenue en Irlande du Nord ?"
@@ -9803,6 +11794,67 @@
     "titre": "Visite de Richard Nixon en Chine en 1972",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Visite_de_Richard_Nixon_en_Chine_en_1972",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "munich-1972",
+  "annee": 1972,
+  "periode": "1969-1991",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Qui est pris en otage pendant les Jeux olympiques de Munich, en septembre 1972 ?",
+  "choix": [
+   "Des membres de l’équipe d’Israël",
+   "Des athlètes soviétiques",
+   "Des juges américains",
+   "Des nageurs est-allemands"
+  ],
+  "contexte": "Le commando palestinien « Septembre noir » exige la libération de prisonniers détenus en Israël. Deux Israéliens sont tués au village olympique, et les neuf autres meurent lors d’une intervention ratée de la police allemande. Les Jeux sont suspendus, puis reprennent : la décision est très discutée.",
+  "carte": {
+   "pays": [
+    "DEU"
+   ],
+   "lieux": [
+    [
+     11.58,
+     48.14,
+     "Munich"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "six-jours-1967",
+    "texte": "D’où viennent les territoires occupés par Israël ?"
+   },
+   {
+    "type": "apres",
+    "id": "kippour-1973",
+    "texte": "Quelle guerre a éclaté le jour d’une fête juive ?"
+   },
+   {
+    "type": "apres",
+    "id": "oslo-olp",
+    "texte": "Israéliens et Palestiniens ont-ils déjà négocié la paix ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Attentats terroristes pendant la tenue des Jeux olympiques d'été de Munich",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/276",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Prise d'otages des Jeux olympiques de Munich",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Prise_d'otages_des_Jeux_olympiques_de_Munich",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -9952,6 +12004,11 @@
     "type": "apres",
     "id": "camp-david-1978",
     "texte": "Comment Israël et l’Égypte ont-ils commencé à faire la paix ?"
+   },
+   {
+    "type": "avant",
+    "id": "munich-1972",
+    "texte": "Quel drame a frappé les Jeux olympiques de 1972 ?"
    }
   ],
   "sources": [
@@ -10067,6 +12124,26 @@
     "type": "avant",
     "id": "grece-1967",
     "texte": "Quel pays d’Europe de l’Ouest a subi un coup d’État en 1967 ?"
+   },
+   {
+    "type": "apres",
+    "id": "ue-2004",
+    "texte": "Quand l’Europe de l’Est a-t-elle rejoint l’Union européenne ?"
+   },
+   {
+    "type": "avant",
+    "id": "echange-1923",
+    "texte": "Pourquoi des villes grecques et turques ont-elles changé d’habitants ?"
+   },
+   {
+    "type": "avant",
+    "id": "chypre-1960",
+    "texte": "Pourquoi Grecs et Turcs s’opposent-ils à Chypre ?"
+   },
+   {
+    "type": "apres",
+    "id": "chypre-annan-2004",
+    "texte": "Pourquoi Chypre est-elle toujours coupée en deux ?"
    }
   ],
   "sources": [
@@ -10323,6 +12400,16 @@
     "type": "apres",
     "id": "beyrouth-2020",
     "texte": "Que s’est-il passé dans le port de Beyrouth ?"
+   },
+   {
+    "type": "avant",
+    "id": "syrie-1946",
+    "texte": "Quand la Syrie est-elle devenue indépendante ?"
+   },
+   {
+    "type": "apres",
+    "id": "drakkar-1983",
+    "texte": "Pourquoi des soldats français sont-ils morts à Beyrouth ?"
    }
   ],
   "sources": [
@@ -10371,6 +12458,11 @@
    ]
   },
   "liens": [
+   {
+    "type": "avant",
+    "id": "maroc-tunisie-1956",
+    "texte": "Quand la France a-t-elle dû renoncer à ses protectorats d’Afrique du Nord ?"
+   },
    {
     "type": "comprendre",
     "id": "franco-1975",
@@ -10446,6 +12538,11 @@
     "type": "apres",
     "id": "catalogne-2017",
     "texte": "Une région d’Espagne a-t-elle voulu devenir un pays ?"
+   },
+   {
+    "type": "avant",
+    "id": "rif-1926",
+    "texte": "Qui s’est révolté contre les Espagnols et les Français au Maroc ?"
    }
   ],
   "sources": [
@@ -11115,6 +13212,80 @@
   ]
  },
  {
+  "id": "khomeini-france-1978",
+  "annee": 1978,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Dans quel pays l’ayatollah Khomeini passe-t-il les derniers mois avant la révolution iranienne de 1979 ?",
+  "choix": [
+   "En France",
+   "En Allemagne",
+   "En Suisse",
+   "Au Royaume-Uni"
+  ],
+  "contexte": "Expulsé d’Irak en octobre 1978, il s’installe à Neauphle-le-Château, près de Paris. Il y enregistre des cassettes contre le chah, qui circulent ensuite en Iran. Il rentre à Téhéran en février 1979, accueilli par une foule immense.",
+  "carte": {
+   "pays": [
+    "FRA",
+    "IRN"
+   ],
+   "lieux": [
+    [
+     1.9,
+     48.81,
+     "Neauphle-le-Château"
+    ],
+    [
+     51.39,
+     35.69,
+     "Téhéran"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mossadegh-1953",
+    "texte": "Pourquoi les Iraniens se méfient-ils de longue date de Londres et de Washington ?"
+   },
+   {
+    "type": "apres",
+    "id": "iran-1979",
+    "texte": "Qui a remplacé le chah d’Iran ?"
+   },
+   {
+    "type": "apres",
+    "id": "rushdie-1988",
+    "texte": "Un roman peut-il déclencher une crise entre deux pays ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Ruhollah Khomeyni",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Ruhollah_Khomeyni/127427",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Décès de l’ayatollah Rouhollah Khomeiny en Iran",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1467",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Rouhollah Khomeini",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Rouhollah_Khomeini",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "iran-1979",
   "annee": 1979,
   "periode": "1969-1991",
@@ -11176,6 +13347,16 @@
     "type": "apres",
     "id": "ebadi-2003",
     "texte": "Quelle Iranienne a reçu le prix Nobel de la paix ?"
+   },
+   {
+    "type": "avant",
+    "id": "khomeini-france-1978",
+    "texte": "D’où Khomeini a-t-il préparé son retour en Iran ?"
+   },
+   {
+    "type": "apres",
+    "id": "rushdie-1988",
+    "texte": "Un roman peut-il déclencher une crise entre deux pays ?"
    }
   ],
   "sources": [
@@ -11891,6 +14072,11 @@
     "type": "avant",
     "id": "franco-1975",
     "texte": "Comment l’Espagne est-elle sortie de la dictature ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "putsch-alger-1961",
+    "texte": "Des militaires français se sont-ils rebellés contre de Gaulle ?"
    }
   ],
   "sources": [
@@ -11993,6 +14179,11 @@
     "type": "avant",
     "id": "liban-1975",
     "texte": "Pourquoi le Liban a-t-il connu une si longue guerre civile ?"
+   },
+   {
+    "type": "apres",
+    "id": "drakkar-1983",
+    "texte": "Pourquoi des soldats français sont-ils morts à Beyrouth ?"
    }
   ],
   "sources": [
@@ -12040,6 +14231,11 @@
    ]
   },
   "liens": [
+   {
+    "type": "avant",
+    "id": "syrie-1946",
+    "texte": "Quand la Syrie est-elle devenue indépendante ?"
+   },
    {
     "type": "apres",
     "id": "syrie-2011",
@@ -12296,6 +14492,62 @@
   ]
  },
  {
+  "id": "drakkar-1983",
+  "annee": 1983,
+  "periode": "1969-1991",
+  "theme": "conflits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quels soldats sont visés par deux attentats-suicides à Beyrouth, le 23 octobre 1983 ?",
+  "choix": [
+   "Des Américains et des Français",
+   "Des Soviétiques",
+   "Des Israéliens et des Égyptiens",
+   "Des Turcs et des Grecs"
+  ],
+  "contexte": "Ces soldats faisaient partie d’une force internationale envoyée au Liban en 1982. L’attaque tue 241 militaires américains. Quelques minutes plus tard, 58 Français meurent dans l’immeuble « Drakkar ».",
+  "carte": {
+   "pays": [
+    "LBN"
+   ],
+   "lieux": [
+    [
+     35.5,
+     33.87,
+     "Beyrouth"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "liban-1975",
+    "texte": "Pourquoi le Liban a-t-il connu une si longue guerre civile ?"
+   },
+   {
+    "type": "avant",
+    "id": "sabra-chatila",
+    "texte": "Quel massacre a marqué l’invasion israélienne du Liban ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Attentat meurtrier au Liban contre des troupes américaines et françaises",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1084",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Attentats de Beyrouth du 23 octobre 1983",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Attentats_de_Beyrouth_du_23_octobre_1983",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "famine-ethiopie",
   "annee": 1984,
   "periode": "1969-1991",
@@ -12529,6 +14781,11 @@
     "type": "avant",
     "id": "anzus-1951",
     "texte": "L’Océanie a-t-elle son « OTAN » ?"
+   },
+   {
+    "type": "avant",
+    "id": "gerboise-bleue-1960",
+    "texte": "Comment la France a-t-elle obtenu la bombe atomique ?"
    }
   ],
   "sources": [
@@ -13363,6 +15620,131 @@
   ]
  },
  {
+  "id": "lockerbie-1988",
+  "annee": 1988,
+  "periode": "1969-1991",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Quel pays reconnaît en 2003 sa responsabilité dans l’attentat de Lockerbie, commis en Écosse en 1988 ?",
+  "choix": [
+   "La Libye",
+   "L’Iran",
+   "La Syrie",
+   "L’Irak"
+  ],
+  "contexte": "Un avion de la Pan Am explose au-dessus du village le 21 décembre 1988 : 270 personnes meurent, dont 11 habitants. Un seul homme a été condamné, un Libyen. Le régime de Kadhafi verse 2,7 milliards de dollars aux familles.",
+  "debat": "Kadhafi a accepté d’assumer la responsabilité de l’attentat, mais en affirmant ne pas l’avoir commandé. Des observateurs doutent toujours de la version officielle.",
+  "carte": {
+   "pays": [
+    "GBR",
+    "LBY"
+   ],
+   "lieux": [
+    [
+     -3.36,
+     55.12,
+     "Lockerbie"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "libye-2011",
+    "texte": "Quel dirigeant la révolte libyenne a-t-elle renversé ?"
+   },
+   {
+    "type": "apres",
+    "id": "madrid-2004",
+    "texte": "La guerre en Irak a-t-elle eu des suites en Espagne ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Explosion d'un Boeing 747 au-dessus de Lockerbie, en Écosse",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1079",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Attentat de Lockerbie",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Attentat_de_Lockerbie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "rushdie-1988",
+  "annee": 1988,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Quel livre, publié au Royaume-Uni en 1988, vaut à Salman Rushdie un appel au meurtre de l’ayatollah Khomeini ?",
+  "choix": [
+   "« Les Versets sataniques »",
+   "« Les Enfants de minuit »",
+   "« Soumission »",
+   "« Le Nom de la rose »"
+  ],
+  "contexte": "Des passages sont jugés blasphématoires envers le Coran et Mahomet. Le 14 février 1989, Khomeini lance une fatwa et une récompense est promise. L’écrivain vit des années caché, et Téhéran rompt avec Londres.",
+  "carte": {
+   "pays": [
+    "GBR",
+    "IRN"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "iran-1979",
+    "texte": "Qui a remplacé le chah d’Iran ?"
+   },
+   {
+    "type": "apres",
+    "id": "caricatures-2005",
+    "texte": "D’où vient l’affaire des caricatures de Mahomet ?"
+   },
+   {
+    "type": "apres",
+    "id": "charlie-2015",
+    "texte": "Pourquoi des millions de Français ont-ils défilé en janvier 2015 ?"
+   },
+   {
+    "type": "avant",
+    "id": "khomeini-france-1978",
+    "texte": "D’où Khomeini a-t-il préparé son retour en Iran ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Publication au Royaume-Uni du roman « Les Versets sataniques » de Salman Rushdie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1842",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Décès de l’ayatollah Rouhollah Khomeiny en Iran",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1467",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Les Versets sataniques",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Les_Versets_sataniques",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mur-de-berlin",
   "annee": 1989,
   "periode": "1969-1991",
@@ -13752,6 +16134,11 @@
     "type": "apres",
     "id": "maastricht-1992",
     "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
+   },
+   {
+    "type": "apres",
+    "id": "refugies-2015",
+    "texte": "Où sont allés les réfugiés de la guerre en Syrie ?"
    }
   ],
   "sources": [
@@ -14159,6 +16546,16 @@
     "type": "apres",
     "id": "ue-2004",
     "texte": "Quand l’Europe de l’Est a-t-elle rejoint l’Union européenne ?"
+   },
+   {
+    "type": "apres",
+    "id": "barcelone-1995",
+    "texte": "L’Europe a-t-elle un projet commun avec la rive sud de la Méditerranée ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-ue-2005",
+    "texte": "Qui attend depuis des décennies à la porte de l’Union européenne ?"
    }
   ],
   "sources": [
@@ -14517,6 +16914,16 @@
     "type": "apres",
     "id": "palestine-france-2025",
     "texte": "Qui reconnaît l’État de Palestine ?"
+   },
+   {
+    "type": "avant",
+    "id": "munich-1972",
+    "texte": "Quel drame a frappé les Jeux olympiques de 1972 ?"
+   },
+   {
+    "type": "apres",
+    "id": "barcelone-1995",
+    "texte": "L’Europe a-t-elle un projet commun avec la rive sud de la Méditerranée ?"
    }
   ],
   "sources": [
@@ -14617,6 +17024,11 @@
     "type": "apres",
     "id": "tigre-2020",
     "texte": "Un prix Nobel de la paix a-t-il mené une guerre ?"
+   },
+   {
+    "type": "apres",
+    "id": "lampedusa-2013",
+    "texte": "Combien coûte en vies la traversée de la Méditerranée ?"
    },
    {
     "type": "apres",
@@ -15240,6 +17652,67 @@
     "titre": "Quatrième conférence mondiale sur les femmes",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_conf%C3%A9rence_mondiale_sur_les_femmes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "barcelone-1995",
+  "annee": 1995,
+  "periode": "1992-2008",
+  "theme": "diplomatie",
+  "zone": "europe",
+  "niveau": 3,
+  "question": "Quel partenariat l’Union européenne lance-t-elle à Barcelone, en novembre 1995 ?",
+  "choix": [
+   "Avec les pays riverains de la Méditerranée",
+   "Avec les pays baltes",
+   "Avec l’Amérique latine",
+   "Avec les anciennes républiques soviétiques"
+  ],
+  "contexte": "Le « processus de Barcelone » vise la paix, la stabilité et la prospérité. Israël et la Palestine en font tous les deux partie. L’Union pour la Méditerranée lui succède en 2008.",
+  "carte": {
+   "pays": [
+    "ESP"
+   ],
+   "lieux": [
+    [
+     2.17,
+     41.39,
+     "Barcelone"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "maastricht-1992",
+    "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
+   },
+   {
+    "type": "apres",
+    "id": "lampedusa-2013",
+    "texte": "Combien coûte en vies la traversée de la Méditerranée ?"
+   },
+   {
+    "type": "avant",
+    "id": "oslo-olp",
+    "texte": "Israéliens et Palestiniens ont-ils déjà négocié la paix ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "History of the Union for the Mediterranean",
+    "editeur": "Union pour la Méditerranée (en anglais)",
+    "url": "https://ufmsecretariat.org/who-we-are/history/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Partenariat Euromed",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Partenariat_Euromed",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -15916,6 +18389,16 @@
     "type": "avant",
     "id": "urss-1991",
     "texte": "Comment l’URSS a-t-elle disparu ?"
+   },
+   {
+    "type": "apres",
+    "id": "russie-syrie-2015",
+    "texte": "Qui a sauvé le régime syrien pendant la guerre civile ?"
+   },
+   {
+    "type": "apres",
+    "id": "assad-2024",
+    "texte": "Comment le régime Assad est-il tombé ?"
    }
   ],
   "sources": [
@@ -16097,6 +18580,16 @@
     "type": "apres",
     "id": "kaboul-2021",
     "texte": "Que s’est-il passé en Afghanistan après le départ des Américains ?"
+   },
+   {
+    "type": "apres",
+    "id": "villepin-2003",
+    "texte": "La France a-t-elle suivi les États-Unis en 2003 ?"
+   },
+   {
+    "type": "apres",
+    "id": "madrid-2004",
+    "texte": "La guerre en Irak a-t-elle eu des suites en Espagne ?"
    }
   ],
   "sources": [
@@ -16323,6 +18816,11 @@
     "texte": "Comment a commencé la guerre du Golfe ?"
    },
    {
+    "type": "comprendre",
+    "id": "villepin-2003",
+    "texte": "La France a-t-elle suivi les États-Unis en 2003 ?"
+   },
+   {
     "type": "apres",
     "id": "daech-2014",
     "texte": "Comment le groupe État islamique s’est-il imposé en 2014 ?"
@@ -16336,6 +18834,16 @@
     "type": "avant",
     "id": "halabja-1988",
     "texte": "Où un État a-t-il employé des gaz contre ses propres habitants ?"
+   },
+   {
+    "type": "apres",
+    "id": "madrid-2004",
+    "texte": "La guerre en Irak a-t-elle eu des suites en Espagne ?"
+   },
+   {
+    "type": "apres",
+    "id": "londres-2005",
+    "texte": "Quelle attaque a frappé Londres en 2005 ?"
    }
   ],
   "sources": [
@@ -16512,6 +19020,68 @@
   ]
  },
  {
+  "id": "villepin-2003",
+  "annee": 2003,
+  "periode": "1992-2008",
+  "theme": "diplomatie",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "À quelle guerre la France s’oppose-t-elle devant l’ONU, en février 2003 ?",
+  "choix": [
+   "À la guerre en Irak",
+   "À la guerre en Afghanistan",
+   "À la guerre du Kosovo",
+   "À la guerre au Liban"
+  ],
+  "contexte": "Le ministre Dominique de Villepin demande que les inspecteurs en désarmement aient plus de temps. Son discours est applaudi, ce qui est rare au Conseil de sécurité. Les États-Unis lancent quand même l’invasion quelques semaines plus tard, sans l’accord de l’ONU.",
+  "carte": {
+   "pays": [
+    "FRA",
+    "IRQ"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "onze-septembre",
+    "texte": "Quels attentats ont changé la politique mondiale en 2001 ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "irak-2003",
+    "texte": "Pourquoi les États-Unis ont-ils envahi l’Irak ?"
+   },
+   {
+    "type": "apres",
+    "id": "madrid-2004",
+    "texte": "La guerre en Irak a-t-elle eu des suites en Espagne ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "After hearing UN inspectors’ reports, Security Council debates next steps in Iraq",
+    "editeur": "ONU Info (en anglais)",
+    "url": "https://news.un.org/en/story/2003/02/59312",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Dominique de Villepin",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Dominique_Galouzeau_de_Villepin/149004",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Discours de Dominique de Villepin aux Nations unies",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Discours_de_Dominique_de_Villepin_aux_Nations_unies",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "ue-2004",
   "annee": 2004,
   "periode": "1992-2008",
@@ -16547,9 +19117,24 @@
     "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
    },
    {
+    "type": "comprendre",
+    "id": "chypre-annan-2004",
+    "texte": "Pourquoi Chypre est-elle toujours coupée en deux ?"
+   },
+   {
     "type": "apres",
     "id": "otan-suede",
     "texte": "Quel pays longtemps neutre a rejoint l’OTAN ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-ue-2005",
+    "texte": "Qui attend depuis des décennies à la porte de l’Union européenne ?"
+   },
+   {
+    "type": "avant",
+    "id": "chypre-1974",
+    "texte": "Quelle île de Méditerranée est encore divisée ?"
    }
   ],
   "sources": [
@@ -16685,6 +19270,139 @@
   ]
  },
  {
+  "id": "chypre-annan-2004",
+  "annee": 2004,
+  "periode": "1992-2008",
+  "theme": "diplomatie",
+  "zone": "mena",
+  "niveau": 3,
+  "question": "Qui rejette par référendum le plan de l’ONU pour réunifier Chypre, en avril 2004 ?",
+  "choix": [
+   "Les Chypriotes grecs",
+   "Les Chypriotes turcs",
+   "Les Grecs de Grèce",
+   "Les Britanniques de l’île"
+  ],
+  "contexte": "Le plan de Kofi Annan prévoyait une fédération de deux États. Il est refusé par 75,8 % des votants de la partie grecque, alors que 64,9 % l’acceptent dans la partie turque. Une semaine plus tard, l’île entre toujours divisée dans l’Union européenne.",
+  "carte": {
+   "pays": [
+    "CYP",
+    "CYN"
+   ],
+   "lieux": [
+    [
+     33.38,
+     35.17,
+     "Nicosie"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "chypre-1974",
+    "texte": "Quelle île de Méditerranée est encore divisée ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "ue-2004",
+    "texte": "Quand l’Europe de l’Est a-t-elle rejoint l’Union européenne ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-ue-2005",
+    "texte": "Qui attend depuis des décennies à la porte de l’Union européenne ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Référendum à Chypre sur le plan Annan",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1458",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Proclamation de l'indépendance de Chypre",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/66",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "madrid-2004",
+  "annee": 2004,
+  "periode": "1992-2008",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Que visent les bombes qui tuent plus de 190 personnes à Madrid, le 11 mars 2004 ?",
+  "choix": [
+   "Des trains de banlieue",
+   "Un stade",
+   "Un aéroport",
+   "Le Parlement"
+  ],
+  "contexte": "Le gouvernement accuse d’abord l’organisation basque ETA, mais l’attentat est islamiste. Il a lieu trois jours avant des élections. Le parti au pouvoir, qui avait engagé l’Espagne dans la guerre en Irak, les perd.",
+  "carte": {
+   "pays": [
+    "ESP"
+   ],
+   "lieux": [
+    [
+     -3.7,
+     40.42,
+     "Madrid"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "irak-2003",
+    "texte": "Pourquoi les États-Unis ont-ils envahi l’Irak ?"
+   },
+   {
+    "type": "apres",
+    "id": "londres-2005",
+    "texte": "Quelle attaque a frappé Londres en 2005 ?"
+   },
+   {
+    "type": "avant",
+    "id": "onze-septembre",
+    "texte": "Quels attentats ont changé la politique mondiale en 2001 ?"
+   },
+   {
+    "type": "avant",
+    "id": "lockerbie-1988",
+    "texte": "Quel régime arabe a été accusé d’un attentat en Écosse ?"
+   },
+   {
+    "type": "avant",
+    "id": "villepin-2003",
+    "texte": "La France a-t-elle suivi les États-Unis en 2003 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Attentats terroristes dans le métro de Madrid",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/917",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Attentats de Madrid du 11 mars 2004",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Attentats_de_Madrid_du_11_mars_2004",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "hariri-2005",
   "annee": 2005,
   "periode": "1992-2008",
@@ -16792,6 +19510,192 @@
     "titre": "Evo Morales",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Evo_Morales",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "londres-2005",
+  "annee": 2005,
+  "periode": "1992-2008",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Que visent les quatre attentats-suicides du 7 juillet 2005 à Londres ?",
+  "choix": [
+   "Les transports en commun",
+   "Des églises",
+   "Des grands magasins",
+   "Le stade de Wembley"
+  ],
+  "contexte": "Trois bombes explosent dans le métro et une dans un bus : 52 personnes sont tuées. Les auteurs sont quatre jeunes islamistes, qui vivaient au Royaume-Uni.",
+  "carte": {
+   "pays": [
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -0.13,
+     51.51,
+     "Londres"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "madrid-2004",
+    "texte": "La guerre en Irak a-t-elle eu des suites en Espagne ?"
+   },
+   {
+    "type": "apres",
+    "id": "bataclan-2015",
+    "texte": "Qui a organisé les attentats du 13 novembre 2015 ?"
+   },
+   {
+    "type": "avant",
+    "id": "irak-2003",
+    "texte": "Pourquoi les États-Unis ont-ils envahi l’Irak ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "7 July London bombings, What happened that day?",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/uk-33253598",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Attentats de Londres du 7 juillet 2005",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Attentats_de_Londres_du_7_juillet_2005",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "turquie-ue-2005",
+  "annee": 2005,
+  "periode": "1992-2008",
+  "theme": "diplomatie",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Quel pays commence à négocier son entrée dans l’Union européenne le 3 octobre 2005, sans l’avoir encore rejointe en 2026 ?",
+  "choix": [
+   "La Turquie",
+   "Le Maroc",
+   "Israël",
+   "La Norvège"
+  ],
+  "contexte": "Il avait déposé sa candidature dès 1987. Le sujet divise les Européens. Les relations ont connu des hauts et des bas depuis l’ouverture des négociations.",
+  "carte": {
+   "pays": [
+    "TUR"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "lausanne-1923",
+    "texte": "Comment sont nées les frontières de la Turquie ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-2016",
+    "texte": "Que s’est-il passé en Turquie dans la nuit du 15 juillet 2016 ?"
+   },
+   {
+    "type": "avant",
+    "id": "ue-2004",
+    "texte": "Quand l’Europe de l’Est a-t-elle rejoint l’Union européenne ?"
+   },
+   {
+    "type": "avant",
+    "id": "maastricht-1992",
+    "texte": "Quand la Communauté européenne est-elle devenue une Union ?"
+   },
+   {
+    "type": "avant",
+    "id": "turcs-allemagne-1961",
+    "texte": "Où l’Allemagne de l’Ouest a-t-elle cherché des ouvriers ?"
+   },
+   {
+    "type": "avant",
+    "id": "chypre-annan-2004",
+    "texte": "Pourquoi Chypre est-elle toujours coupée en deux ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "History of Türkiye-EU Relations",
+    "editeur": "Direction des affaires européennes de Turquie (en anglais)",
+    "url": "https://www.ab.gov.tr/111_en.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Procédure d'adhésion de la Turquie à l'Union européenne",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Proc%C3%A9dure_d'adh%C3%A9sion_de_la_Turquie_%C3%A0_l'Union_europ%C3%A9enne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "caricatures-2005",
+  "annee": 2005,
+  "periode": "1992-2008",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Dans quel pays un journal publie-t-il, en septembre 2005, des caricatures de Mahomet qui déclenchent une crise mondiale ?",
+  "choix": [
+   "Au Danemark",
+   "En France",
+   "En Allemagne",
+   "En Suède"
+  ],
+  "contexte": "Un dessin du « Jyllands-Posten » montre le prophète avec une bombe dans son turban. Les manifestations culminent en février 2006, quand l’ambassade danoise à Beyrouth est incendiée. D’autres journaux européens republient les dessins au nom de la liberté d’expression.",
+  "carte": {
+   "pays": [
+    "DNK"
+   ],
+   "lieux": [
+    [
+     35.5,
+     33.89,
+     "Beyrouth"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "rushdie-1988",
+    "texte": "Un roman peut-il déclencher une crise entre deux pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "charlie-2015",
+    "texte": "Pourquoi des millions de Français ont-ils défilé en janvier 2015 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Publication de caricatures controversées sur l'islam dans un journal danois",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/484",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Caricatures de Mahomet du journal Jyllands-Posten",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Caricatures_de_Mahomet_du_journal_Jyllands-Posten",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -17183,6 +20087,11 @@
     "texte": "Où les femmes ont-elles voté très tôt, mais pas toutes ?"
    },
    {
+    "type": "comprendre",
+    "id": "harkis-1962",
+    "texte": "Qui la France a-t-elle abandonné en Algérie en 1962 ?"
+   },
+   {
     "type": "apres",
     "id": "christchurch-2019",
     "texte": "Quel attentat a frappé la Nouvelle-Zélande ?"
@@ -17311,6 +20220,11 @@
    ]
   },
   "liens": [
+   {
+    "type": "avant",
+    "id": "maroc-tunisie-1956",
+    "texte": "Quand la France a-t-elle dû renoncer à ses protectorats d’Afrique du Nord ?"
+   },
    {
     "type": "comprendre",
     "id": "egypte-2011",
@@ -17466,6 +20380,21 @@
     "type": "avant",
     "id": "refugies-1951",
     "texte": "Qu’est-ce qu’un réfugié, en droit ?"
+   },
+   {
+    "type": "apres",
+    "id": "kurdi-2015",
+    "texte": "Quelle photo a montré au monde le drame des réfugiés ?"
+   },
+   {
+    "type": "apres",
+    "id": "refugies-2015",
+    "texte": "Où sont allés les réfugiés de la guerre en Syrie ?"
+   },
+   {
+    "type": "apres",
+    "id": "russie-syrie-2015",
+    "texte": "Qui a sauvé le régime syrien pendant la guerre civile ?"
    }
   ],
   "sources": [
@@ -17589,6 +20518,11 @@
   },
   "liens": [
    {
+    "type": "avant",
+    "id": "libye-1911",
+    "texte": "Qui a colonisé la Libye ?"
+   },
+   {
     "type": "comprendre",
     "id": "tunisie-2011",
     "texte": "Où le Printemps arabe a-t-il commencé ?"
@@ -17602,6 +20536,16 @@
     "type": "comprendre",
     "id": "egypte-2011",
     "texte": "Comment l’Égypte a-t-elle chassé son président en 2011 ?"
+   },
+   {
+    "type": "avant",
+    "id": "lockerbie-1988",
+    "texte": "Quel régime arabe a été accusé d’un attentat en Écosse ?"
+   },
+   {
+    "type": "apres",
+    "id": "lampedusa-2013",
+    "texte": "Combien coûte en vies la traversée de la Méditerranée ?"
    }
   ],
   "sources": [
@@ -17934,6 +20878,73 @@
   ]
  },
  {
+  "id": "lampedusa-2013",
+  "annee": 2013,
+  "periode": "2009-",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Quelle île italienne est endeuillée, en octobre 2013, par un naufrage qui tue 366 migrants ?",
+  "choix": [
+   "Lampedusa",
+   "La Sardaigne",
+   "Capri",
+   "L’île d’Elbe"
+  ],
+  "contexte": "L’Italie lance alors un plan de surveillance et de secours en mer, Mare Nostrum. Il est remplacé en 2014 par une opération européenne moins importante. En avril 2015, un autre bateau, parti de Libye, coule avec plus de 800 personnes.",
+  "carte": {
+   "pays": [
+    "ITA",
+    "LBY"
+   ],
+   "lieux": [
+    [
+     12.6,
+     35.5,
+     "Lampedusa"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "libye-2011",
+    "texte": "Quel dirigeant la révolte libyenne a-t-elle renversé ?"
+   },
+   {
+    "type": "apres",
+    "id": "kurdi-2015",
+    "texte": "Quelle photo a montré au monde le drame des réfugiés ?"
+   },
+   {
+    "type": "avant",
+    "id": "erythree-1993",
+    "texte": "Pourquoi l’Éthiopie n’a-t-elle plus d’accès à la mer ?"
+   },
+   {
+    "type": "avant",
+    "id": "barcelone-1995",
+    "texte": "L’Europe a-t-elle un projet commun avec la rive sud de la Méditerranée ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Naufrage de plus de 800 immigrants clandestins en Méditerranée",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1256",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Naufrage du 3 octobre 2013 à Lampedusa",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Naufrage_du_3_octobre_2013_%C3%A0_Lampedusa",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "crimee-2014",
   "annee": 2014,
   "periode": "2009-",
@@ -18055,6 +21066,21 @@
     "type": "avant",
     "id": "syrie-2011",
     "texte": "Comment la Syrie a-t-elle basculé dans la guerre civile ?"
+   },
+   {
+    "type": "apres",
+    "id": "refugies-2015",
+    "texte": "Où sont allés les réfugiés de la guerre en Syrie ?"
+   },
+   {
+    "type": "apres",
+    "id": "russie-syrie-2015",
+    "texte": "Qui a sauvé le régime syrien pendant la guerre civile ?"
+   },
+   {
+    "type": "apres",
+    "id": "bataclan-2015",
+    "texte": "Qui a organisé les attentats du 13 novembre 2015 ?"
    }
   ],
   "sources": [
@@ -18506,9 +21532,24 @@
     "texte": "Comment le groupe État islamique s’est-il imposé en 2014 ?"
    },
    {
+    "type": "comprendre",
+    "id": "bataclan-2015",
+    "texte": "Qui a organisé les attentats du 13 novembre 2015 ?"
+   },
+   {
     "type": "apres",
     "id": "christchurch-2019",
     "texte": "Quel attentat a frappé la Nouvelle-Zélande ?"
+   },
+   {
+    "type": "avant",
+    "id": "rushdie-1988",
+    "texte": "Un roman peut-il déclencher une crise entre deux pays ?"
+   },
+   {
+    "type": "avant",
+    "id": "caricatures-2005",
+    "texte": "D’où vient l’affaire des caricatures de Mahomet ?"
    }
   ],
   "sources": [
@@ -18523,6 +21564,268 @@
     "titre": "Attentat contre Charlie Hebdo",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Attentat_contre_Charlie_Hebdo",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "kurdi-2015",
+  "annee": 2015,
+  "periode": "2009-",
+  "theme": "droits",
+  "zone": "mena",
+  "niveau": 1,
+  "question": "Qui était Alan Kurdi, dont la photo bouleverse le monde en septembre 2015 ?",
+  "choix": [
+   "Un enfant syrien mort noyé",
+   "Un reporter de guerre",
+   "Un chanteur irakien",
+   "Un soldat turc"
+  ],
+  "contexte": "Il avait trois ans. Sa famille, kurde de Syrie, tentait de rejoindre la Grèce depuis la Turquie sur un bateau pneumatique. Sa mère et son frère sont morts avec lui.",
+  "carte": {
+   "pays": [
+    "TUR",
+    "SYR"
+   ],
+   "lieux": [
+    [
+     27.43,
+     37.04,
+     "Bodrum"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "syrie-2011",
+    "texte": "Comment la Syrie a-t-elle basculé dans la guerre civile ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "refugies-2015",
+    "texte": "Où sont allés les réfugiés de la guerre en Syrie ?"
+   },
+   {
+    "type": "avant",
+    "id": "lampedusa-2013",
+    "texte": "Combien coûte en vies la traversée de la Méditerranée ?"
+   },
+   {
+    "type": "avant",
+    "id": "refugies-1951",
+    "texte": "Qu’est-ce qu’un réfugié, en droit ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Why I Shared a Horrific Photo of a Drowned Syrian Child",
+    "editeur": "Human Rights Watch (en anglais)",
+    "url": "https://www.hrw.org/news/2015/09/02/dispatches-why-i-shared-horrific-photo-drowned-syrian-child",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mort d'Alan Kurdi",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mort_d'Alan_Kurdi",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "refugies-2015",
+  "annee": 2015,
+  "periode": "2009-",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Quel pays européen, dirigé par Angela Merkel, accueille environ 1,1 million d’immigrants en 2015 ?",
+  "choix": [
+   "L’Allemagne",
+   "La France",
+   "L’Autriche",
+   "La Suède"
+  ],
+  "contexte": "Les Syriens, les Afghans et les Irakiens sont les plus nombreux. Beaucoup sont passés par la Turquie. Cette politique suscite aussi des réactions hostiles, dont profite le parti Alternative pour l’Allemagne.",
+  "carte": {
+   "pays": [
+    "DEU",
+    "SYR"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "syrie-2011",
+    "texte": "Comment la Syrie a-t-elle basculé dans la guerre civile ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "kurdi-2015",
+    "texte": "Quelle photo a montré au monde le drame des réfugiés ?"
+   },
+   {
+    "type": "avant",
+    "id": "daech-2014",
+    "texte": "Comment le groupe État islamique s’est-il imposé en 2014 ?"
+   },
+   {
+    "type": "avant",
+    "id": "turcs-allemagne-1961",
+    "texte": "Où l’Allemagne de l’Ouest a-t-elle cherché des ouvriers ?"
+   },
+   {
+    "type": "avant",
+    "id": "reunification-1990",
+    "texte": "Comment les deux Allemagnes n’en ont-elles fait qu’une ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Fin d’une année record pour l’immigration en Allemagne",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1544",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise migratoire en Europe",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_migratoire_en_Europe",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "russie-syrie-2015",
+  "annee": 2015,
+  "periode": "2009-",
+  "theme": "conflits",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel pays commence à bombarder en Syrie en septembre 2015 pour soutenir Bachar el-Assad ?",
+  "choix": [
+   "La Russie",
+   "La Turquie",
+   "La Chine",
+   "L’Égypte"
+  ],
+  "contexte": "Vladimir Poutine dit viser l’État islamique, mais les frappes touchent aussi les opposants au régime. Le 31 octobre, un avion de ligne russe explose au-dessus de l’Égypte : 224 personnes meurent. L’État islamique revendique l’attentat.",
+  "carte": {
+   "pays": [
+    "SYR"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "syrie-2011",
+    "texte": "Comment la Syrie a-t-elle basculé dans la guerre civile ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "bataclan-2015",
+    "texte": "Qui a organisé les attentats du 13 novembre 2015 ?"
+   },
+   {
+    "type": "apres",
+    "id": "assad-2024",
+    "texte": "Comment le régime Assad est-il tombé ?"
+   },
+   {
+    "type": "avant",
+    "id": "poutine-1999",
+    "texte": "Qui a succédé à Boris Eltsine en Russie ?"
+   },
+   {
+    "type": "avant",
+    "id": "daech-2014",
+    "texte": "Comment le groupe État islamique s’est-il imposé en 2014 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Attentat contre un avion de la compagnie russe Metrojet",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1311",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Intervention militaire de la Russie en Syrie",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Intervention_militaire_de_la_Russie_en_Syrie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "bataclan-2015",
+  "annee": 2015,
+  "periode": "2009-",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Quelle organisation revendique les attentats du 13 novembre 2015 à Paris et à Saint-Denis ?",
+  "choix": [
+   "L’État islamique",
+   "Al-Qaïda",
+   "Le Hezbollah",
+   "Le Hamas"
+  ],
+  "contexte": "Les attaques visent les abords du Stade de France, des terrasses et la salle du Bataclan : 130 personnes sont tuées. La veille, un double attentat revendiqué par le même groupe avait fait 43 morts à Beyrouth. La France bombarde deux jours plus tard Rakka, en Syrie.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     2.35,
+     48.86,
+     "Paris"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "daech-2014",
+    "texte": "Comment le groupe État islamique s’est-il imposé en 2014 ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "charlie-2015",
+    "texte": "Pourquoi des millions de Français ont-ils défilé en janvier 2015 ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "russie-syrie-2015",
+    "texte": "Qui a sauvé le régime syrien pendant la guerre civile ?"
+   },
+   {
+    "type": "avant",
+    "id": "londres-2005",
+    "texte": "Quelle attaque a frappé Londres en 2005 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Attentats terroristes en France",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1308",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Attentats du 13 novembre 2015 à Paris et Saint-Denis",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Attentats_du_13_novembre_2015_%C3%A0_Paris_et_Saint-Denis",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -18666,6 +21969,11 @@
     "type": "avant",
     "id": "turquie-alphabet",
     "texte": "Jusqu’où Mustafa Kemal a-t-il transformé la Turquie ?"
+   },
+   {
+    "type": "avant",
+    "id": "turquie-ue-2005",
+    "texte": "Qui attend depuis des décennies à la porte de l’Union européenne ?"
    }
   ],
   "sources": [
@@ -20384,6 +23692,16 @@
     "type": "avant",
     "id": "syrie-2011",
     "texte": "Comment la Syrie a-t-elle basculé dans la guerre civile ?"
+   },
+   {
+    "type": "avant",
+    "id": "poutine-1999",
+    "texte": "Qui a succédé à Boris Eltsine en Russie ?"
+   },
+   {
+    "type": "avant",
+    "id": "russie-syrie-2015",
+    "texte": "Qui a sauvé le régime syrien pendant la guerre civile ?"
    }
   ],
   "sources": [

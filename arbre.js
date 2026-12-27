@@ -20,11 +20,21 @@ function placer(ey){
   const rAn=an=>r0+(rayon-r0)*((an-DEBUT)/(FIN-DEBUT))**.8;
   const zones=T.zones.map(z=>({...z,qs:Q.filter(q=>q.zone===z.id).sort((a,b)=>a.annee-b.annee)})).filter(z=>z.qs.length);
   const poidsZ=z=>z.qs.length+2,total=zones.reduce((a,z)=>a+poidsZ(z),0);
+  // Une question liée à la zone voisine se place dans la moitié du secteur qui touche cette zone.
+  const rangZone=new Map(zones.map((z,i)=>[z.id,i])),zoneDe=new Map(Q.map(q=>[q.id,rangZone.get(q.zone)])),nz=zones.length;
+  const cote=q=>{
+    let c=0;
+    for(const l of q.liens||[]){const d=(zoneDe.get(l.id)-zoneDe.get(q.id)+nz)%nz;if(d===1)c++;else if(d===nz-1)c--}
+    return Math.sign(c);
+  };
   const noeuds=[];
   let angle=-Math.PI/2;
   for(const z of zones){
     z.a0=angle;z.a1=angle+=2*Math.PI*poidsZ(z)/total;
-    z.qs.forEach((q,k)=>noeuds.push({q,z,cible:rAn(q.annee),r:rAn(q.annee),a:z.a0+(z.a1-z.a0)*(.12+.76*((k*.618+.3)%1))}));
+    z.qs.forEach((q,k)=>{
+      const hasard=(k*.618+.3)%1,c=cote(q),part=c?(hasard+(c>0?1:0))/2:hasard;
+      noeuds.push({q,z,cible:rAn(q.annee),r:rAn(q.annee),a:z.a0+(z.a1-z.a0)*(.04+.92*part)});
+    });
   }
   const xy=n=>{n.x=n.r*Math.cos(n.a);n.y=n.r*Math.sin(n.a)};
   noeuds.forEach(xy);

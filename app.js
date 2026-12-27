@@ -1,5 +1,5 @@
 'use strict';
-const APP_V='0.5.0';
+const APP_V='0.6.0';
 const DEBUT=1901,FIN=Math.max(2026,new Date().getFullYear());
 const CLE='oikoumania:v1';
 const AXES=[['periodes','periode','Périodes','toutes'],['themes','theme','Thèmes','tous'],['zones','zone','Zones du monde','toutes'],['niveaux','niveau','Niveaux','tous']];

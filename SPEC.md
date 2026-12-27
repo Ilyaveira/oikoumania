@@ -43,6 +43,7 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - `texte` : la question que se pose le joueur, compréhensible seule, sans donner la réponse de la question visée.
 - Les trois premiers liens sont visibles d'emblée : y mettre si possible un lien de chaque type. Les suivants sont repliés.
 - Ne relier que des sujets qui s'éclairent vraiment. Si aucune question ne convient, en écrire une.
+- Penser aux liens entre zones (colonisation, guerres, migrations), pas seulement à l'intérieur d'une zone.
 - Modèle à suivre : `partition-indes` et ses 8 pistes.
 
 ## Mini carte (`carte.js`, `carte.json`)
@@ -53,6 +54,7 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 
 ## L'arbre (`arbre.js`)
 - Distance au centre = époque ; secteur = zone du monde ; traits fins = branche de la zone ; courbes = `liens`. Plus une question a de liens, plus elle est grosse.
+- Une question liée à la zone voisine se place dans la moitié du secteur qui touche cette zone : les histoires communes, comme celle de l'Europe et de l'Afrique du Nord, se rejoignent à la frontière.
 - États : à découvrir, à portée (liée à une question réussie), réussie, à revoir. Un trait s'allume quand ses deux bouts sont réussis.
 - La fiche d'une question réussie montre le contexte et les questions liées, comme juste après une réponse.
 - Aucune question n'est verrouillée. L'année et l'énoncé d'une question jamais vue ne sont pas montrés : l'année peut être la réponse.
