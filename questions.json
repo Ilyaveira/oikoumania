@@ -403,6 +403,11 @@
     "texte": "Quelle institution religieuse la Turquie supprime-t-elle en 1924 ?"
    },
    {
+    "type": "ailleurs",
+    "id": "cristeros-1926",
+    "texte": "Au Mexique, quel conflit provoque une politique bien plus dure ?"
+   },
+   {
     "type": "apres",
     "id": "voile-2004",
     "texte": "Un siècle plus tard, que change une autre loi pour les élèves ?"
@@ -760,6 +765,62 @@
     "titre": "Ligue musulmane",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Ligue_musulmane",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "iquique-1907",
+  "annee": 1907,
+  "periode": "1901-1918",
+  "theme": "droits",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "Que se passe-t-il à Iquique, au Chili, le 21 décembre 1907 ?",
+  "choix": [
+   "L’armée tire sur des ouvriers des mines en grève",
+   "Un tremblement de terre détruit la ville",
+   "Le Pérou reprend la ville",
+   "Des mineurs découvrent de l’or"
+  ],
+  "contexte": "Des mineurs du salpêtre en grève s’étaient rassemblés dans une école de la ville. Le bilan reste discuté : 2 200 à 3 600 morts selon plusieurs sources, 126 selon les autorités de l’époque. Cette grève est restée un symbole pour le mouvement ouvrier chilien.",
+  "carte": {
+   "pays": [
+    "CHL"
+   ],
+   "lieux": [
+    [
+     -70.15,
+     -20.21,
+     "Iquique"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "allende-1970",
+    "texte": "Soixante-trois ans plus tard, quel président porte les espoirs des ouvriers ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "winnipeg-1919",
+    "texte": "Au Canada, que font d’autres travailleurs douze ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Masacre de la Escuela Santa María de Iquique",
+    "editeur": "Memoria Chilena, Bibliothèque nationale du Chili (en espagnol)",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3604.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Massacre de l'école Santa María d'Iquique",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Massacre_de_l'%C3%A9cole_Santa_Mar%C3%ADa_d'Iquique",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -1308,6 +1369,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 2,
+  "repere": true,
   "question": "Que réclame Emiliano Zapata pendant la révolution mexicaine, commencée en 1910 ?",
   "choix": [
    "Des terres pour les paysans",
@@ -1343,6 +1405,11 @@
     "type": "apres",
     "id": "chiapas-1994",
     "texte": "Quel soulèvement réveille cette cause en 1994 ?"
+   },
+   {
+    "type": "apres",
+    "id": "constitution-mexique-1917",
+    "texte": "Six ans plus tard, que reste-t-il de ce combat dans la loi ?"
    }
   ],
   "sources": [
@@ -1740,6 +1807,69 @@
     "titre": "Traité de Fès",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_F%C3%A8s",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "saenz-pena-1912",
+  "annee": 1912,
+  "periode": "1901-1918",
+  "theme": "droits",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "Que change la loi Sáenz Peña pour les élections en Argentine, en 1912 ?",
+  "choix": [
+   "Le vote des hommes devient secret et obligatoire",
+   "Les femmes peuvent voter",
+   "Le président est nommé à vie",
+   "Seuls les propriétaires votent"
+  ],
+  "contexte": "Jusque-là, une élite de grands propriétaires dominait la vie politique. Quatre ans plus tard, l’opposition gagne avec Hipólito Yrigoyen. Les étrangers, alors très nombreux, ne votent pas, et les femmes doivent attendre 1947.",
+  "carte": {
+   "pays": [
+    "ARG"
+   ],
+   "lieux": [
+    [
+     -58.38,
+     -34.6,
+     "Buenos Aires"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "evita-1947",
+    "texte": "Trente-cinq ans plus tard, quelle avancée obtiennent les Argentines ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "suffrage-japon-1925",
+    "texte": "Au Japon, que change une autre réforme treize ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Argentine : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Argentine_histoire/186995",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Argentina profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-latin-america-18712378",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Loi Sáenz Peña",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Loi_S%C3%A1enz_Pe%C3%B1a",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -2679,6 +2809,80 @@
     "titre": "Crise de la conscription (1917-1918)",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Crise_de_la_conscription_(1917-1918)",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "constitution-mexique-1917",
+  "annee": 1917,
+  "periode": "1901-1918",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que prévoit la Constitution mexicaine de 1917, née de la révolution ?",
+  "choix": [
+   "Des droits pour les ouvriers et un sous-sol qui appartient à la nation",
+   "Le retour de l’empereur",
+   "L’union avec les États-Unis",
+   "Une religion d’État catholique"
+  ],
+  "contexte": "Ce texte, très avancé pour l’époque, prévoit la journée de huit heures, le droit de grève et un salaire minimum. Il promet aussi des terres aux paysans et retire du pouvoir à l’Église. C’est encore la Constitution du pays.",
+  "carte": {
+   "pays": [
+    "MEX"
+   ],
+   "lieux": [
+    [
+     -100.39,
+     20.59,
+     "Querétaro"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "zapata-1911",
+    "texte": "Au début de la révolution, que voulaient les hommes d’Emiliano Zapata ?"
+   },
+   {
+    "type": "apres",
+    "id": "cristeros-1926",
+    "texte": "Qui prend les armes contre une partie de ce texte ?"
+   },
+   {
+    "type": "apres",
+    "id": "pri-1929",
+    "texte": "Douze ans plus tard, qui s’empare de l’héritage de la révolution ?"
+   },
+   {
+    "type": "apres",
+    "id": "petrole-mexique-1938",
+    "texte": "Vingt et un ans plus tard, quel président applique ce texte jusqu’au bout ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Mexique : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Mexique_histoire/187027",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Venustiano Carranza",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Venustiano_Carranza/111866",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Constitution mexicaine de 1917",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Constitution_mexicaine_de_1917",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -3660,6 +3864,11 @@
     "type": "avant",
     "id": "revolution-russe",
     "texte": "Quelle révolution faisait peur aux autorités ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "iquique-1907",
+    "texte": "Au Chili, comment un autre mouvement ouvrier avait-il fini ?"
    }
   ],
   "sources": [
@@ -4346,6 +4555,11 @@
     "type": "apres",
     "id": "fevrier-1934",
     "texte": "En France, qui fait craindre un coup de force semblable douze ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "estado-novo-1937",
+    "texte": "Au Brésil, que fait Vargas quinze ans plus tard ?"
    }
   ],
   "sources": [
@@ -5160,6 +5374,11 @@
     "type": "apres",
     "id": "fevrier-1936-japon",
     "texte": "Onze ans plus tard, qui menace ce régime ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "saenz-pena-1912",
+    "texte": "En Argentine, quelle réforme avait déjà changé les élections ?"
    }
   ],
   "sources": [
@@ -5298,6 +5517,67 @@
     "titre": "Guerre du Rif",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Guerre_du_Rif",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "cristeros-1926",
+  "annee": 1926,
+  "periode": "1919-1938",
+  "theme": "conflits",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "Pourquoi des paysans mexicains, les « Cristeros », se soulèvent-ils à partir de 1926 ?",
+  "choix": [
+   "Pour défendre l’Église catholique contre l’État",
+   "Pour rejoindre les États-Unis",
+   "Pour rétablir l’esclavage",
+   "Pour obtenir le droit de vote des femmes"
+  ],
+  "contexte": "Le président Calles applique strictement les articles contre le clergé de la Constitution de 1917. Le soulèvement compte jusqu’à 50 000 combattants en 1929. Un accord met fin à la guerre cette année-là.",
+  "carte": {
+   "pays": [
+    "MEX"
+   ],
+   "lieux": [
+    [
+     -103.35,
+     20.67,
+     "Guadalajara"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "constitution-mexique-1917",
+    "texte": "Quel texte ces insurgés refusaient-ils ?"
+   },
+   {
+    "type": "apres",
+    "id": "pri-1929",
+    "texte": "Que crée le même président Calles trois ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "laicite-1905",
+    "texte": "En France, quelle loi sur la religion avait marqué le début du siècle ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Plutarco Elías Calles",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Plutarco_El%C3%ADas_Calles/110897",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Guerre des Cristeros",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_des_Cristeros",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -5723,6 +6003,11 @@
     "type": "apres",
     "id": "new-deal-1933",
     "texte": "Quatre ans plus tard, comment l’État réagit-il ?"
+   },
+   {
+    "type": "apres",
+    "id": "vargas-1930",
+    "texte": "Au Brésil, qui arrive au pouvoir l’année suivante ?"
    }
   ],
   "sources": [
@@ -5858,6 +6143,80 @@
     "titre": "Edwards c. Canada (P.g.)",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Edwards_c._Canada_(P.g.)",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "pri-1929",
+  "annee": 1929,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "repere": true,
+  "question": "Pendant combien de temps le parti fondé au Mexique en 1929, futur PRI, garde-t-il la présidence sans interruption ?",
+  "choix": [
+   "71 ans",
+   "12 ans",
+   "25 ans",
+   "100 ans"
+  ],
+  "contexte": "Le président Calles le crée après l’assassinat de son successeur désigné, Obregón. Des élections ont lieu, mais le parti gouverne sans partage. Il prend en 1946 le nom de Parti révolutionnaire institutionnel.",
+  "carte": {
+   "pays": [
+    "MEX"
+   ],
+   "lieux": [
+    [
+     -99.13,
+     19.43,
+     "Mexico"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "cristeros-1926",
+    "texte": "Quelle guerre se terminait au même moment ?"
+   },
+   {
+    "type": "apres",
+    "id": "tlatelolco-1968",
+    "texte": "Quel drame montre la dureté de ce pouvoir ?"
+   },
+   {
+    "type": "avant",
+    "id": "constitution-mexique-1917",
+    "texte": "Quel texte ce parti disait-il défendre ?"
+   },
+   {
+    "type": "apres",
+    "id": "mexique-2000",
+    "texte": "Que se passe-t-il à l’élection présidentielle de l’an 2000 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "PRI sigle de Partido revolucionaro institucional parti révolutionnaire institutionnel",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/PRI/137151",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Plutarco Elías Calles",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Plutarco_El%C3%ADas_Calles/110897",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Parti révolutionnaire institutionnel",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Parti_r%C3%A9volutionnaire_institutionnel",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -6002,6 +6361,80 @@
     "titre": "Haïlé Sélassié Ier",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Ha%C3%AFl%C3%A9_S%C3%A9lassi%C3%A9_Ier",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "vargas-1930",
+  "annee": 1930,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "repere": true,
+  "question": "Qui prend le pouvoir au Brésil lors de la révolution d’octobre 1930 ?",
+  "choix": [
+   "Getúlio Vargas",
+   "Juan Perón",
+   "Lula",
+   "Pelé"
+  ],
+  "contexte": "Le pouvoir était jusque-là partagé entre les élites de São Paulo, terre du café, et celles du Minas Gerais. Leur alliance se brise, et Vargas, battu à l’élection, renverse le gouvernement. Il gouverne jusqu’en 1945, puis de 1951 à son suicide en 1954. Il développe l’industrie et les lois sociales.",
+  "carte": {
+   "pays": [
+    "BRA"
+   ],
+   "lieux": [
+    [
+     -43.2,
+     -22.91,
+     "Rio de Janeiro"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "krach-1929",
+    "texte": "Quelle crise mondiale avait éclaté un an plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "estado-novo-1937",
+    "texte": "Sept ans plus tard, comment garde-t-il le pouvoir ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "peron-1946",
+    "texte": "En Argentine, quel dirigeant séduit aussi les ouvriers ?"
+   },
+   {
+    "type": "apres",
+    "id": "brasilia-1960",
+    "texte": "Trente ans plus tard, quel grand chantier symbolise le Brésil moderne ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Getúlio Vargas",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Get%C3%BAlio_Vargas/148340",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Brazil profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-latin-america-19359111",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution de 1930",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_de_1930",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -7491,6 +7924,74 @@
   ]
  },
  {
+  "id": "estado-novo-1937",
+  "annee": 1937,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "Que met en place Getúlio Vargas au Brésil en novembre 1937, avec l’« Estado Novo » (État nouveau) ?",
+  "choix": [
+   "Une dictature",
+   "Une monarchie",
+   "Une république communiste",
+   "Un système à deux partis"
+  ],
+  "contexte": "Il prend pour prétexte un faux complot communiste, le « plan Cohen », et crée un ministère de la Propagande. L’État contrôle l’économie et développe les lois sociales. Pendant la guerre, le Brésil rejoint pourtant les Alliés. L’armée renverse Vargas en 1945.",
+  "carte": {
+   "pays": [
+    "BRA"
+   ],
+   "lieux": [
+    [
+     -43.2,
+     -22.91,
+     "Rio de Janeiro"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "vargas-1930",
+    "texte": "Quel homme se cachait derrière ce coup de force ?"
+   },
+   {
+    "type": "apres",
+    "id": "bresil-1964",
+    "texte": "Vingt-sept ans plus tard, que devient la démocratie brésilienne ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "mussolini-1922",
+    "texte": "En Italie, quel régime autoritaire servait d’exemple à l’époque ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Brazil profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-latin-america-19359111",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Getúlio Vargas",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Get%C3%BAlio_Vargas/148340",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Estado Novo (Brésil)",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Estado_Novo_(Br%C3%A9sil)",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "munich-1938",
   "annee": 1938,
   "periode": "1919-1938",
@@ -7648,6 +8149,16 @@
     "type": "avant",
     "id": "zapata-1911",
     "texte": "Que réclamait déjà la révolution mexicaine ?"
+   },
+   {
+    "type": "avant",
+    "id": "constitution-mexique-1917",
+    "texte": "Sur quel texte s’appuyait cette décision ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "cuivre-1971",
+    "texte": "Au Chili, que nationalise-t-on trente-trois ans plus tard ?"
    }
   ],
   "sources": [
@@ -9601,6 +10112,11 @@
    },
    {
     "type": "ailleurs",
+    "id": "evita-1947",
+    "texte": "En Argentine, quel droit obtiennent les femmes peu après ?"
+   },
+   {
+    "type": "ailleurs",
     "id": "vote-femmes-uk-1918",
     "texte": "Et au Royaume-Uni, qui avait pu voter dès 1918 ?"
    },
@@ -10651,6 +11167,81 @@
   ]
  },
  {
+  "id": "peron-1946",
+  "annee": 1946,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 1,
+  "repere": true,
+  "question": "Quel militaire, très populaire chez les ouvriers, devient président de l’Argentine en 1946 ?",
+  "choix": [
+   "Juan Perón",
+   "Che Guevara",
+   "Augusto Pinochet",
+   "Jorge Videla"
+  ],
+  "contexte": "Ministre du Travail, il avait augmenté les salaires et soutenu les syndicats. Il nationalise des entreprises et aide les plus pauvres, mais il surveille la presse et l’opposition. Renversé par l’armée en 1955, il revient au pouvoir en 1973. Le « péronisme » marque encore la vie politique.",
+  "debat": "Pour ses partisans, Perón a donné leur dignité aux travailleurs. Pour ses adversaires, il a gouverné de façon autoritaire et abîmé l’économie.",
+  "carte": {
+   "pays": [
+    "ARG"
+   ],
+   "lieux": [
+    [
+     -58.38,
+     -34.6,
+     "Buenos Aires"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "evita-1947",
+    "texte": "Quel rôle joue sa femme à ses côtés ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "vargas-1930",
+    "texte": "Au Brésil, quel dirigeant avait déjà joué ce rôle ?"
+   },
+   {
+    "type": "apres",
+    "id": "argentine-1976",
+    "texte": "Trente ans plus tard, que devient l’héritage politique de Perón ?"
+   },
+   {
+    "type": "apres",
+    "id": "argentine-2001",
+    "texte": "Cinquante-cinq ans plus tard, quelle crise frappe le pays ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Élection de Juan Domingo Peron à la présidence de l'Argentine",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/8",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Juan Domingo Perón",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Juan_Domingo_Per%C3%B3n/137666",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Juan Perón",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Juan_Per%C3%B3n",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "partition-indes",
   "annee": 1947,
   "periode": "1946-1968",
@@ -11303,6 +11894,84 @@
     "titre": "Forces japonaises d'autodéfense",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Forces_japonaises_d'autod%C3%A9fense",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "evita-1947",
+  "annee": 1947,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "question": "Quel droit les Argentines obtiennent-elles en 1947, avec le soutien d’Eva Perón ?",
+  "choix": [
+   "Le droit de vote",
+   "Le droit au divorce",
+   "Le droit à l’avortement",
+   "Le droit de porter l’uniforme"
+  ],
+  "contexte": "Ancienne actrice issue d’un milieu pauvre, « Evita » dirige aussi une fondation d’aide sociale. Elle est adorée par une partie du peuple et détestée par une partie des élites. Elle meurt d’un cancer en 1952, à 33 ans.",
+  "carte": {
+   "pays": [
+    "ARG"
+   ],
+   "lieux": [
+    [
+     -58.38,
+     -34.6,
+     "Buenos Aires"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "peron-1946",
+    "texte": "Quel président cette femme avait-elle épousé ?"
+   },
+   {
+    "type": "apres",
+    "id": "meres-1977",
+    "texte": "Trente ans plus tard, quelles autres Argentines entrent dans l’histoire ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "vote-femmes-france-1944",
+    "texte": "En France, quand les femmes obtiennent-elles la même chose ?"
+   },
+   {
+    "type": "avant",
+    "id": "saenz-pena-1912",
+    "texte": "Trente-cinq ans plus tôt, quelle réforme avait changé les élections ?"
+   },
+   {
+    "type": "apres",
+    "id": "argentine-1983",
+    "texte": "Que deviennent les élections argentines une génération plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Eva Duarte Perón",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Eva_Duarte_Per%C3%B3n/137667",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Décès d'Eva Peron en Argentine",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/988",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Eva Perón",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Eva_Per%C3%B3n",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -14116,6 +14785,11 @@
     "type": "apres",
     "id": "assouan-1970",
     "texte": "Quel immense chantier cette décision devait-elle financer ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "cuivre-1971",
+    "texte": "Au Chili, quelle richesse un autre pays reprend-il quinze ans plus tard ?"
    }
   ],
   "sources": [
@@ -15158,6 +15832,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 1,
+  "repere": true,
   "question": "Quel dictateur Fidel Castro chasse-t-il de Cuba au début de 1959 ?",
   "choix": [
    "Fulgencio Batista",
@@ -15218,6 +15893,11 @@
     "type": "apres",
     "id": "cuito-1988",
     "texte": "Jusqu’où ce régime envoie-t-il ses soldats trente ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "allende-1970",
+    "texte": "Onze ans plus tard, au Chili, qui choisit une autre méthode ?"
    }
   ],
   "sources": [
@@ -16077,6 +16757,70 @@
   ]
  },
  {
+  "id": "brasilia-1960",
+  "annee": 1960,
+  "periode": "1946-1968",
+  "theme": "economie",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "repere": true,
+  "question": "Quelle ville nouvelle devient la capitale du Brésil en avril 1960 ?",
+  "choix": [
+   "Brasilia",
+   "São Paulo",
+   "Rio de Janeiro",
+   "Manaus"
+  ],
+  "contexte": "Le président Kubitschek veut peupler l’intérieur du pays et montrer sa modernité. L’urbaniste Lúcio Costa et l’architecte Oscar Niemeyer dessinent la ville sur un plateau presque vide. Environ 50 000 ouvriers en construisent l’essentiel en trois ans.",
+  "carte": {
+   "pays": [
+    "BRA"
+   ],
+   "lieux": [
+    [
+     -47.88,
+     -15.79,
+     "Brasilia"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "vargas-1930",
+    "texte": "Qui avait lancé l’industrialisation du pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "bresil-1964",
+    "texte": "Quatre ans plus tard, qu’est-ce qui brise cet optimisme ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Inauguration de la nouvelle capitale du Brésil, Brasilia",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/350",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Brasília",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/Bras%C3%ADlia/110020",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Brasilia",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Brasilia",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mur-1961",
   "annee": 1961,
   "periode": "1946-1968",
@@ -16778,6 +17522,7 @@
   "theme": "conflits",
   "zone": "amerique-latine",
   "niveau": 3,
+  "repere": true,
   "question": "Pendant la crise des missiles de Cuba, en 1962, Washington promet en secret de retirer ses propres missiles d’un pays. Lequel ?",
   "choix": [
    "La Turquie",
@@ -17780,6 +18525,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 3,
+  "repere": true,
   "question": "Quel type de régime s’installe au Brésil après le coup d’État d’avril 1964 ?",
   "choix": [
    "Une dictature militaire",
@@ -17815,6 +18561,26 @@
     "type": "apres",
     "id": "lula-2022",
     "texte": "Lula a lutté contre ce régime : qui bat-il en 2022 ?"
+   },
+   {
+    "type": "avant",
+    "id": "estado-novo-1937",
+    "texte": "Le Brésil avait-il déjà connu un régime de ce type ?"
+   },
+   {
+    "type": "avant",
+    "id": "brasilia-1960",
+    "texte": "Quel chantier symbolisait l’espoir des années précédentes ?"
+   },
+   {
+    "type": "apres",
+    "id": "diretas-1984",
+    "texte": "Vingt ans plus tard, que demande la rue ?"
+   },
+   {
+    "type": "apres",
+    "id": "constitution-bresil-1988",
+    "texte": "Vingt-quatre ans plus tard, quel texte referme cette période ?"
    }
   ],
   "sources": [
@@ -19467,6 +20233,11 @@
     "type": "ailleurs",
     "id": "tokyo-1964",
     "texte": "En Asie, qu’avait accueilli Tokyo quatre ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "pri-1929",
+    "texte": "Quel parti gouvernait alors le Mexique ?"
    }
   ],
   "sources": [
@@ -19946,6 +20717,80 @@
   ]
  },
  {
+  "id": "allende-1970",
+  "annee": 1970,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "repere": true,
+  "question": "Pourquoi l’élection de Salvador Allende à la présidence du Chili, en 1970, attire-t-elle l’attention du monde ?",
+  "choix": [
+   "Un marxiste arrive au pouvoir par les urnes",
+   "Il est le plus jeune président du monde",
+   "Il est le premier président autochtone",
+   "Il est élu avec 95 % des voix"
+  ],
+  "contexte": "Allende n’obtient que 36,6 % des voix, mais arrive en tête, et le Parlement le confirme. Il veut un socialisme respectant la démocratie. Il nationalise des mines et des banques. Le président américain Nixon cherche à déstabiliser son gouvernement, et l’économie se dégrade.",
+  "carte": {
+   "pays": [
+    "CHL"
+   ],
+   "lieux": [
+    [
+     -70.65,
+     -33.45,
+     "Santiago"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "cuba-1959",
+    "texte": "Quelle autre voie vers le socialisme avait choisie Fidel Castro ?"
+   },
+   {
+    "type": "apres",
+    "id": "cuivre-1971",
+    "texte": "Quelle richesse du pays fait-il passer à l’État ?"
+   },
+   {
+    "type": "apres",
+    "id": "chili-allende",
+    "texte": "Comment sa présidence se termine-t-elle ?"
+   },
+   {
+    "type": "avant",
+    "id": "iquique-1907",
+    "texte": "Quel drame marquait la mémoire des ouvriers chiliens ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Accession de Salvador Allende à la présidence du Chili",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/578",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Chile profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-latin-america-19356356",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Salvador Allende",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Salvador_Allende",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "bangladesh-1971",
   "annee": 1971,
   "periode": "1969-1991",
@@ -20410,6 +21255,73 @@
   ]
  },
  {
+  "id": "cuivre-1971",
+  "annee": 1971,
+  "periode": "1969-1991",
+  "theme": "economie",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "Quelle ressource le Chili nationalise-t-il en juillet 1971, par un vote sans opposition au Congrès ?",
+  "choix": [
+   "Le cuivre",
+   "Le pétrole",
+   "Le café",
+   "Le lithium"
+  ],
+  "contexte": "C’est la principale exportation du pays. Le président Allende la reprend aux entreprises sans les indemniser, ce qui fait fuir des investisseurs. La grande entreprise publique du secteur, Codelco, existe toujours.",
+  "carte": {
+   "pays": [
+    "CHL",
+    "USA"
+   ],
+   "lieux": [
+    [
+     -68.9,
+     -22.29,
+     "Chuquicamata"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "allende-1970",
+    "texte": "Quel président avait proposé cette mesure ?"
+   },
+   {
+    "type": "apres",
+    "id": "chili-allende",
+    "texte": "Deux ans plus tard, comment finit ce gouvernement ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "suez-nasser",
+    "texte": "En Égypte, quelle nationalisation avait provoqué une guerre ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "petrole-mexique-1938",
+    "texte": "Au Mexique, quel président avait déjà repris une grande richesse aux étrangers ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "El gobierno de la Unidad Popular",
+    "editeur": "Memoria Chilena, Bibliothèque nationale du Chili (en espagnol)",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-31433.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Codelco",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Codelco",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "bloody-sunday-1972",
   "annee": 1972,
   "periode": "1969-1991",
@@ -20606,6 +21518,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 2,
+  "repere": true,
   "question": "Quel président chilien est renversé par un coup d’État militaire le 11 septembre 1973 ?",
   "choix": [
    "Salvador Allende",
@@ -20641,6 +21554,21 @@
     "type": "ailleurs",
     "id": "turquie-1980",
     "texte": "En Turquie, qui prend le pouvoir par la force sept ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "allende-1970",
+    "texte": "Qui était ce président, et comment était-il arrivé au pouvoir ?"
+   },
+   {
+    "type": "avant",
+    "id": "cuivre-1971",
+    "texte": "Quelle décision avait irrité Washington deux ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "constitution-chili-2022",
+    "texte": "Un demi-siècle plus tard, le Chili tourne-t-il la page ?"
    }
   ],
   "sources": [
@@ -21692,7 +22620,7 @@
    {
     "type": "apres",
     "id": "argentine-1976",
-    "texte": "En Argentine, que demandent les mères des victimes ?"
+    "texte": "En Argentine, que se passe-t-il l’année suivante ?"
    },
    {
     "type": "avant",
@@ -22139,17 +23067,18 @@
   "id": "argentine-1976",
   "annee": 1976,
   "periode": "1969-1991",
-  "theme": "droits",
+  "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 2,
-  "question": "Que demandent les Mères de la place de Mai, en Argentine, depuis 1977 ?",
+  "repere": true,
+  "question": "Que se passe-t-il en Argentine le 24 mars 1976 ?",
   "choix": [
-   "Le retour de leurs enfants disparus",
-   "Le droit de vote",
-   "L’indépendance de la Patagonie",
-   "De meilleurs salaires"
+   "L’armée renverse la présidente Isabel Perón",
+   "Le pays envahit les îles Malouines",
+   "Juan Perón revient d’exil",
+   "Une révolution communiste réussit"
   ],
-  "contexte": "L’armée a pris le pouvoir en mars 1976. Elle enlève, torture et tue ses opposants ; les associations comptent environ 30 000 disparus. Les Mères manifestent chaque semaine devant le palais présidentiel, un foulard blanc sur la tête.",
+  "contexte": "Le pays était déchiré par les violences politiques depuis la mort de Juan Perón en 1974. Une junte militaire dirigée par le général Videla prend le pouvoir. Elle enlève, torture et tue ses opposants ; les associations comptent environ 30 000 disparus. La dictature dure jusqu’en 1983.",
   "carte": {
    "pays": [
     "ARG"
@@ -22172,6 +23101,16 @@
     "type": "apres",
     "id": "malouines-1982",
     "texte": "Dans quelle guerre cette dictature se lance-t-elle ?"
+   },
+   {
+    "type": "avant",
+    "id": "peron-1946",
+    "texte": "De quel courant politique venait la présidente renversée ?"
+   },
+   {
+    "type": "apres",
+    "id": "meres-1977",
+    "texte": "Qui ose défier ce régime l’année suivante ?"
    }
   ],
   "sources": [
@@ -22442,6 +23381,67 @@
     "titre": "Muhammad Zia-ul-Haq",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Muhammad_Zia-ul-Haq",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "meres-1977",
+  "annee": 1977,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "question": "Que demandent les Mères de la place de Mai, qui se réunissent à Buenos Aires à partir d’avril 1977 ?",
+  "choix": [
+   "Où sont leurs enfants, enlevés par la dictature",
+   "Des écoles gratuites",
+   "Le retour des Malouines",
+   "Une hausse des salaires"
+  ],
+  "contexte": "Les rassemblements sont interdits, mais elles reviennent chaque semaine tourner sur la place, avec un foulard blanc. Plusieurs des fondatrices sont enlevées et tuées à leur tour. Les organisations de défense des droits parlent de 30 000 disparus.",
+  "carte": {
+   "pays": [
+    "ARG"
+   ],
+   "lieux": [
+    [
+     -58.37,
+     -34.61,
+     "Buenos Aires"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "argentine-1976",
+    "texte": "Quel régime avaient-elles en face d’elles ?"
+   },
+   {
+    "type": "apres",
+    "id": "argentine-1983",
+    "texte": "Six ans plus tard, qu’obtiennent-elles enfin ?"
+   },
+   {
+    "type": "avant",
+    "id": "evita-1947",
+    "texte": "Quelle femme avait déjà marqué la politique argentine ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Première marche des mères de la Plaza de Mayo en Argentine",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/831",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mères de la place de Mai",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/M%C3%A8res_de_la_place_de_Mai",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -24238,6 +25238,7 @@
   "theme": "conflits",
   "zone": "amerique-latine",
   "niveau": 1,
+  "repere": true,
   "question": "Quels deux pays s’affrontent pour les îles Malouines en 1982 ?",
   "choix": [
    "L’Argentine et le Royaume-Uni",
@@ -24269,6 +25270,11 @@
     "type": "avant",
     "id": "thatcher-1979",
     "texte": "Quelle dirigeante britannique mène cette guerre ?"
+   },
+   {
+    "type": "apres",
+    "id": "argentine-1983",
+    "texte": "L’année suivante, que deviennent les vaincus en Argentine ?"
    }
   ],
   "sources": [
@@ -24643,6 +25649,85 @@
   ]
  },
  {
+  "id": "argentine-1983",
+  "annee": 1983,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que fait le président argentin Raúl Alfonsín, élu en octobre 1983 après la dictature ?",
+  "choix": [
+   "Il fait juger les chefs militaires",
+   "Il reprend la guerre des Malouines",
+   "Il rappelle le général Perón",
+   "Il interdit les partis politiques"
+  ],
+  "contexte": "La défaite aux Malouines avait ruiné le prestige de l’armée. Une commission enquête sur les disparus et publie le rapport « Nunca más » (jamais plus). En 1985, d’anciens chefs de la junte sont condamnés à la prison. Mais la forte hausse des prix affaiblit le président.",
+  "carte": {
+   "pays": [
+    "ARG"
+   ],
+   "lieux": [
+    [
+     -58.38,
+     -34.6,
+     "Buenos Aires"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "malouines-1982",
+    "texte": "Quelle guerre avait précipité la chute des militaires ?"
+   },
+   {
+    "type": "apres",
+    "id": "argentine-2001",
+    "texte": "Dix-huit ans plus tard, quelle nouvelle épreuve traverse le pays ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "mandela-1994",
+    "texte": "En Afrique du Sud, qui choisit plutôt la réconciliation ?"
+   },
+   {
+    "type": "avant",
+    "id": "meres-1977",
+    "texte": "Qui avait gardé vivante la mémoire des victimes ?"
+   },
+   {
+    "type": "avant",
+    "id": "evita-1947",
+    "texte": "Qui votait en Argentine, et depuis quand ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Premières élections libres après la dictature militaire en Argentine",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/561",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Raúl Ricardo Alfonsín",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Ra%C3%BAl_Ricardo_Alfons%C3%ADn/104791",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Raúl Alfonsín",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ra%C3%BAl_Alfons%C3%ADn",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "famine-ethiopie",
   "annee": 1984,
   "periode": "1969-1991",
@@ -24891,6 +25976,74 @@
     "titre": "Grève des mineurs britanniques de 1984-1985",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_des_mineurs_britanniques_de_1984-1985",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "diretas-1984",
+  "annee": 1984,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "Que réclament d’immenses foules de Brésiliens dans la rue en 1984, avec le slogan « Diretas já » ?",
+  "choix": [
+   "Élire eux-mêmes leur président",
+   "Un train direct entre Rio et São Paulo",
+   "La baisse des impôts",
+   "Le départ des Américains"
+  ],
+  "contexte": "Le pays vit sous un régime militaire depuis 1964. À São Paulo, les organisateurs comptent jusqu’à 1,5 million de manifestants. Les militaires s’opposent à la réforme. En 1985, un collège électoral choisit un civil, Tancredo Neves. Il faut attendre 1989 pour le premier vote direct.",
+  "carte": {
+   "pays": [
+    "BRA"
+   ],
+   "lieux": [
+    [
+     -46.63,
+     -23.55,
+     "São Paulo"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "bresil-1964",
+    "texte": "Que s’était-il passé vingt ans plus tôt, en 1964 ?"
+   },
+   {
+    "type": "apres",
+    "id": "constitution-bresil-1988",
+    "texte": "Quatre ans plus tard, quel texte confirme le changement ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "coree-sud-1987",
+    "texte": "En Corée du Sud, qu’obtient un mouvement semblable ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Élection de Tancredo Neves à la présidence du Brésil",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/351",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Brazil profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-latin-america-19359111",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Diretas Já",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Diretas_J%C3%A1",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -25547,6 +26700,11 @@
     "type": "avant",
     "id": "gwangju-1980",
     "texte": "Quel drame avait marqué les opposants sept ans plus tôt ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "diretas-1984",
+    "texte": "Au Brésil, que demandait déjà la foule trois ans plus tôt ?"
    }
   ],
   "sources": [
@@ -25799,6 +26957,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 2,
+  "repere": true,
   "question": "Que répondent les Chiliens au général Pinochet lors du référendum d’octobre 1988 ?",
   "choix": [
    "Non à son maintien au pouvoir",
@@ -25824,6 +26983,16 @@
     "type": "avant",
     "id": "chili-allende",
     "texte": "Qui Pinochet avait-il renversé en 1973 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "constitution-bresil-1988",
+    "texte": "Au Brésil, que change un texte adopté le même mois ?"
+   },
+   {
+    "type": "apres",
+    "id": "constitution-chili-2022",
+    "texte": "Trente-quatre ans plus tard, de quoi débat encore le pays ?"
    }
   ],
   "sources": [
@@ -26168,6 +27337,73 @@
     "titre": "Benazir Bhutto",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Benazir_Bhutto",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "constitution-bresil-1988",
+  "annee": 1988,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "repere": true,
+  "question": "Que rétablit la Constitution brésilienne d’octobre 1988 ?",
+  "choix": [
+   "L’élection directe du président et de larges droits",
+   "L’empire du Brésil",
+   "Le régime militaire",
+   "La capitale à Rio de Janeiro"
+  ],
+  "contexte": "Elle tourne la page de vingt et un ans de dictature. Elle garantit des libertés et des droits sociaux, et donne plus de poids au Parlement. L’année suivante, les Brésiliens élisent leur président pour la première fois depuis 1960.",
+  "carte": {
+   "pays": [
+    "BRA"
+   ],
+   "lieux": [
+    [
+     -47.88,
+     -15.79,
+     "Brasilia"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "diretas-1984",
+    "texte": "Quel mouvement de rue avait préparé ce changement ?"
+   },
+   {
+    "type": "apres",
+    "id": "plan-real-1994",
+    "texte": "Six ans plus tard, comment le pays règle-t-il un autre grand problème ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "chili-1988",
+    "texte": "Au Chili, que votent les électeurs le même mois ?"
+   },
+   {
+    "type": "avant",
+    "id": "bresil-1964",
+    "texte": "De quel régime ce texte tourne-t-il la page ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Brazil profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-latin-america-19359111",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Constitution brésilienne de 1988",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Constitution_br%C3%A9silienne_de_1988",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -27516,6 +28752,11 @@
     "type": "avant",
     "id": "immigration-1965",
     "texte": "Quelle loi avait changé l’origine des immigrés aux États-Unis ?"
+   },
+   {
+    "type": "apres",
+    "id": "mexique-2000",
+    "texte": "Huit ans plus tard, au Mexique, quel tournant politique se produit ?"
    }
   ],
   "sources": [
@@ -28329,6 +29570,11 @@
     "type": "apres",
     "id": "verite-1996",
     "texte": "Deux ans plus tard, comment le pays juge-t-il les crimes du passé ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "argentine-1983",
+    "texte": "En Argentine, qu’avait-on fait des anciens dirigeants ?"
    }
   ],
   "sources": [
@@ -28390,6 +29636,11 @@
     "type": "ailleurs",
     "id": "oka-1990",
     "texte": "Au Canada, quel autre peuple autochtone s’était dressé contre l’État ?"
+   },
+   {
+    "type": "apres",
+    "id": "mexique-2000",
+    "texte": "Six ans plus tard, quel autre choc change la vie politique ?"
    }
   ],
   "sources": [
@@ -28544,6 +29795,67 @@
     "titre": "Tunnel sous la Manche",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Tunnel_sous_la_Manche",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "plan-real-1994",
+  "annee": 1994,
+  "periode": "1992-2008",
+  "theme": "economie",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "Que réussit à faire le « plan Real » au Brésil, à partir de 1994 ?",
+  "choix": [
+   "Stopper une énorme hausse des prix",
+   "Construire une nouvelle capitale",
+   "Acheter l’Uruguay",
+   "Supprimer la monnaie"
+  ],
+  "contexte": "Le ministre des Finances, Fernando Henrique Cardoso, réduit les dépenses et crée une nouvelle monnaie, le real, liée au dollar. Ce succès le fait élire président la même année, face à Lula.",
+  "carte": {
+   "pays": [
+    "BRA"
+   ],
+   "lieux": [
+    [
+     -47.88,
+     -15.79,
+     "Brasilia"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "constitution-bresil-1988",
+    "texte": "Quel cadre politique le pays venait-il de se donner ?"
+   },
+   {
+    "type": "apres",
+    "id": "lula-2022",
+    "texte": "Que devient son rival Lula bien plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "argentine-2001",
+    "texte": "En Argentine, où mène une monnaie liée au dollar ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Élection de Fernando Henrique Cardoso à la présidence du Brésil",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1828",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Brazil profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-latin-america-19359111",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -29491,6 +30803,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 2,
+  "repere": true,
   "question": "Quel ancien militaire est élu président du Venezuela en décembre 1998 ?",
   "choix": [
    "Hugo Chávez",
@@ -30184,6 +31497,74 @@
   ]
  },
  {
+  "id": "mexique-2000",
+  "annee": 2000,
+  "periode": "1992-2008",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "Pourquoi l’élection de Vicente Fox à la présidence du Mexique, en juillet 2000, est-elle historique ?",
+  "choix": [
+   "Le parti au pouvoir depuis 1929 perd enfin",
+   "Il est le premier président indigène",
+   "C’est la première élection du pays",
+   "Les femmes votent pour la première fois"
+  ],
+  "contexte": "Fox, ancien dirigeant de Coca-Cola au Mexique, mène un parti de droite. Il gagne avec 42,5 % des voix contre 36,1 % au candidat du PRI. Le PRI avait déjà perdu sa majorité absolue chez les députés en 1997.",
+  "carte": {
+   "pays": [
+    "MEX"
+   ],
+   "lieux": [
+    [
+     -99.13,
+     19.43,
+     "Mexico"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "chiapas-1994",
+    "texte": "Quel soulèvement avait déjà défié le pouvoir ?"
+   },
+   {
+    "type": "avant",
+    "id": "alena-1992",
+    "texte": "Quel accord avait lié l’économie du pays à ses voisins ?"
+   },
+   {
+    "type": "avant",
+    "id": "pri-1929",
+    "texte": "Quand cette domination avait-elle commencé ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Élection de Vicente Fox à la présidence du Mexique",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/193",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "PRI sigle de Partido revolucionaro institucional parti révolutionnaire institutionnel",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/PRI/137151",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Vicente Fox",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Vicente_Fox",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "chine-omc-2001",
   "annee": 2001,
   "periode": "1992-2008",
@@ -30428,6 +31809,79 @@
     "titre": "Mariage entre personnes de même sexe en France",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Mariage_entre_personnes_de_m%C3%AAme_sexe_en_France",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "argentine-2001",
+  "annee": 2001,
+  "periode": "1992-2008",
+  "theme": "economie",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "question": "Que bloque le gouvernement argentin en décembre 2001, ce qui déclenche des émeutes ?",
+  "choix": [
+   "L’argent des habitants dans les banques",
+   "Les frontières avec le Chili",
+   "Les matchs de football",
+   "L’accès à Internet"
+  ],
+  "contexte": "Le peso était attaché au dollar depuis le début des années 1990, ce qui pénalisait l’économie. Les retraits sont limités à 250 pesos par semaine. Des magasins sont pillés, la répression fait des dizaines de morts et le président de la Rúa démissionne. La pauvreté explose.",
+  "carte": {
+   "pays": [
+    "ARG"
+   ],
+   "lieux": [
+    [
+     -58.38,
+     -34.6,
+     "Buenos Aires"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "argentine-1983",
+    "texte": "Quand le pays était-il redevenu une démocratie ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "plan-real-1994",
+    "texte": "Au Brésil, comment une monnaie liée au dollar avait-elle d’abord aidé ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "lehman-brothers",
+    "texte": "Aux États-Unis, quelle faillite ébranle à son tour les banques ?"
+   },
+   {
+    "type": "avant",
+    "id": "peron-1946",
+    "texte": "Quel courant politique, né dans les années 1940, revient alors au pouvoir ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Fernando De la Rúa",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Fernando_De_la_R%C3%BAa/115958",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Argentina profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-latin-america-18712378",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise économique argentine",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_%C3%A9conomique_argentine",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -31968,6 +33422,11 @@
     "type": "apres",
     "id": "obama-2008",
     "texte": "En pleine crise, qui est élu, et pourquoi est-ce historique ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "argentine-2001",
+    "texte": "En Argentine, qu’est-ce qui avait déjà provoqué des émeutes sept ans plus tôt ?"
    }
   ],
   "sources": [
@@ -35663,6 +37122,11 @@
     "type": "ailleurs",
     "id": "capitole-2021",
     "texte": "Aux États-Unis, que voulait déjà empêcher une foule en colère ?"
+   },
+   {
+    "type": "avant",
+    "id": "plan-real-1994",
+    "texte": "À quelle élection Lula avait-il été battu vingt-huit ans plus tôt ?"
    }
   ],
   "sources": [
@@ -35729,6 +37193,62 @@
     "titre": "Population mondiale",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Population_mondiale",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "constitution-chili-2022",
+  "annee": 2022,
+  "periode": "2009-",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "question": "Que répondent les Chiliens au projet de nouvelle Constitution, en septembre 2022 ?",
+  "choix": [
+   "Ils le rejettent à près de 62 %",
+   "Ils l’approuvent à 90 %",
+   "Le vote est annulé",
+   "Ils demandent le retour du roi"
+  ],
+  "contexte": "Après les grandes manifestations de 2019, les électeurs voulaient remplacer le texte de 1980, hérité de Pinochet. Mais le projet, qui ajoutait beaucoup de droits, a inquiété une partie d’entre eux. Un second projet, plus à droite, est aussi rejeté en 2023.",
+  "carte": {
+   "pays": [
+    "CHL"
+   ],
+   "lieux": [
+    [
+     -70.65,
+     -33.45,
+     "Santiago"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "chili-1988",
+    "texte": "Quel autre référendum avait marqué l’histoire du pays en 1988 ?"
+   },
+   {
+    "type": "avant",
+    "id": "chili-allende",
+    "texte": "De quel épisode vient le texte que les Chiliens voulaient remplacer ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Référendum constitutionnel au Chili",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/2023",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Référendum constitutionnel chilien de 2022",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_chilien_de_2022",
     "verification": "page",
     "consulte": "2026-12-27"
    }
