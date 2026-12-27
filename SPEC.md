@@ -57,9 +57,11 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 
 ## L'arbre (`arbre.js`)
 - Demande d'Apolline (27/12/2026) : un arbre lisible, pas un enchevêtrement. On ne montre donc pas tous les liens en même temps.
-- Distance au centre = époque ; secteur = zone du monde. Plus une question a de liens, plus elle est grosse.
-- Au repos, une seule branche par question. Trait net : question liée, plus ancienne, de la même zone. Trait discret : aucune question liée plus ancienne dans la zone, elle pousse sur une question voisine.
-- Quand on touche une question, tous ses `liens` apparaissent en blanc, y compris vers les autres zones, et le reste s'efface.
+- Trois tailles de billes (demande d'Apolline, 27/12/2026). Grande : zone du monde. Moyenne : question repère. Petite : toutes les autres questions.
+- Les repères sont choisis par calcul : dans chaque zone, la question liée au plus grand nombre de questions pas encore rattachées, puis la suivante, jusqu'à au moins une question sur cinq. Rien à saisir à la main.
+- Le long d'une branche, les repères vont du plus ancien au plus récent. Deux repères qui se suivent ne sont pas forcément liés.
+- Une petite bille tient à un repère, ou à une autre petite, par un lien (trait net). Sans lien dans sa zone, elle se rattache au repère le plus proche dans le temps (trait discret).
+- Quand on touche une question, tous ses `liens` apparaissent en blanc, y compris vers les autres zones, et le reste s'efface. Quand on touche une zone, on peut y jouer une question.
 - États : à découvrir, à portée (liée à une question réussie), réussie, à revoir. Un trait s'allume quand ses deux bouts sont réussis.
 - La fiche d'une question réussie montre le contexte et les questions liées, comme juste après une réponse.
 - Aucune question n'est verrouillée. L'année et l'énoncé d'une question jamais vue ne sont pas montrés : l'année peut être la réponse.

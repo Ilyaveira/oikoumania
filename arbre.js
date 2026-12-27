@@ -1,9 +1,9 @@
 'use strict';
-/* L'arbre : toutes les questions sur une carte ronde.
-   - la distance au centre suit le temps (1901 au centre, aujourd'hui au bord) ;
-   - chaque zone du monde occupe un secteur ;
-   - une branche relie une question à la question liée, plus ancienne et de la même zone, la plus proche dans le temps.
-     Les branches ne se croisent presque jamais. Les autres liens n'apparaissent que pour la question choisie. */
+/* L'arbre : toutes les questions sur une carte ronde, avec trois tailles de billes.
+   - grande : une zone du monde, autour du centre ;
+   - moyenne : une question repère, liée à plusieurs autres. Dans chaque branche, les repères vont du plus ancien au plus récent ;
+   - petite : une question qui tient à un repère, ou à une autre petite, par un lien.
+   Tous les liens d'une question n'apparaissent que lorsqu'on la choisit. */
 const SVG='http://www.w3.org/2000/svg';
 function s(tag,attrs={},...enfants){
   const e=document.createElementNS(SVG,tag);
@@ -11,182 +11,167 @@ function s(tag,attrs={},...enfants){
   e.append(...enfants);
   return e;
 }
-const ECART=66; // distance minimale entre deux questions
-const PAS=16;   // épaisseur des anneaux qui servent à ranger les branches côte à côte
-let plan=null;  // le placement ne dépend que des questions : calculé une fois
+const TAILLES={zone:44,repere:25,detail:13};
+let plan=null; // le placement ne dépend que des questions : calculé une fois
 const polaire=(a,r,ey=1)=>[r*Math.cos(a),r*Math.sin(a)*ey];
 
-// Une branche part droit vers l'extérieur, tourne à mi-chemin, puis arrive droit.
-function traceBranche(m,n,ey){
-  if(m.centre)return`M${polaire(n.a,34,ey)}L${polaire(n.a,n.r,ey)}`;
-  const mi=(m.r+n.r)/2;
-  return`M${polaire(m.a,m.r,ey)}C${polaire(m.a,mi,ey)} ${polaire(n.a,mi,ey)} ${polaire(n.a,n.r,ey)}`;
-}
-// Contour d'un groupe : pour chaque anneau, les angles les plus à gauche et les plus à droite déjà occupés.
-function occuper(contour,a,r,marge){
-  const i=Math.floor(r/PAS),m=marge/r,c=contour.get(i);
-  if(c){c[0]=Math.min(c[0],a-m);c[1]=Math.max(c[1],a+m)}else contour.set(i,[a-m,a+m]);
-}
-// Range des groupes côte à côte, au plus serré, et renvoie leur contour commun.
-function serrer(groupes){
-  const total=new Map();
-  for(const g of groupes){
-    let d=-Infinity;
-    for(const[i,c]of g.contour){const t=total.get(i);if(t)d=Math.max(d,t[1]-c[0])}
-    if(d===-Infinity)d=0;
-    g.decalage=d;
-    for(const[i,c]of g.contour){
-      const t=total.get(i);
-      if(t){t[0]=Math.min(t[0],c[0]+d);t[1]=Math.max(t[1],c[1]+d)}else total.set(i,[c[0]+d,c[1]+d]);
-    }
+// Choisit les repères d'une zone, puis accroche chaque autre question à un repère.
+function grouper(noeuds,voisins){
+  const proches=n=>[...voisins.get(n)].filter(v=>v.z===n.z);
+  const reste=new Set(noeuds),reperes=[];
+  while(reste.size){
+    const gain=n=>proches(n).filter(v=>reste.has(v)).length;
+    const n=[...reste].sort((a,b)=>gain(b)-gain(a)||proches(b).length-proches(a).length||a.q.annee-b.q.annee)[0];
+    if(gain(n)<2&&reperes.length>=noeuds.length/5)break;
+    n.type='repere';reperes.push(n);reste.delete(n);
+    for(const v of proches(n))reste.delete(v);
   }
-  return total;
-}
-function ranger(n){ // place les descendants de n, avec n à l'angle 0
-  const contour=new Map();
-  if(n.enfants.length){
-    const groupes=n.enfants.map(e=>({n:e,contour:ranger(e)}));
-    serrer(groupes);
-    const milieu=(groupes[0].decalage+groupes.at(-1).decalage)/2;
-    for(const g of groupes){
-      const d=g.n.ecart=g.decalage-milieu;
-      for(const[i,c]of g.contour){const r=(i+.5)*PAS;occuper(contour,c[0]+d,r,0);occuper(contour,c[1]+d,r,0)}
-      for(let r=n.r;r<g.n.r;r+=PAS){const t=(r-n.r)/(g.n.r-n.r);occuper(contour,d*t*t*(3-2*t),r,9)}
+  // De lien en lien à partir des repères, en préférant ceux qui portent encore peu de questions.
+  let bord=reperes;const places=new Set(reperes);
+  while(bord.length){
+    const suivants=noeuds.filter(n=>!places.has(n)&&proches(n).some(v=>bord.includes(v)));
+    for(const n of suivants){
+      n.parent=proches(n).filter(v=>bord.includes(v)).sort((a,b)=>a.enfants.length-b.enfants.length)[0];
+      n.parent.enfants.push(n);
     }
+    for(const n of suivants)places.add(n);
+    bord=suivants;
   }
-  for(let r=n.r-ECART/2;r<=n.r+ECART/2;r+=PAS/2)occuper(contour,0,r,ECART/2);
-  return contour;
+  // Aucun lien dans sa zone : elle pousse près du repère le plus proche dans le temps, en trait discret.
+  for(const n of noeuds)if(!places.has(n)){
+    const cout=v=>Math.abs(v.q.annee-n.q.annee)+6*v.enfants.length;
+    n.parent=[...reperes].sort((a,b)=>cout(a)-cout(b))[0];n.parent.enfants.push(n);n.greffe=true;
+  }
+  return reperes.sort((a,b)=>a.q.annee-b.q.annee);
 }
 
 // ey : étirement vertical, pour remplir un écran de téléphone.
 function placer(ey){
-  const annees=Q.map(q=>q.annee).sort((a,b)=>a-b);
-  const zones=T.zones.map(z=>({...z,qs:Q.filter(q=>q.zone===z.id).sort((a,b)=>a.annee-b.annee)})).filter(z=>z.qs.length);
-  const noeuds=zones.flatMap(z=>z.qs.map(q=>({q,z,enfants:[]}))),parId=new Map(noeuds.map(n=>[n.q.id,n]));
-  const rang=new Map(noeuds.map((n,i)=>[n,i])),centre={centre:true,r:0};
-  const voisins=new Map(noeuds.map(n=>[n,new Set()]));
-  for(const n of noeuds)for(const l of n.q.liens||[]){
-    const v=parId.get(l.id);
-    voisins.get(n).add(v);voisins.get(v).add(n);
-  }
+  const zones=T.zones.map(z=>({...z,type:'zone',noeuds:[]})),parZone=new Map(zones.map(z=>[z.id,z]));
+  const noeuds=Q.map(q=>({q,z:parZone.get(q.zone),type:'detail',enfants:[]})).sort((a,b)=>a.q.annee-b.q.annee);
+  const parId=new Map(noeuds.map(n=>[n.q.id,n])),voisins=new Map(noeuds.map(n=>[n,new Set()]));
   for(const n of noeuds){
-    const avant=n.z.qs.slice(0,rang.get(n)-rang.get(parId.get(n.z.qs[0].id))).map(q=>parId.get(q.id));
-    const lies=avant.filter(v=>voisins.get(n).has(v)),cout=v=>n.q.annee-v.q.annee+10*v.enfants.length;
-    // Sans question liée plus ancienne dans sa zone, elle pousse sur une branche voisine, en trait discret.
-    n.parent=(lies.length?lies:avant).sort((x,y)=>cout(x)-cout(y))[0]||centre;
-    n.greffe=!lies.length;
-    if(!n.parent.centre)n.parent.enfants.push(n);
+    n.z.noeuds.push(n);
+    for(const l of n.q.liens||[]){const v=parId.get(l.id);voisins.get(n).add(v);voisins.get(v).add(n)}
   }
-  for(const z of zones)z.racines=noeuds.filter(n=>n.z===z&&n.parent.centre);
-
-  // Les époques riches en questions reçoivent des anneaux plus larges.
-  let rAn;
-  const tenter=R=>{
-    let graine=7;const alea=()=>(graine=graine*16807%2147483647)/2147483647;
-    rAn=an=>{
-      const part=annees.filter(x=>x<an).length/annees.length,temps=(an-DEBUT)/(FIN-DEBUT);
-      return R*Math.sqrt(.05+.95*(.75*part+.25*temps));
-    };
-    for(const n of noeuds)n.r=Math.max(rAn(n.q.annee),n.parent.centre?0:n.parent.r+ECART/2);
-    let total=0;
-    for(const z of zones){
-      const groupes=z.racines.map(n=>{
-        const contour=ranger(n);
-        for(let r=60;r<n.r;r+=PAS)occuper(contour,0,r,r*.005);
-        return{n,contour};
-      });
-      // Plusieurs ordres essayés au hasard (toujours le même) : on garde le secteur le plus étroit.
-      z.large=Infinity;
-      for(let essai=0;essai<10;essai++){
-        const bords=[...serrer(groupes)].filter(([i])=>i*PAS>120).map(x=>x[1]),debut=Math.min(...bords.map(c=>c[0])),large=Math.max(...bords.map(c=>c[1]))-debut;
-        if(large<z.large){z.large=large;z.debut=debut;for(const g of groupes)g.n.ecart=g.decalage;z.ordre=[...groupes]}else groupes.splice(0,Infinity,...z.ordre);
-        const i=Math.floor(alea()*groupes.length),[g]=groupes.splice(i,1);groupes.splice(Math.floor(alea()*(groupes.length+1)),0,g);
-      }
-      total+=z.large;
+  const pleines=zones.filter(z=>z.noeuds.length),poids=z=>z.tiges.length+z.noeuds.length/60;
+  for(const z of pleines){
+    const reperes=grouper(z.noeuds,voisins);
+    z.tiges=Array.from({length:Math.ceil(reperes.length/5)},()=>[]);
+    for(const n of reperes){ // au bout d'une tige liée si possible, sinon de la plus courte
+      const court=Math.min(...z.tiges.map(t=>t.length)),libres=z.tiges.filter(t=>t.length<=court+(court?1:0));
+      (libres.find(t=>t.length&&voisins.get(n).has(t.at(-1)))||z.tiges.find(t=>t.length===court)).push(n);
     }
-    return total;
-  };
-  // Le plus petit rayon où tout tient dans un tour, avec un vide entre les zones.
-  let bas=300,haut=6000;
-  while(haut-bas>8){const R=(bas+haut)/2;tenter(R)<2*Math.PI*.95?haut=R:bas=R}
-  const vide=(2*Math.PI-tenter(haut))/zones.length;
-  let angle=-Math.PI/2;
-  const poser=(n,a)=>{n.a=a+n.ecart;for(const e of n.enfants)poser(e,n.a)};
-  for(const z of zones){
-    z.a0=angle;z.a1=angle+=z.large+vide;
-    for(const n of z.racines)poser(n,z.a0+vide/2-z.debut);
   }
-  // Ce rangement est aéré : on le resserre, en écartant les questions qui se toucheraient.
-  const serre=.9;
-  for(const n of noeuds){n.cible=n.r=n.r*serre;[n.x,n.y]=polaire(n.a,n.r)}
-  for(let tour=0;tour<200;tour++){
-    for(let i=0;i<noeuds.length;i++)for(let j=i+1;j<noeuds.length;j++){
-      const a=noeuds[i],b=noeuds[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;
-      if(d>=ECART)continue;
-      const p=(ECART-d)/d/2;a.x-=dx*p;a.y-=dy*p;b.x+=dx*p;b.y+=dy*p;
+  const total=pleines.reduce((t,z)=>t+poids(z),0);
+  let angle=-Math.PI/2;
+  for(const z of pleines){
+    z.a0=angle;z.a1=angle+=2*Math.PI*poids(z)/total;z.a=(z.a0+z.a1)/2;
+    [z.x,z.y]=polaire(z.a,ANNEAU);
+    z.tiges.forEach((tige,i)=>tige.forEach((n,k)=>{
+      n.parent=tige[k-1]||z;
+      n.r=ANNEAU+150+k*165+(i%2)*80;
+      n.a=z.a0+(z.a1-z.a0)*(i+.5)/z.tiges.length+((k+i)%2?1:-1)*48/n.r;
+      [n.x,n.y]=polaire(n.a,n.r);
+      const eventail=(m,dir,ouvre)=>m.enfants.forEach((e,j)=>{
+        const a=dir+(j%2?-1:1)*(ouvre+Math.floor(j/2)*.75);
+        e.x=m.x+62*Math.cos(a);e.y=m.y+62*Math.sin(a);eventail(e,a,.3);
+      });
+      eventail(n,n.a,.8);
+    }));
+  }
+  detendre(pleines,noeuds);
+  for(const n of[...pleines,...noeuds])n.y*=ey;
+  const bord=Math.max(...noeuds.map(n=>Math.hypot(n.x,n.y/ey)))+30;
+  // Cadre exact de l'arbre, pour l'afficher le plus grand possible.
+  const xs=noeuds.map(n=>n.x),ys=noeuds.map(n=>n.y),x0=Math.min(...xs)-30,x1=Math.max(...xs)+30,y0=Math.min(...ys)-30,y1=Math.max(...ys)+30;
+  return{noeuds,parId,voisins,zones:pleines,bord,ey,milieu:{x:(x0+x1)/2,y:(y0+y1)/2},large:x1-x0,haut:y1-y0};
+}
+const ANNEAU=270; // distance du centre aux zones
+
+// Les branches tirent, les billes se repoussent, chaque question reste dans le secteur de sa zone.
+function detendre(zones,noeuds){
+  const tous=[...zones,...noeuds],lourd={zone:0,repere:.35,detail:1};
+  for(const n of tous){n.taille=TAILLES[n.type];n.masse=lourd[n.type]}
+  const pousser=(a,b,ecart,force)=>{
+    const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,m=a.masse+b.masse;
+    if(!m)return;
+    const p=(ecart-d)/d*force/m;
+    a.x-=dx*p*a.masse;a.y-=dy*p*a.masse;b.x+=dx*p*b.masse;b.y+=dy*p*b.masse;
+  };
+  const reperes=noeuds.filter(n=>n.type==='repere'),details=noeuds.filter(n=>n.type==='detail');
+  for(let tour=0;tour<260;tour++){
+    for(const n of noeuds)pousser(n.parent,n,n.type==='repere'?145:n.parent.taille+42,n.type==='repere'?.1:.25);
+    for(let i=0;i<tous.length;i++)for(let j=i+1;j<tous.length;j++){
+      const a=tous[i],b=tous[j],mini=a.taille+b.taille+(a.type==='detail'||b.type==='detail'?26:62);
+      if(Math.abs(a.x-b.x)<mini&&Math.abs(a.y-b.y)<mini&&Math.hypot(a.x-b.x,a.y-b.y)<mini)pousser(a,b,mini,.9);
+    }
+    // Une petite bille ne reste pas posée sur le trait entre deux repères.
+    for(const b of reperes)for(const n of details){
+      const a=b.parent,vx=b.x-a.x,vy=b.y-a.y,t=((n.x-a.x)*vx+(n.y-a.y)*vy)/(vx*vx+vy*vy);
+      if(t<=0||t>=1)continue;
+      const dx=n.x-a.x-t*vx,dy=n.y-a.y-t*vy,d=Math.hypot(dx,dy)||1,mini=n.taille+14;
+      if(d<mini){n.x+=dx/d*(mini-d)*.6;n.y+=dy/d*(mini-d)*.6}
     }
     for(const n of noeuds){
-      n.r=Math.max(60,Math.hypot(n.x,n.y));n.r+=(n.cible-n.r)*.06;
-      const milieu=(n.z.a0+n.z.a1)/2,demi=(n.z.a1-n.z.a0)/2-26/n.r,ecart=Math.atan2(n.y,n.x)-milieu;
-      n.a=milieu+Math.max(-demi,Math.min(demi,Math.atan2(Math.sin(ecart),Math.cos(ecart))));
-      [n.x,n.y]=polaire(n.a,n.r);
+      const r=Math.max(ANNEAU+60,Math.hypot(n.x,n.y)),demi=Math.max(.02,(n.z.a1-n.z.a0)/2-(n.taille+12)/r),e=Math.atan2(n.y,n.x)-n.z.a;
+      [n.x,n.y]=polaire(n.z.a+Math.max(-demi,Math.min(demi,Math.atan2(Math.sin(e),Math.cos(e)))),r);
     }
   }
-  // Une branche discrète qui en croise une autre se rattache à la question plus ancienne la plus proche, si la voie est libre.
-  const cote=(a,b,c)=>Math.sign((b.x-a.x)*(c.y-a.y)-(b.y-a.y)*(c.x-a.x));
-  const croise=(a,b,c,d)=>a!==c&&a!==d&&b!==c&&b!==d&&cote(a,b,c)!==cote(a,b,d)&&cote(c,d,a)!==cote(c,d,b);
-  const libre=(n,m)=>noeuds.every(v=>v===n||v.parent.centre||!croise(m,n,v.parent,v));
-  for(const n of noeuds)if(n.greffe&&!n.parent.centre&&!libre(n,n.parent)){
-    const loin=v=>Math.hypot(v.x-n.x,v.y-n.y);
-    n.parent=noeuds.filter(v=>v.z===n.z&&rang.get(v)<rang.get(n)&&v.r<n.r).sort((a,b)=>loin(a)-loin(b)).find(v=>libre(n,v))||n.parent;
-  }
-  for(const n of noeuds)n.y*=ey;
-  const bord=Math.max(...noeuds.map(n=>n.r))+40;
-  return{noeuds,parId,voisins,zones,rAn:an=>rAn(an)*serre,bord,ey};
 }
 
 function arbre(centrerSur=null){
   partie=null;
-  const etirer=innerHeight>innerWidth*1.3?1.5:1;
+  const etirer=innerHeight>innerWidth*1.3?1.65:1;
   if(plan?.ey!==etirer)plan=placer(etirer);
-  const{noeuds,parId,voisins,zones,rAn,bord,ey}=plan;
+  const{noeuds,parId,voisins,zones,bord,ey,milieu,large,haut}=plan;
   const etat=n=>{const m=mem.suivi[n.q.id];return !m?'inconnu':m.ok?'juste':'rate'};
-  const allume=n=>n.centre||etat(n)==='juste';
-  const classe=(a,b)=>allume(a)&&allume(b)?' vif':(!a.centre&&allume(a))||(!b.centre&&allume(b))?' demi':'';
+  const allume=n=>etat(n)==='juste';
+  const classe=(a,b)=>{const x=a.type!=='zone'&&allume(a),y=allume(b);return x&&y?' vif':x||y?' demi':''};
 
   const monde=s('g');
-  zones.forEach((z,i)=>{ // un fond légèrement différent d'une zone à l'autre
-    const pts=[];for(let k=0;k<=24;k++)pts.push(polaire(z.a0+(z.a1-z.a0)*k/24,bord,ey));
-    monde.append(s('path',{class:`secteur s${zones.length%2&&i===zones.length-1?2:i%2}`,d:`M0,0L${pts.join('L')}Z`}));
-  });
-  for(const an of[1914,1945,1968,1991,2009]){
-    monde.append(s('ellipse',{class:'anneau',rx:rAn(an),ry:rAn(an)*ey}));
-    for(const c of[-1,1])monde.append(s('text',{class:'an',x:0,y:c*rAn(an)*ey+5},String(an)));
-  }
-  // Noms des zones, comme sur une carte : grands et discrets, sous les questions.
-  const nomsZones=[],calqueNoms=s('g');monde.append(calqueNoms);
+  // Noms des zones, comme sur une carte : discrets sous les questions de près, devant elles de loin.
+  const calqueNoms=s('g');monde.append(calqueNoms);
   for(const z of zones){
-    const a=(z.a0+z.a1)/2,lignes=['']; // couper les noms longs en lignes courtes
-    for(const m of z.nom.split(' ')){if((lignes.at(-1)+' '+m).trim().length>13)lignes.push('');lignes[lignes.length-1]=(lignes.at(-1)+' '+m).trim()}
-    const long=Math.max(...lignes.map(l=>l.length));
-    const t=s('text',{class:'zone'});
-    lignes.forEach(l=>t.append(s('tspan',{},l)));
-    calqueNoms.append(t);
-    // De loin, le nom grossit pour rester lisible, sans sortir de l'arbre.
-    nomsZones.push(taille=>{
-      const demi=long*taille*.28,x=Math.max(demi-bord,Math.min(bord-demi,bord*.96*Math.cos(a))),y=bord*.96*Math.sin(a)*ey;
-      t.style.fontSize=`${taille}px`;
-      [...t.children].forEach((l,i)=>{l.setAttribute('x',x);l.setAttribute('y',y+(i-(lignes.length-1)/2)*taille*1.04+taille*.3)});
-    });
+    z.lignes=['']; // couper les noms longs en lignes courtes
+    for(const m of z.nom.split(' ')){if((z.lignes.at(-1)+' '+m).trim().length>13)z.lignes.push('');z.lignes[z.lignes.length-1]=(z.lignes.at(-1)+' '+m).trim()}
+    z.texte=s('text',{class:'zone'},...z.lignes.map(l=>s('tspan',{},l)));
+    calqueNoms.append(z.texte);
+  }
+  // Chaque nom se pose dans son secteur, là où il cache le moins de questions dans la vue d'ensemble.
+  function poserNoms(){
+    const taille=13/cadre(),mx=L/2/cadre()-taille*.4,my=(H-150)/2/cadre(),poses=[];
+    for(const z of zones){
+      const dx=Math.max(...z.lignes.map(l=>l.length))*taille*.29,dy=z.lignes.length*taille*.54;let mieux=null;
+      for(let i=0;i<=12;i++)for(let r=.45;r<=1.25;r+=.04){
+        let[x,y]=polaire(z.a0+(z.a1-z.a0)*i/12,bord*r,ey);
+        x=milieu.x+Math.max(dx-mx,Math.min(mx-dx,x-milieu.x));y=milieu.y+Math.max(dy-my,Math.min(my-dy,y-milieu.y));
+        const dans=(n,t)=>Math.abs(n.x-x)<dx+t&&Math.abs(n.y-y)<dy+t;
+        const boutons=x-milieu.x+dx>mx-70/cadre()&&y-milieu.y+dy>my-190/cadre()?500:0;
+        const cout=boutons+noeuds.reduce((c,n)=>c+(dans(n,n.taille)?n.taille:0),0)+poses.filter(p=>Math.abs(p.x-x)<p.dx+dx+20&&Math.abs(p.y-y)<p.dy+dy+20).length*999
+          +Math.min(...z.noeuds.map(n=>Math.hypot(n.x-x,n.y-y)))/4+Math.abs(i-6);
+        if(!mieux||cout<mieux.cout)mieux={x,y,dx,dy,cout};
+      }
+      poses.push(z.place=mieux);
+    }
   }
   const branches=s('g');monde.append(branches);
-  for(const n of noeuds)branches.append(s('path',{class:'branche'+(n.greffe?' greffe':classe(n.parent,n)),d:traceBranche(n.parent,n,ey)}));
+  for(const n of noeuds)branches.append(s('path',{class:'branche'+(n.greffe?' greffe':classe(n.parent,n)),d:`M${n.parent.x} ${n.parent.y}L${n.x} ${n.y}`}));
+  for(const z of zones)branches.append(s('path',{class:'branche tronc',d:`M0 0L${z.x} ${z.y}`}));
   const liensChoisis=s('g');monde.append(liensChoisis);
-  monde.append(s('circle',{class:'coeur',r:30}),s('text',{class:'an coeur-an',y:6},'1901'));
+  monde.append(s('circle',{class:'coeur',r:62}),s('text',{class:'pourcent',y:12},`${Math.round(100*noeuds.filter(allume).length/noeuds.length)} %`));
+  for(const z of zones){ // l'anneau doré montre la part de questions réussies
+    const nb=z.noeuds.filter(allume).length,r=TAILLES.zone,tour=2*Math.PI*r;
+    z.reussies=nb;
+    z.g=s('g',{class:'noeud continent',transform:`translate(${z.x.toFixed(1)} ${z.y.toFixed(1)})`,tabindex:0,role:'button','aria-label':`${z.nom}, ${nb} sur ${z.noeuds.length} réussies`},
+      s('circle',{class:'corps-noeud',r}),s('circle',{class:'part',r,transform:'rotate(-90)','stroke-dasharray':`${tour*nb/z.noeuds.length} ${tour}`}),s('text',{y:7},`${nb}/${z.noeuds.length}`));
+    z.g.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();choisirZone(z)}});
+    monde.append(z.g);
+  }
   for(const n of noeuds){
     const e=etat(n),pret=e==='inconnu'&&[...voisins.get(n)].some(allume);
-    const taille=13+Math.min(voisins.get(n).size,9)*1.7;
-    const g=s('g',{class:`noeud ${e}${pret?' pret':''}`,transform:`translate(${n.x.toFixed(1)} ${n.y.toFixed(1)})`,tabindex:0,role:'button',
+    const{taille}=n;
+    const g=s('g',{class:`noeud ${n.type} ${e}${pret?' pret':''}`,transform:`translate(${n.x.toFixed(1)} ${n.y.toFixed(1)})`,tabindex:0,role:'button',
       'aria-label':e==='inconnu'?`Question à découvrir, ${n.z.nom}, ${nom('periodes',n.q.periode)}`:`${n.q.question} ${e==='juste'?'Réussie':'À revoir'}`});
     if(e==='juste')g.append(s('circle',{class:'halo',r:taille+9}));
     g.append(s('circle',{class:'corps-noeud',r:taille}));
@@ -203,7 +188,7 @@ function arbre(centrerSur=null){
   const bouton=(t,label,f)=>h('button',{type:'button','aria-label':label,onclick:f},t);
   const ecran=h('div',{class:'arbre'},svg,
     h('header',{class:'barre'},h('button',{onclick:accueil},'Accueil'),h('h1',{tabindex:'-1'},`${nb} / ${Q.length} allumées`),h('button',{onclick:progression},'En chiffres')),
-    aide,h('div',{class:'zoom'},bouton('+','Zoomer',()=>zoomer(1.5)),bouton('−','Dézoomer',()=>zoomer(1/1.5)),bouton('⤢','Voir tout l’arbre',()=>toutVoir())),fiche);
+    aide,h('div',{class:'zoom'},bouton('?','Légende',legende),bouton('+','Zoomer',()=>zoomer(1.5)),bouton('−','Dézoomer',()=>zoomer(1/1.5)),bouton('⤢','Voir tout l’arbre',()=>toutVoir())),fiche);
   afficher(ecran);
 
   /* ---------- Vue : déplacement et zoom ---------- */
@@ -219,7 +204,11 @@ function arbre(centrerSur=null){
       vue.k<.5?monde.append(calqueNoms):monde.insertBefore(calqueNoms,branches);
     }
     svg.style.setProperty('--recul',1/vue.k);
-    for(const f of nomsZones)f(Math.max(46,13/vue.k));
+    const taille=Math.max(46,13/vue.k);
+    for(const z of zones){
+      z.texte.style.fontSize=`${taille}px`;
+      [...z.texte.children].forEach((l,i)=>{l.setAttribute('x',z.place.x);l.setAttribute('y',z.place.y+(i-(z.lignes.length-1)/2)*taille*1.04+taille*.3)});
+    }
   };
   function aller(x,y,k){
     cancelAnimationFrame(anim);
@@ -231,8 +220,8 @@ function arbre(centrerSur=null){
     anim=requestAnimationFrame(pas);
   }
   const zoomer=f=>aller(vue.x,vue.y,Math.max(mini(),Math.min(maxi,vue.k*f)));
-  const cadre=()=>Math.min(L/(2*(bord+12)),(H-150)/(2*(bord*ey+12)));
-  const toutVoir=()=>{fermer();aller(0,0,cadre())};
+  const cadre=()=>Math.min(L/(large+24),(H-150)/(haut+24));
+  const toutVoir=()=>{fermer();aller(milieu.x,milieu.y,cadre())};
   const versMonde=(px,py)=>({x:(px-L/2)/vue.k+vue.x,y:(py-H/2)/vue.k+vue.y});
 
   const doigts=new Map();let bouge=0;
@@ -257,9 +246,9 @@ function arbre(centrerSur=null){
     if(!doigts.delete(e.pointerId)||e.type==='pointercancel'||doigts.size||bouge>9)return;
     const p=local(e),m=versMonde(p.x,p.y);
     if(vue.k<.5){aide.hidden=true;return aller(m.x,m.y,.95)}
-    let proche=null,dist=30/vue.k+8;
-    for(const n of noeuds){const d=Math.hypot(n.x-m.x,n.y-m.y);if(d<dist){dist=d;proche=n}}
-    proche?choisir(proche):fermer();
+    let proche=null,dist=16/vue.k;
+    for(const n of[...zones,...noeuds]){const d=Math.max(0,Math.hypot(n.x-m.x,n.y-m.y)-n.taille);if(d<dist){dist=d;proche=n}}
+    !proche?fermer():proche.type==='zone'?choisirZone(proche):choisir(proche);
   };
   svg.addEventListener('pointerup',lever);svg.addEventListener('pointercancel',lever);
   svg.addEventListener('wheel',e=>{
@@ -268,12 +257,12 @@ function arbre(centrerSur=null){
     vue.k=Math.max(mini(),Math.min(maxi,vue.k*Math.exp(-e.deltaY*.0015)));
     vue.x=a.x-(p.x-L/2)/vue.k;vue.y=a.y-(p.y-H/2)/vue.k;appliquer();
   },{passive:false});
-  new ResizeObserver((_,o)=>{if(!svg.isConnected)return o.disconnect();L=svg.clientWidth;H=svg.clientHeight;appliquer()}).observe(svg);
+  new ResizeObserver((_,o)=>{if(!svg.isConnected)return o.disconnect();L=svg.clientWidth;H=svg.clientHeight;poserNoms();appliquer()}).observe(svg);
 
   /* ---------- Fiche d'une question ---------- */
   function fermer(){
     fiche.hidden=true;svg.classList.remove('choix-fait');liensChoisis.replaceChildren();
-    for(const n of noeuds)n.g.classList.remove('choisi','voisin');
+    for(const n of[...zones,...noeuds])n.g.classList.remove('choisi','voisin');
   }
   // Tous les liens de la question choisie, y compris vers les autres zones ; le reste de l'arbre s'efface.
   function montrerLiens(n){
@@ -283,6 +272,33 @@ function arbre(centrerSur=null){
       v.g.classList.add('voisin');
       liensChoisis.append(s('path',{class:'lien',d:`M${n.x} ${n.y}Q${mx*.8} ${my*.8} ${v.x} ${v.y}`}));
     }
+  }
+  function choisirZone(z){
+    fermer();aide.hidden=true;z.g.classList.add('choisi');
+    const reste=z.noeuds.filter(n=>!allume(n)),pretes=reste.filter(n=>[...voisins.get(n)].some(allume)),pool=pretes.length?pretes:reste;
+    fiche.replaceChildren(
+      h('div',{class:'barre'},h('p',{class:'repere'},'Zone du monde'),h('button',{type:'button',onclick:fermer},'Fermer')),
+      h('h2',{},z.nom),
+      h('p',{class:'repere'},`${z.reussies} ${z.reussies>1?'questions réussies':'question réussie'} sur ${z.noeuds.length}`),
+      pool.length?h('button',{class:'principal',onclick:()=>jouerDepuisArbre(pool[Math.floor(Math.random()*pool.length)].q)},'Jouer une question de cette zone'):'');
+    montrerFiche(z);
+  }
+  function legende(){
+    fermer();aide.hidden=true;
+    const ligne=(classe,r,texte)=>h('li',{},s('svg',{viewBox:'-24 -24 48 48',width:44,height:44,'aria-hidden':'true'},s('g',{class:`noeud ${classe}`},s('circle',{class:'corps-noeud',r}))),h('span',{},texte));
+    fiche.replaceChildren(
+      h('div',{class:'barre'},h('h2',{},'Légende'),h('button',{type:'button',onclick:fermer},'Fermer')),
+      h('ul',{class:'legende'},
+        ligne('continent',21,'Zone du monde, avec le nombre de questions réussies'),
+        ligne('repere',14,'Question repère. Le long d’une branche, les repères vont du plus ancien au plus récent'),
+        ligne('detail',8,'Question rattachée à un repère, par un lien ou, si le trait est discret, par l’époque'),
+        ligne('juste',12,'Réussie'),ligne('rate',12,'À revoir'),ligne('pret',12,'À portée : liée à une question réussie'),ligne('inconnu',12,'À découvrir')));
+    fiche.hidden=false;fiche.scrollTop=0;
+  }
+  function montrerFiche(n){
+    fiche.hidden=false;fiche.scrollTop=0;
+    const k=Math.max(vue.k,.8);
+    aller(n.x,n.y+Math.min(fiche.offsetHeight,H*.55)/2/k,k); // garder la bille visible au-dessus de la fiche
   }
   function choisir(n){
     fermer();aide.hidden=true;montrerLiens(n);
@@ -296,14 +312,12 @@ function arbre(centrerSur=null){
       h('button',{class:'principal',onclick:()=>jouerDepuisArbre(q)},e==='inconnu'?'Jouer cette question':'Rejouer cette question'),
       // Une fois la question réussie, on retrouve le contexte et les questions liées, comme après une réponse.
       ...(e==='juste'?[plusLoin(q),sectionPistes(q.liens||[],id=>{const v=parId.get(id);etat(v)==='juste'?choisir(v):jouerDepuisArbre(v.q)})].filter(Boolean):[]));
-    fiche.hidden=false;fiche.scrollTop=0;
-    const k=Math.max(vue.k,.8);
-    aller(n.x,n.y+Math.min(fiche.offsetHeight,H*.55)/2/k,k); // garder la question visible au-dessus de la fiche
+    montrerFiche(n);
   }
 
   const n=centrerSur&&parId.get(centrerSur);
-  if(n){aide.hidden=true;vue={x:n.x,y:n.y,k:.8}}else vue={x:0,y:0,k:cadre()};
-  appliquer();
+  if(n){aide.hidden=true;vue={x:n.x,y:n.y,k:.8}}else vue={...milieu,k:cadre()};
+  poserNoms();appliquer();
 }
 function jouerDepuisArbre(q){
   const pool=selection().length?selection():Q;

@@ -113,24 +113,28 @@ details.filtre summary span{font-weight:400;color:var(--doux);text-align:right}
 .arbre{position:fixed;inset:0;background:#09242d;color:#e6f0f0;overflow:hidden}
 .ciel{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .ciel text{fill:#a9c8cc;text-anchor:middle;font-size:14px;font-variant-numeric:tabular-nums}
-.ciel .anneau{fill:none;stroke:#1d4350;stroke-width:1.5}
-.ciel .an{font-size:16px;fill:#7ea3a9;stroke:#09242d;stroke-width:8px;paint-order:stroke}
 .ciel .zone{font-size:46px;font-weight:700;letter-spacing:-.02em;fill:#47737e}
 .ciel.recul .zone{fill:#b9d3d8;stroke:#09242d;stroke-width:calc(4px*var(--recul));paint-order:stroke}
-.ciel.recul .an{font-size:max(30px,calc(11px*var(--recul)))}
-.ciel.recul .coeur-an{font-size:18px}
-.ciel .secteur{fill:#0b2932}
-.ciel .secteur.s1{fill:#0e303a}
-.ciel .secteur.s2{fill:#0c2c36}
-.ciel .branche{fill:none;stroke:#4d8794;stroke-width:4}
+.ciel .branche{fill:none;stroke:#4d8794;stroke-width:3.5}
 .ciel .greffe{stroke:#23505d;stroke-width:3}
 .ciel .demi{stroke:#a58d4f}
 .ciel .vif{stroke:#f4b23c;stroke-width:6}
 .ciel .lien{fill:none;stroke:#fff;stroke-width:3.5}
 .ciel.choix-fait .branche{opacity:.3}
 .ciel.choix-fait .noeud:not(.choisi,.voisin){opacity:.35}
-.ciel .coeur{fill:#0e3440;stroke:#a9c8cc;stroke-width:3}
-.ciel .coeur-an{stroke:none;fill:#e6f0f0}
+.ciel .coeur{fill:#0e3440;stroke:#f4b23c;stroke-width:5}
+.ciel .pourcent{font-size:34px;font-weight:700;fill:#fff}
+.ciel .tronc{stroke:#2f6170}
+.ciel .continent text{font-size:22px;font-weight:650;fill:#e6f0f0}
+.ciel.recul .continent text,.ciel.recul .date{display:none}
+.ciel.recul .branche{stroke-width:calc(1px*var(--recul))}
+.ciel.recul .vif{stroke-width:calc(1.6px*var(--recul))}
+.ciel.recul .corps-noeud{stroke-width:calc(1px*var(--recul))}
+.ciel.recul .inconnu:not(.pret) .corps-noeud{fill:#1b4654;stroke:#6f9fa9}
+.continent .corps-noeud{fill:#12323d;stroke:#35626e;stroke-width:6}
+.continent .part{fill:none;stroke:#f4b23c;stroke-width:6}
+.legende{list-style:none;margin:0;padding:0;display:grid;gap:6px;background:#09242d;color:#e6f0f0;border-radius:12px;padding:10px 14px}
+.legende li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;font-size:15px;line-height:1.3}
 .noeud{outline:none}
 .noeud .corps-noeud{fill:#12323d;stroke:#4d7d88;stroke-width:3}
 .noeud.pret .corps-noeud{stroke:#e6f0f0;fill:#1d4b59}
@@ -139,7 +143,6 @@ details.filtre summary span{font-weight:400;color:var(--doux);text-align:right}
 .noeud.rate .corps-noeud{fill:#45211d;stroke:#ff9c8e}
 .noeud .date{fill:#e6f0f0;stroke:#09242d;stroke-width:5px;paint-order:stroke}
 .noeud.choisi .corps-noeud,.noeud:focus-visible .corps-noeud{stroke:#fff;stroke-width:6}
-.ciel.recul .date{display:none}
 .arbre>.barre{position:absolute;top:0;left:0;right:0;padding:calc(8px + env(safe-area-inset-top)) 20px 8px;background:rgba(9,36,45,.88)}
 .arbre>.barre h1{font-size:17px}
 .aide-arbre{position:absolute;left:20px;right:90px;bottom:calc(26px + env(safe-area-inset-bottom));font-size:15px;color:#a9c8cc;pointer-events:none}
