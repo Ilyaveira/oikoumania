@@ -1,7 +1,7 @@
 'use strict';
 /* L'arbre : toutes les questions sur une carte ronde, avec trois tailles de billes.
    - grande : une zone du monde, autour du centre ;
-   - moyenne : une question repère, liée à plusieurs autres. Dans chaque branche, les repères vont du plus ancien au plus récent ;
+   - moyenne : une question repère, sur une grande date des programmes scolaires. Dans chaque branche, les repères vont du plus ancien au plus récent ;
    - petite : une question qui tient à un repère, ou à une autre petite, par un lien.
    Tous les liens d'une question n'apparaissent que lorsqu'on la choisit. */
 const SVG='http://www.w3.org/2000/svg';
@@ -15,11 +15,12 @@ const TAILLES={zone:44,repere:25,detail:13};
 let plan=null; // le placement ne dépend que des questions : calculé une fois
 const polaire=(a,r,ey=1)=>[r*Math.cos(a),r*Math.sin(a)*ey];
 
-// Choisit les repères d'une zone, puis accroche chaque autre question à un repère.
+// Les repères d'une zone sont ses dates clés (`repere`), sinon les questions les plus liées ; accroche chaque autre question à un repère.
 function grouper(noeuds,voisins){
   const proches=n=>[...voisins.get(n)].filter(v=>v.z===n.z);
-  const reste=new Set(noeuds),reperes=[];
-  while(reste.size){
+  const reste=new Set(noeuds),reperes=noeuds.filter(n=>n.q.repere),choisis=reperes.length>0;
+  for(const n of reperes){n.type='repere';reste.delete(n)}
+  while(reste.size&&!choisis){
     const gain=n=>proches(n).filter(v=>reste.has(v)).length;
     const n=[...reste].sort((a,b)=>gain(b)-gain(a)||proches(b).length-proches(a).length||a.q.annee-b.q.annee)[0];
     if(gain(n)<2&&reperes.length>=noeuds.length/5)break;
@@ -290,7 +291,7 @@ function arbre(centrerSur=null){
       h('div',{class:'barre'},h('h2',{},'Légende'),h('button',{type:'button',onclick:fermer},'Fermer')),
       h('ul',{class:'legende'},
         ligne('continent',21,'Zone du monde, avec le nombre de questions réussies'),
-        ligne('repere',14,'Question repère. Le long d’une branche, les repères vont du plus ancien au plus récent'),
+        ligne('repere',14,'Question repère : une date clé. Le long d’une branche, de la plus ancienne à la plus récente'),
         ligne('detail',8,'Question rattachée à un repère, par un lien ou, si le trait est discret, par l’époque'),
         ligne('juste',12,'Réussie'),ligne('rate',12,'À revoir'),ligne('pret',12,'À portée : liée à une question réussie'),ligne('inconnu',12,'À découvrir')));
     fiche.hidden=false;fiche.scrollTop=0;

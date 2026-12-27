@@ -20,6 +20,8 @@ for(const q of Q){
   if(!texte(q.question))e('question manquante');
   if(!Array.isArray(q.choix)||q.choix.length!==4||!q.choix.every(texte)||new Set(q.choix).size!==4)e('4 choix différents attendus');
   if(!texte(q.contexte))e('contexte manquant');
+  if('repere'in q&&q.repere!==true)e('repere vaut true, ou n’existe pas');
+  if(!q.liens?.length)e('au moins une question liée attendue');
   if('debat'in q&&!texte(q.debat))e('debat vide');
   if('carte'in q){
     const{pays=[],lieux=[]}=q.carte;
@@ -54,4 +56,4 @@ for(const q of Q)if('liens'in q){
   }
 }
 if(err.length){console.error(`${err.length} erreur(s) :\n- ${err.join('\n- ')}`);process.exit(1)}
-console.log(`${Q.length} questions valides, dont ${Q.filter(q=>!q.liens).length} sans question liée.`);
+console.log(`${Q.length} questions valides, dont ${Q.filter(q=>q.repere).length} dates clés.`);

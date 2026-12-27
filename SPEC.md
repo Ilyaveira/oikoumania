@@ -43,6 +43,7 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Même sujet : une simple ressemblance de thème ne suffit pas. Contre-exemple signalé par Apolline : des excuses aux Aborigènes d'Australie vers les harkis d'Algérie.
 - `texte` : écrit pour ce lien précis, dans chaque sens. Il montre en quoi la question visée éclaire la question affichée (« Avant ces excuses, qu'avait reconnu la justice australienne ? »). Il peut donc dire « cette guerre » ou « dix ans plus tard ».
 - `texte` ne donne pas la réponse de la question visée, même par le sens. Contre-exemple : « Quand la Chine est-elle devenue communiste ? » pour « Que proclame Mao le 1er octobre 1949 ? ». Le relire à côté des 4 choix de la question visée. Le validateur ne repère que les mots communs.
+- Chaque question a au moins un lien : le validateur refuse une question isolée (demande d'Apolline, 27/12/2026).
 - Un lien va dans les deux sens, avec deux textes différents.
 - Les trois premiers liens sont visibles d'emblée (dans chaque type, le plus proche dans le temps passe devant) : y mettre si possible un lien de chaque type. Les suivants sont repliés.
 - Ne relier que des sujets qui s'éclairent vraiment. Si aucune question ne convient, en écrire une.
@@ -58,7 +59,8 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 ## L'arbre (`arbre.js`)
 - Demande d'Apolline (27/12/2026) : un arbre lisible, pas un enchevêtrement. On ne montre donc pas tous les liens en même temps.
 - Trois tailles de billes (demande d'Apolline, 27/12/2026). Grande : zone du monde. Moyenne : question repère. Petite : toutes les autres questions.
-- Les repères sont choisis par calcul : dans chaque zone, la question liée au plus grand nombre de questions pas encore rattachées, puis la suivante, jusqu'à au moins une question sur cinq. Rien à saisir à la main.
+- Repère = date clé (demande d'Apolline, 27/12/2026), marquée `"repere": true`. Les dates clés viennent des programmes scolaires d'histoire de grands pays de chaque zone ; les programmes choisissent les dates, les faits gardent leurs propres sources. Les autres questions sont des annexes.
+- Une zone sans date clé marquée garde un choix par calcul : la question liée au plus grand nombre de questions pas encore rattachées, puis la suivante, jusqu'à au moins une question sur cinq.
 - Le long d'une branche, les repères vont du plus ancien au plus récent. Deux repères qui se suivent ne sont pas forcément liés.
 - Une petite bille tient à un repère, ou à une autre petite, par un lien (trait net). Sans lien dans sa zone, elle se rattache au repère le plus proche dans le temps (trait discret).
 - Quand on touche une question, tous ses `liens` apparaissent en blanc, y compris vers les autres zones, et le reste s'efface. Quand on touche une zone, on peut y jouer une question.
@@ -68,6 +70,6 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Le placement est calculé à partir des questions : rien à saisir à la main quand on en ajoute.
 
 ## Format d'une question (`questions.json`)
-`id`, `annee`, `periode`, `theme`, `zone`, `niveau` (1 à 3), `question`, `choix` (4, **la bonne réponse en premier**, l'ordre est mélangé dans le jeu), `contexte`, `debat` (facultatif), `carte` (facultatif), `liens` (facultatif : `type`, `id`, `texte`), `sources` (`titre`, `editeur`, `url`, `verification`, `consulte`).
+`id`, `annee`, `periode`, `theme`, `zone`, `niveau` (1 à 3), `repere` (facultatif, `true` pour une date clé), `question`, `choix` (4, **la bonne réponse en premier**, l'ordre est mélangé dans le jeu), `contexte`, `debat` (facultatif), `carte` (facultatif), `liens` (au moins un : `type`, `id`, `texte`), `sources` (`titre`, `editeur`, `url`, `verification`, `consulte`).
 
 `node scripts/valider.mjs` contrôle ce format. Le fichier garde un retrait de 1 espace et les accents en clair.

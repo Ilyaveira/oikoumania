@@ -39,6 +39,11 @@
     "type": "ailleurs",
     "id": "suisse-femmes-1971",
     "texte": "En Europe, quand les Suissesses ont-elles enfin voté ?"
+   },
+   {
+    "type": "apres",
+    "id": "vote-femmes-uk-1918",
+    "texte": "Quand les femmes votent-elles à Londres ?"
    }
   ],
   "sources": [
@@ -255,6 +260,11 @@
     "type": "apres",
     "id": "mandchourie-1931",
     "texte": "Où le Japon poursuit-il son expansion en 1931 ?"
+   },
+   {
+    "type": "apres",
+    "id": "revolution-1905",
+    "texte": "Quelles conséquences cette guerre a-t-elle chez le vaincu ?"
    }
   ],
   "sources": [
@@ -338,6 +348,139 @@
   ]
  },
  {
+  "id": "laicite-1905",
+  "annee": 1905,
+  "periode": "1901-1918",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Que décide la loi française du 9 décembre 1905 ?",
+  "choix": [
+   "La séparation des Églises et de l’État",
+   "L’école gratuite et obligatoire",
+   "Le repos du dimanche",
+   "L’abolition de la peine de mort"
+  ],
+  "contexte": "La République garantit la liberté de conscience, mais elle ne reconnaît et ne paie plus aucun culte. Aristide Briand défend le texte à la Chambre des députés. L’Alsace et la Moselle, alors allemandes, gardent l’ancien régime du Concordat, encore en vigueur aujourd’hui.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     2.35,
+     48.86,
+     "Paris"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "dreyfus-1906",
+    "texte": "Quelle affaire venait de déchirer le pays et d’affaiblir le camp catholique ?"
+   },
+   {
+    "type": "apres",
+    "id": "voile-2004",
+    "texte": "Un siècle plus tard, que change une autre loi pour les élèves ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Quatre questions sur le 9 décembre, Journée de la laïcité",
+    "editeur": "Vie publique",
+    "url": "https://www.vie-publique.fr/questions-reponses/277613-quatre-questions-sur-le-9-decembre-journee-de-la-laicite",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "La loi du 9 décembre 1905",
+    "editeur": "Assemblée nationale",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/la-separation-des-eglises-et-de-l-etat",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Loi de séparation des Églises et de lÉtat",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/loi_de_s%C3%A9paration_des_%C3%89glises_et_de_l%C3%89tat/143934",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Loi_du_9_d%C3%A9cembre_1905_concernant_la_s%C3%A9paration_des_%C3%89glises_et_de_l'%C3%89tat",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "revolution-1905",
+  "annee": 1905,
+  "periode": "1901-1918",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que se passe-t-il à Saint-Pétersbourg le « Dimanche rouge » de janvier 1905 ?",
+  "choix": [
+   "Les soldats du tsar tirent sur une foule pacifique",
+   "Lénine prend le palais d’Hiver",
+   "Le tsar est assassiné",
+   "Les ouvriers élisent un président"
+  ],
+  "contexte": "Les manifestants, menés par le pope Gapone, venaient remettre une pétition à Nicolas II. Le massacre déclenche des grèves, des révoltes paysannes et la mutinerie du cuirassé Potemkine. En octobre, le tsar promet des libertés et une assemblée élue, la Douma, dont il limitera vite les pouvoirs.",
+  "carte": {
+   "pays": [
+    "RUS"
+   ],
+   "lieux": [
+    [
+     30.32,
+     59.94,
+     "Saint-Pétersbourg"
+    ],
+    [
+     30.73,
+     46.48,
+     "Odessa"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "guerre-russo-japonaise",
+    "texte": "Quelle guerre lointaine était en train d’affaiblir le tsar ?"
+   },
+   {
+    "type": "apres",
+    "id": "revolution-russe",
+    "texte": "Douze ans plus tard, qui prend le pouvoir ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "révolution russe de 1905",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/r%C3%A9volution_russe_de_1905/140737",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution russe de 1905",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_russe_de_1905",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "dreyfus-1906",
   "annee": 1906,
   "periode": "1901-1918",
@@ -374,6 +517,11 @@
     "type": "apres",
     "id": "vel-dhiv-1942",
     "texte": "Où mène l’antisémitisme en France, sous l’Occupation ?"
+   },
+   {
+    "type": "avant",
+    "id": "laicite-1905",
+    "texte": "Pendant cette affaire, quelle loi change la place de la religion en France ?"
    }
   ],
   "sources": [
@@ -1146,6 +1294,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Dans quelle ville l’archiduc François-Ferdinand est-il assassiné le 28 juin 1914 ?",
   "choix": [
    "Sarajevo",
@@ -1526,6 +1675,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Quelle bataille oppose Français et Allemands de février à décembre 1916 ?",
   "choix": [
    "Verdun",
@@ -1556,6 +1706,11 @@
     "type": "apres",
     "id": "armistice-1918",
     "texte": "Où cette guerre se termine-t-elle, deux ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "paques-1916",
+    "texte": "Au même moment, quelle révolte éclate chez un allié de la France ?"
    }
   ],
   "sources": [
@@ -1570,6 +1725,70 @@
     "titre": "Bataille de Verdun",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "paques-1916",
+  "annee": 1916,
+  "periode": "1901-1918",
+  "theme": "independances",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Que proclament des insurgés à Dublin à Pâques 1916 ?",
+  "choix": [
+   "La République d’Irlande",
+   "L’union avec l’Écosse",
+   "La neutralité de l’Irlande dans la guerre",
+   "Le retour d’un roi catholique"
+  ],
+  "contexte": "L’Irlande appartient alors au Royaume-Uni, en pleine Première Guerre mondiale. Les insurgés occupent la Grande Poste et se rendent au bout de six jours. L’exécution d’une quinzaine de leurs chefs retourne l’opinion en faveur de l’indépendance.",
+  "carte": {
+   "pays": [
+    "IRL",
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -6.26,
+     53.35,
+     "Dublin"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "verdun-1916",
+    "texte": "La même année, quelle bataille retient l’armée allemande face aux Français ?"
+   },
+   {
+    "type": "apres",
+    "id": "irlande-1921",
+    "texte": "Cinq ans plus tard, qu’obtient l’Irlande, et à quel prix ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Background to the Rising",
+    "editeur": "BBC History (en anglais)",
+    "url": "https://www.bbc.co.uk/history/british/easterrising/insurrection/in01.shtml",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Irlande : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Irlande_histoire/185768",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Insurrection de Pâques 1916",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Insurrection_de_P%C3%A2ques_1916",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -1710,6 +1929,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Quel parti, mené par Lénine, prend le pouvoir en Russie à l’automne 1917 ?",
   "choix": [
    "Les bolcheviks",
@@ -1745,6 +1965,26 @@
     "type": "apres",
     "id": "urss-1991",
     "texte": "Comment ce régime disparaît-il, 74 ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "republique-allemagne-1918",
+    "texte": "Un an plus tard, quel empire voisin s’effondre à son tour ?"
+   },
+   {
+    "type": "avant",
+    "id": "revolution-1905",
+    "texte": "Quelle première révolution avait ébranlé le tsar ?"
+   },
+   {
+    "type": "apres",
+    "id": "nep-1921",
+    "texte": "Une fois la guerre civile gagnée, que doit accepter ce parti pour relancer l’économie ?"
+   },
+   {
+    "type": "apres",
+    "id": "urss-1922",
+    "texte": "Quel nouvel État fonde ce parti après la guerre civile ?"
    }
   ],
   "sources": [
@@ -1837,6 +2077,7 @@
   "theme": "diplomatie",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Où est signé l’armistice du 11 novembre 1918 ?",
   "choix": [
    "Près de Rethondes, dans un wagon",
@@ -1867,6 +2108,11 @@
     "type": "apres",
     "id": "versailles-1919",
     "texte": "Que fait-on signer à l’Allemagne après l’arrêt des combats ?"
+   },
+   {
+    "type": "avant",
+    "id": "republique-allemagne-1918",
+    "texte": "Deux jours avant, que s’était-il passé à Berlin ?"
    }
   ],
   "sources": [
@@ -2017,12 +2263,169 @@
   ]
  },
  {
+  "id": "republique-allemagne-1918",
+  "annee": 1918,
+  "periode": "1901-1918",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que fait l’empereur allemand Guillaume II le 9 novembre 1918 ?",
+  "choix": [
+   "Il perd son trône, et la République est proclamée",
+   "Il signe lui-même l’armistice",
+   "Il nomme Hitler chancelier",
+   "Il attaque la Russie"
+  ],
+  "contexte": "La révolte est partie des marins de Kiel, qui refusaient une dernière bataille perdue d’avance. À Berlin, le social-démocrate Philipp Scheidemann proclame la République depuis une fenêtre du Reichstag. Guillaume II s’exile aux Pays-Bas. Le nouveau régime prend le nom de la ville où sa Constitution est adoptée, Weimar.",
+  "carte": {
+   "pays": [
+    "DEU"
+   ],
+   "lieux": [
+    [
+     13.4,
+     52.52,
+     "Berlin"
+    ],
+    [
+     10.14,
+     54.32,
+     "Kiel"
+    ],
+    [
+     11.33,
+     50.98,
+     "Weimar"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "revolution-russe",
+    "texte": "Quel exemple venu de l’Est inspire une partie des révoltés ?"
+   },
+   {
+    "type": "apres",
+    "id": "armistice-1918",
+    "texte": "Deux jours plus tard, où la guerre prend-elle fin ?"
+   },
+   {
+    "type": "apres",
+    "id": "luxemburg-1919",
+    "texte": "Quelle révolution communiste échoue ensuite à Berlin ?"
+   },
+   {
+    "type": "apres",
+    "id": "inflation-1923",
+    "texte": "Cinq ans plus tard, quelle crise ruine les épargnants de cette jeune république ?"
+   },
+   {
+    "type": "apres",
+    "id": "hitler-1933",
+    "texte": "Comment ce régime tombe-t-il quinze ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Revolution 1918/19",
+    "editeur": "Deutsches Historisches Museum (en allemand)",
+    "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution-191819.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "République de Weimar",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/autre-region/R%C3%A9publique_de_Weimar/149576",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution allemande de 1918-1919",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_allemande_de_1918-1919",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "vote-femmes-uk-1918",
+  "annee": 1918,
+  "periode": "1901-1918",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 2,
+  "repere": true,
+  "question": "Quelles Britanniques obtiennent le droit de vote en février 1918 ?",
+  "choix": [
+   "Des femmes de plus de 30 ans",
+   "Toutes les femmes de plus de 18 ans",
+   "Seulement les veuves de guerre",
+   "Les étudiantes d’Oxford"
+  ],
+  "contexte": "Environ 8,5 millions de femmes sont concernées, mais les plus jeunes restent exclues, alors que beaucoup avaient travaillé pour l’effort de guerre. Emmeline Pankhurst avait fondé en 1903 le mouvement des suffragettes. L’égalité avec les hommes, à 21 ans, vient en 1928.",
+  "carte": {
+   "pays": [
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -0.12,
+     51.5,
+     "Londres"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "australie-vote-1902",
+    "texte": "Dans l’Empire britannique, quel pays avait déjà donné ce droit, et à qui le refusait-il ?"
+   },
+   {
+    "type": "apres",
+    "id": "thatcher-1979",
+    "texte": "Soixante ans plus tard, qui devient la première femme à diriger le pays ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "vote-femmes-usa",
+    "texte": "Deux ans plus tard, que change la Constitution américaine ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "vote-femmes-france-1944",
+    "texte": "Les Françaises ont-elles voté aussi tôt ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Emmeline Goulden Mrs Pankhurst",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Emmeline_Goulden_Mrs_Pankhurst/136952",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Representation of the People Act 1918",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Representation_of_the_People_Act_1918",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "versailles-1919",
   "annee": 1919,
   "periode": "1919-1938",
   "theme": "diplomatie",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Que reconnaît l’Allemagne dans l’article 231 du traité de Versailles, en 1919 ?",
   "choix": [
    "Sa responsabilité dans la guerre",
@@ -2074,6 +2477,16 @@
     "type": "apres",
     "id": "hitler-1933",
     "texte": "Comment Hitler, qui dénonce ce traité, arrive-t-il au pouvoir ?"
+   },
+   {
+    "type": "apres",
+    "id": "inflation-1923",
+    "texte": "Quatre ans plus tard, jusqu’où tombe la monnaie allemande ?"
+   },
+   {
+    "type": "apres",
+    "id": "ruhr-1923",
+    "texte": "Quatre ans plus tard, pourquoi des soldats français entrent-ils en Allemagne ?"
    }
   ],
   "sources": [
@@ -2088,6 +2501,64 @@
     "titre": "Traité de Versailles",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "luxemburg-1919",
+  "annee": 1919,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 3,
+  "question": "Quels deux dirigeants communistes sont assassinés à Berlin en janvier 1919 ?",
+  "choix": [
+   "Rosa Luxemburg et Karl Liebknecht",
+   "Clara Zetkin et Ernst Thälmann",
+   "Friedrich Ebert et Gustav Noske",
+   "Marx et Engels"
+  ],
+  "contexte": "Ils dirigent la Ligue spartakiste, qui vient de fonder le Parti communiste allemand. Un soulèvement échoue à Berlin, écrasé par les corps francs, des troupes de volontaires employées par le gouvernement social-démocrate. Le corps de Rosa Luxemburg est jeté dans un canal. Ces morts divisent durablement la gauche allemande.",
+  "carte": {
+   "pays": [
+    "DEU"
+   ],
+   "lieux": [
+    [
+     13.4,
+     52.52,
+     "Berlin"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "republique-allemagne-1918",
+    "texte": "Deux mois plus tôt, que s’était-il passé à Berlin ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Januaraufstand 1919",
+    "editeur": "Deutsches Historisches Museum (en allemand)",
+    "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution-191819/januaraufstand-1919.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Rosa Luxemburg",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Rosa_Luxemburg/130747",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolte spartakiste de Berlin",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_spartakiste_de_Berlin",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -2214,6 +2685,11 @@
     "type": "ailleurs",
     "id": "suisse-femmes-1971",
     "texte": "En Europe, quel pays a attendu bien plus longtemps ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "vote-femmes-uk-1918",
+    "texte": "Au Royaume-Uni, qui avait gagné ce droit deux ans avant ?"
    }
   ],
   "sources": [
@@ -2316,12 +2792,166 @@
   ]
  },
  {
+  "id": "irlande-1921",
+  "annee": 1921,
+  "periode": "1919-1938",
+  "theme": "independances",
+  "zone": "europe",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que prévoit le traité signé à Londres en décembre 1921 entre Britanniques et Irlandais ?",
+  "choix": [
+   "Un État libre d’Irlande, sans l’Irlande du Nord",
+   "L’indépendance de toute l’île",
+   "Le partage de Dublin",
+   "Le rattachement de l’Irlande aux États-Unis"
+  ],
+  "contexte": "Le traité met fin à deux ans et demi de guerre d’indépendance. Six comtés du nord, à majorité protestante, restent dans le Royaume-Uni. Le texte divise les Irlandais et provoque une guerre civile, où meurt Michael Collins, l’un des signataires. Le sud devient officiellement une république en 1948-1949.",
+  "carte": {
+   "pays": [
+    "IRL",
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -6.26,
+     53.35,
+     "Dublin"
+    ],
+    [
+     -5.93,
+     54.6,
+     "Belfast"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "paques-1916",
+    "texte": "Quelle insurrection avait lancé ce combat ?"
+   },
+   {
+    "type": "apres",
+    "id": "statut-westminster",
+    "texte": "Dix ans plus tard, que reconnaît Londres à ce pays et à d’autres ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "partition-indes",
+    "texte": "Quelle autre colonie les Britanniques quittent-ils en la partageant ?"
+   },
+   {
+    "type": "apres",
+    "id": "bloody-sunday-1972",
+    "texte": "Un demi-siècle plus tard, que se passe-t-il dans la partie restée britannique ?"
+   },
+   {
+    "type": "apres",
+    "id": "vendredi-saint-1998",
+    "texte": "Quel conflit né de ce partage se termine en 1998 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The Anglo-Irish War",
+    "editeur": "BBC History (en anglais)",
+    "url": "https://www.bbc.co.uk/history/british/easterrising/aftermath/af04.shtml",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Irlande : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Irlande_histoire/185768",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Michael Collins",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Michael_Collins/114099",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Traité anglo-irlandais",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_anglo-irlandais",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "nep-1921",
+  "annee": 1921,
+  "periode": "1919-1938",
+  "theme": "economie",
+  "zone": "europe",
+  "niveau": 3,
+  "question": "Que permet de nouveau la « NEP », décidée par Lénine en 1921 ?",
+  "choix": [
+   "Un petit commerce privé",
+   "La religion à l’école",
+   "Les élections libres",
+   "Le retour des grands propriétaires"
+  ],
+  "contexte": "La Russie sort ruinée de la guerre civile, et les marins de Cronstadt viennent de se révolter. Avec la « nouvelle politique économique », les paysans peuvent vendre leurs surplus, mais l’État garde les grandes industries. Staline abandonne cette politique à la fin des années 1920.",
+  "carte": {
+   "pays": [
+    "RUS"
+   ],
+   "lieux": [
+    [
+     29.77,
+     59.99,
+     "Cronstadt"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "revolution-russe",
+    "texte": "Quel parti avait pris le pouvoir quatre ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "urss-1922",
+    "texte": "L’année suivante, quel État est fondé ?"
+   },
+   {
+    "type": "apres",
+    "id": "quinquennal-1928",
+    "texte": "Par quoi Staline remplace-t-il ce compromis ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "NEP abréviation de Novaïa Ekonomitcheskaïa Politika",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/NEP/134964",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Nouvelle politique économique",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Nouvelle_politique_%C3%A9conomique",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mussolini-1922",
   "annee": 1922,
   "periode": "1919-1938",
   "theme": "regimes",
   "zone": "europe",
   "niveau": 2,
+  "repere": true,
   "question": "Comment s’appelle la démonstration de force qui porte Mussolini au pouvoir en Italie, en octobre 1922 ?",
   "choix": [
    "La marche sur Rome",
@@ -2352,6 +2982,11 @@
     "type": "apres",
     "id": "ethiopie-1935",
     "texte": "Quelle invasion choque le monde en 1935 ?"
+   },
+   {
+    "type": "apres",
+    "id": "fevrier-1934",
+    "texte": "En France, qui fait craindre un coup de force semblable douze ans plus tard ?"
    }
   ],
   "sources": [
@@ -2429,6 +3064,85 @@
     "titre": "Déclaration unilatérale d'indépendance de l'Égypte",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_unilat%C3%A9rale_d'ind%C3%A9pendance_de_l'%C3%89gypte",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "urss-1922",
+  "annee": 1922,
+  "periode": "1919-1938",
+  "theme": "independances",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Quel État réunit la Russie, l’Ukraine, la Biélorussie et la Transcaucasie à partir du 30 décembre 1922 ?",
+  "choix": [
+   "L’URSS",
+   "La CEI",
+   "Le Pacte de Varsovie",
+   "L’Empire russe"
+  ],
+  "contexte": "Le sigle veut dire Union des républiques socialistes soviétiques. Dans les faits, le Parti communiste dirige tout. L’Union s’agrandit ensuite et compte quinze républiques, avant de disparaître en décembre 1991.",
+  "carte": {
+   "pays": [
+    "RUS",
+    "UKR",
+    "BLR",
+    "GEO",
+    "ARM",
+    "AZE"
+   ],
+   "lieux": [
+    [
+     37.62,
+     55.75,
+     "Moscou"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "nep-1921",
+    "texte": "Quel compromis économique venait d’être adopté ?"
+   },
+   {
+    "type": "apres",
+    "id": "holodomor-1932",
+    "texte": "Dix ans plus tard, quelle catastrophe frappe l’Ukraine soviétique ?"
+   },
+   {
+    "type": "avant",
+    "id": "revolution-russe",
+    "texte": "Cinq ans plus tôt, qui avait pris le pouvoir à Petrograd ?"
+   },
+   {
+    "type": "apres",
+    "id": "urss-1991",
+    "texte": "Quel événement précipite sa fin ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "URSS sigle de Union des républiques socialistes soviétiques en russe SSSR Soïouz sovietskikh sotsialistitcheskikh respoublik",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/autre-region/URSS/138908",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Traité relatif à la formation de l'Union des républiques socialistes soviétiques",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_relatif_%C3%A0_la_formation_de_l'Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Union des républiques socialistes soviétiques",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -2567,6 +3281,136 @@
     "titre": "Grande Catastrophe",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Grande_Catastrophe",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "inflation-1923",
+  "annee": 1923,
+  "periode": "1919-1938",
+  "theme": "economie",
+  "zone": "europe",
+  "niveau": 2,
+  "repere": true,
+  "question": "Combien vaut un dollar en novembre 1923, au pire de l’hyperinflation allemande ?",
+  "choix": [
+   "Plus de 4 000 milliards de marks",
+   "Environ 40 marks",
+   "Environ 4 000 marks",
+   "Environ 4 millions de marks"
+  ],
+  "contexte": "Les salaires sont souvent payés chaque jour, et chacun court dépenser ses billets. L’État en imprimait pour couvrir ses dettes, puis pour soutenir la résistance à l’occupation de la Ruhr. Une nouvelle monnaie, le Rentenmark, arrête la crise. Les épargnants, eux, ont tout perdu.",
+  "carte": {
+   "pays": [
+    "DEU"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "ruhr-1923",
+    "texte": "Quelle occupation étrangère avait aggravé la crise ?"
+   },
+   {
+    "type": "apres",
+    "id": "krach-1929",
+    "texte": "Quand une nouvelle crise mondiale frappe-t-elle l’Allemagne à peine remise ?"
+   },
+   {
+    "type": "avant",
+    "id": "versailles-1919",
+    "texte": "Quelle clause du traité de paix obligeait l’Allemagne à payer ?"
+   },
+   {
+    "type": "avant",
+    "id": "republique-allemagne-1918",
+    "texte": "Dans quelles conditions ce régime était-il né ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Inflation 1923",
+    "editeur": "Deutsches Historisches Museum (en allemand)",
+    "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation-1923.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Hyperinflation de la république de Weimar",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Hyperinflation_de_la_r%C3%A9publique_de_Weimar",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "ruhr-1923",
+  "annee": 1923,
+  "periode": "1919-1938",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 3,
+  "question": "Pourquoi la France et la Belgique occupent-elles la Ruhr, en Allemagne, en janvier 1923 ?",
+  "choix": [
+   "Pour se faire payer les réparations de guerre",
+   "Pour arrêter Hitler",
+   "Pour empêcher une révolution communiste",
+   "Pour protéger des mineurs polonais"
+  ],
+  "contexte": "La Ruhr est le cœur du charbon et de l’acier allemands. Le gouvernement allemand appelle à la « résistance passive » : les ouvriers cessent le travail. En difficulté elle aussi, la France accepte ensuite un nouveau calcul des réparations, le plan Dawes de 1924, et ses troupes partent en 1925.",
+  "carte": {
+   "pays": [
+    "DEU",
+    "FRA",
+    "BEL"
+   ],
+   "lieux": [
+    [
+     7.0,
+     51.45,
+     "Essen"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "versailles-1919",
+    "texte": "D’où viennent ces réparations ?"
+   },
+   {
+    "type": "apres",
+    "id": "inflation-1923",
+    "texte": "Que devient la monnaie allemande après cette occupation ?"
+   },
+   {
+    "type": "apres",
+    "id": "ceca-1951",
+    "texte": "Trente ans plus tard, que décident ces pays pour leurs mines et leurs usines ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Inflation 1923",
+    "editeur": "Deutsches Historisches Museum (en allemand)",
+    "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation-1923.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Wilhelm Cuno",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Wilhelm_Cuno/111216",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Occupation de la Ruhr",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Occupation_de_la_Ruhr",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -2797,6 +3641,79 @@
   ]
  },
  {
+  "id": "quinquennal-1928",
+  "annee": 1928,
+  "periode": "1919-1938",
+  "theme": "economie",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Quel est le but du premier plan quinquennal, lancé par Staline en 1928 ?",
+  "choix": [
+   "Industrialiser très vite l’URSS",
+   "Rendre la terre aux paysans",
+   "Préparer des élections",
+   "Ouvrir le pays au commerce étranger"
+  ],
+  "contexte": "L’État fixe des objectifs de production pour cinq ans, surtout dans l’acier, le charbon et l’électricité. Dans les campagnes, les paysans sont forcés de mettre leurs terres en commun dans des kolkhozes. Ceux que le régime appelle « koulaks », les paysans aisés, sont déportés en masse.",
+  "carte": {
+   "pays": [
+    "RUS"
+   ],
+   "lieux": [
+    [
+     59.0,
+     53.4,
+     "Magnitogorsk"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "nep-1921",
+    "texte": "Quelle politique plus souple ce plan remplace-t-il ?"
+   },
+   {
+    "type": "apres",
+    "id": "holodomor-1932",
+    "texte": "Quelle famine suit la mise en commun forcée des terres ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "grand-bond",
+    "texte": "En Chine, quelle politique imite ce modèle trente ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "grande-terreur-1937",
+    "texte": "Comment Staline traite-t-il ensuite les responsables de son propre parti ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "koulak",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/koulak/64084",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "URSS sigle de Union des républiques socialistes soviétiques en russe SSSR Soïouz sovietskikh sotsialistitcheskikh respoublik",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/autre-region/URSS/138908",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Économie planifiée#Plan quinquennal",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_planifi%C3%A9e%23Plan_quinquennal",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "krach-1929",
   "annee": 1929,
   "periode": "1919-1938",
@@ -2838,6 +3755,11 @@
     "type": "apres",
     "id": "lehman-brothers",
     "texte": "Quelle faillite provoque la grande crise suivante, en 2008 ?"
+   },
+   {
+    "type": "avant",
+    "id": "inflation-1923",
+    "texte": "Quelle crise les Allemands venaient-ils déjà de vivre ?"
    }
   ],
   "sources": [
@@ -2946,6 +3868,11 @@
     "type": "apres",
     "id": "barbade-2021",
     "texte": "Peut-on aller plus loin ? Le choix de la Barbade en 2021"
+   },
+   {
+    "type": "avant",
+    "id": "irlande-1921",
+    "texte": "Quel pays venait de sortir en partie de l’Empire, par la guerre ?"
    }
   ],
   "sources": [
@@ -3133,6 +4060,16 @@
     "type": "apres",
     "id": "ukraine-2022",
     "texte": "Quel jour l’Ukraine est-elle de nouveau attaquée depuis Moscou ?"
+   },
+   {
+    "type": "avant",
+    "id": "urss-1922",
+    "texte": "Depuis quand l’Ukraine faisait-elle partie de cet ensemble ?"
+   },
+   {
+    "type": "avant",
+    "id": "quinquennal-1928",
+    "texte": "Quelle politique avait désorganisé les campagnes ?"
    }
   ],
   "sources": [
@@ -3166,6 +4103,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Comment Adolf Hitler devient-il chancelier d’Allemagne, le 30 janvier 1933 ?",
   "choix": [
    "Il est nommé par le président Hindenburg",
@@ -3211,6 +4149,21 @@
     "type": "apres",
     "id": "nuit-de-cristal",
     "texte": "Que se passe-t-il pour les Juifs d’Allemagne en novembre 1938 ?"
+   },
+   {
+    "type": "apres",
+    "id": "front-populaire-1936",
+    "texte": "En France, quelle coalition se forme face à la montée du fascisme ?"
+   },
+   {
+    "type": "avant",
+    "id": "republique-allemagne-1918",
+    "texte": "En 1918, comment s’était terminé le régime d’avant ?"
+   },
+   {
+    "type": "apres",
+    "id": "attentat-1944",
+    "texte": "Onze ans plus tard, qui tente de le tuer ?"
    }
   ],
   "sources": [
@@ -3367,6 +4320,62 @@
   ]
  },
  {
+  "id": "fevrier-1934",
+  "annee": 1934,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Qui manifeste violemment devant la Chambre des députés, à Paris, le 6 février 1934 ?",
+  "choix": [
+   "Les ligues d’extrême droite et des anciens combattants",
+   "Les étudiants de Nanterre",
+   "Des ouvriers des usines Renault en grève",
+   "Des partisans de l’Algérie française"
+  ],
+  "contexte": "Un scandale financier, l’affaire Stavisky, nourrit la colère contre les députés. La police tire et la soirée fait 19 morts. Le chef du gouvernement, Édouard Daladier, démissionne le lendemain. La gauche y voit une tentative de coup de force fasciste ; l’idée d’un complot organisé est contestée.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     2.32,
+     48.86,
+     "Paris, place de la Concorde"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mussolini-1922",
+    "texte": "Quel coup de force étranger ces ligues avaient-elles en tête, selon leurs adversaires ?"
+   },
+   {
+    "type": "apres",
+    "id": "front-populaire-1936",
+    "texte": "Deux ans plus tard, qui gagne les élections en réaction à cette émeute ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Journée du 6 février 1934",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/journ%C3%A9e_du_6_f%C3%A9vrier_1934/119428",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise du 6 février 1934",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_du_6_f%C3%A9vrier_1934",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "ethiopie-1935",
   "annee": 1935,
   "periode": "1919-1938",
@@ -3432,6 +4441,208 @@
   ]
  },
  {
+  "id": "front-populaire-1936",
+  "annee": 1936,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Quelle alliance de partis de gauche gagne les élections françaises de mai 1936 ?",
+  "choix": [
+   "Le Front populaire",
+   "Le Bloc national",
+   "Le Rassemblement du peuple français",
+   "L’Union sacrée"
+  ],
+  "contexte": "Socialistes, communistes et radicaux s’unissent face à la crise économique et à la montée du fascisme. Léon Blum dirige le gouvernement, le premier de France conduit par un socialiste. De grandes grèves avec occupation d’usines éclatent dès sa victoire.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     2.35,
+     48.86,
+     "Paris"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "fevrier-1934",
+    "texte": "Quelle nuit d’émeute avait poussé ces partis à s’unir ?"
+   },
+   {
+    "type": "apres",
+    "id": "conges-payes-1936",
+    "texte": "Que gagnent les salariés pour leurs vacances ?"
+   },
+   {
+    "type": "apres",
+    "id": "espagne-1936",
+    "texte": "Chez le voisin espagnol, que déclenche un soulèvement militaire la même année ?"
+   },
+   {
+    "type": "avant",
+    "id": "hitler-1933",
+    "texte": "Quel événement en Allemagne avait inquiété la gauche française ?"
+   },
+   {
+    "type": "apres",
+    "id": "vichy-1940",
+    "texte": "Quatre ans plus tard, que vote cette même Chambre des députés ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Front populaire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Front_populaire/120463",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Front populaire (France)",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Front_populaire_(France)",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "conges-payes-1936",
+  "annee": 1936,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Combien de semaines de congés payés les salariés français obtiennent-ils en juin 1936 ?",
+  "choix": [
+   "Deux semaines",
+   "Une semaine",
+   "Trois semaines",
+   "Cinq semaines"
+  ],
+  "contexte": "La loi est votée quelques jours après les accords Matignon, signés entre patrons et syndicats pour mettre fin aux grèves. La semaine de travail passe aussi à 40 heures. Les congés seront allongés par étapes, jusqu’à cinq semaines en 1982.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "front-populaire-1936",
+    "texte": "Quelle coalition venait d’arriver au pouvoir ?"
+   },
+   {
+    "type": "apres",
+    "id": "cnr-1944",
+    "texte": "Quel programme promet d’aller plus loin après la guerre ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Accords Matignon",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/accords_Matignon/132258",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "congés payés",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/cong%C3%A9s_pay%C3%A9s/36175",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Congés payés",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Cong%C3%A9s_pay%C3%A9s",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "espagne-1936",
+  "annee": 1936,
+  "periode": "1919-1938",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Qui gagne la guerre civile espagnole, commencée en juillet 1936 ?",
+  "choix": [
+   "Les nationalistes du général Franco",
+   "Les républicains",
+   "Les communistes soutenus par l’URSS",
+   "Les Basques et les Catalans"
+  ],
+  "contexte": "Tout commence par un soulèvement militaire contre la République, dirigée par une coalition de gauche. Hitler et Mussolini aident Franco ; l’URSS et des volontaires étrangers, les Brigades internationales, aident les républicains. Franco l’emporte en 1939 et de très nombreux républicains se réfugient en France.",
+  "carte": {
+   "pays": [
+    "ESP"
+   ],
+   "lieux": [
+    [
+     -3.7,
+     40.42,
+     "Madrid"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "front-populaire-1936",
+    "texte": "En France, qui gouverne quand cette guerre éclate ?"
+   },
+   {
+    "type": "apres",
+    "id": "guernica-1937",
+    "texte": "Quel peintre témoigne d’un bombardement de cette guerre ?"
+   },
+   {
+    "type": "apres",
+    "id": "franco-1975",
+    "texte": "Qui dirige le pays à la mort du vainqueur ?"
+   },
+   {
+    "type": "apres",
+    "id": "catalogne-2017",
+    "texte": "Quelle région réclame son indépendance bien plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Spanish Civil War",
+    "editeur": "United States Holocaust Memorial Museum (en anglais)",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/spanish-civil-war",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Guerre civile d Espagne",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/guerre_civile_d_Espagne/118441",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Guerre d'Espagne",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_d'Espagne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "guernica-1937",
   "annee": 1937,
   "periode": "1919-1938",
@@ -3463,6 +4674,11 @@
     "type": "apres",
     "id": "franco-1975",
     "texte": "Le camp de Franco gagne la guerre : qui lui succède en 1975 ?"
+   },
+   {
+    "type": "avant",
+    "id": "espagne-1936",
+    "texte": "Dans quelle guerre ce bombardement a-t-il lieu ?"
    }
   ],
   "sources": [
@@ -3545,6 +4761,73 @@
   ]
  },
  {
+  "id": "grande-terreur-1937",
+  "annee": 1937,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 2,
+  "repere": true,
+  "question": "Comment appelle-t-on la vague d’arrestations et d’exécutions menée par Staline en URSS en 1937-1938 ?",
+  "choix": [
+   "La Grande Terreur",
+   "Le Dégel",
+   "La Nuit des longs couteaux",
+   "La perestroïka"
+  ],
+  "contexte": "Les anciens compagnons de Lénine sont condamnés lors des procès de Moscou, et des chefs de l’armée sont fusillés. Des gens ordinaires sont arrêtés selon des quotas fixés par région. Des statistiques incomplètes comptent au moins 681 692 exécutions en deux ans.",
+  "carte": {
+   "pays": [
+    "RUS"
+   ],
+   "lieux": [
+    [
+     37.62,
+     55.75,
+     "Moscou"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "quinquennal-1928",
+    "texte": "Quel bouleversement économique Staline avait-il déjà imposé ?"
+   },
+   {
+    "type": "apres",
+    "id": "barbarossa-1941",
+    "texte": "L’armée, privée de ses chefs, est-elle prête quand la guerre arrive ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "revolution-culturelle",
+    "texte": "En Chine, comment Mao s’en prend-il aussi à son propre parti ?"
+   },
+   {
+    "type": "apres",
+    "id": "khrouchtchev-1956",
+    "texte": "Trois ans après la mort de Staline, que révèle son successeur ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Joseph Staline",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Iossif_Vissarionovitch_Djougachvili_dit_Joseph_Staline/138847",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Grandes Purges",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Grandes_Purges",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "munich-1938",
   "annee": 1938,
   "periode": "1919-1938",
@@ -3583,6 +4866,16 @@
     "type": "apres",
     "id": "pacte-germano-sovietique",
     "texte": "Moscou, laissée à l’écart, traite avec Hitler : que signent-ils ?"
+   },
+   {
+    "type": "apres",
+    "id": "churchill-1940",
+    "texte": "Après l’échec de cette politique, que dit le nouveau chef du gouvernement britannique ?"
+   },
+   {
+    "type": "apres",
+    "id": "prague-1948",
+    "texte": "Après la guerre, qui met la main sur ce pays ?"
    }
   ],
   "sources": [
@@ -3755,6 +5048,11 @@
     "type": "apres",
     "id": "lituanie-1990",
     "texte": "Les pays baltes, sacrifiés par ce pacte, se libèrent : lequel en premier ?"
+   },
+   {
+    "type": "apres",
+    "id": "barbarossa-1941",
+    "texte": "Combien de temps cet accord tient-il, et qui le rompt ?"
    }
   ],
   "sources": [
@@ -3781,6 +5079,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Depuis quelle ville le général de Gaulle lance-t-il son appel du 18 juin 1940 ?",
   "choix": [
    "Londres",
@@ -3827,6 +5126,21 @@
     "type": "apres",
     "id": "de-gaulle-1958",
     "texte": "Quel événement ramène de Gaulle au pouvoir en 1958 ?"
+   },
+   {
+    "type": "apres",
+    "id": "vichy-1940",
+    "texte": "Trois semaines plus tard, à qui le Parlement confie-t-il le pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "jean-moulin-1943",
+    "texte": "Qui unit ensuite les résistants en France ?"
+   },
+   {
+    "type": "apres",
+    "id": "bataille-angleterre-1940",
+    "texte": "Pendant qu’il parle à la radio, quel danger menace le pays qui l’accueille ?"
    }
   ],
   "sources": [
@@ -3878,6 +5192,11 @@
     "type": "avant",
     "id": "penicilline-1928",
     "texte": "D’où venait la pénicilline ? L’observation de Fleming"
+   },
+   {
+    "type": "apres",
+    "id": "nhs-1948",
+    "texte": "Huit ans plus tard, comment les Britanniques accèdent-ils tous aux soins ?"
    }
   ],
   "sources": [
@@ -3906,6 +5225,222 @@
     "titre": "Howard Walter Florey",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Howard_Walter_Florey",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "vichy-1940",
+  "annee": 1940,
+  "periode": "1939-1945",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "À qui les députés et sénateurs français donnent-ils les pleins pouvoirs le 10 juillet 1940 ?",
+  "choix": [
+   "Au maréchal Pétain",
+   "Au général de Gaulle",
+   "À Pierre Laval",
+   "À Paul Reynaud"
+  ],
+  "contexte": "La France vient d’être battue par l’Allemagne et le Parlement est réuni à Vichy. Le vote met fin en pratique à la Troisième République : 569 élus votent pour, 80 contre. Le nouveau régime, l’« État français », supprime les libertés, exclut les Juifs de nombreux métiers et collabore avec l’Allemagne nazie.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     3.42,
+     46.13,
+     "Vichy"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "appel-18-juin",
+    "texte": "Trois semaines plus tôt, qui avait refusé la défaite, et depuis où ?"
+   },
+   {
+    "type": "apres",
+    "id": "vel-dhiv-1942",
+    "texte": "Deux ans plus tard, quel rôle ce régime joue-t-il dans l’arrestation des Juifs ?"
+   },
+   {
+    "type": "apres",
+    "id": "jean-moulin-1943",
+    "texte": "Comment ses opposants s’unissent-ils en France occupée ?"
+   },
+   {
+    "type": "avant",
+    "id": "front-populaire-1936",
+    "texte": "Quelle majorité avait gagné les élections de cette Chambre, en 1936 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "gouvernement de Vichy",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/gouvernement_de_Vichy/148768",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Vote des pleins pouvoirs constituants à Philippe Pétain",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Vote_des_pleins_pouvoirs_constituants_%C3%A0_Philippe_P%C3%A9tain",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "churchill-1940",
+  "annee": 1940,
+  "periode": "1939-1945",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Que promet Winston Churchill aux Britanniques en devenant Premier ministre, en mai 1940 ?",
+  "choix": [
+   "« Du sang, du labeur, des larmes et de la sueur »",
+   "« La paix pour notre époque »",
+   "« Une victoire avant Noël »",
+   "« Un accord honorable avec l’Allemagne »"
+  ],
+  "contexte": "Il prononce ce discours aux Communes le 13 mai 1940, trois jours après l’attaque allemande à l’ouest. Il remplace Neville Chamberlain, qui avait signé les accords de Munich. Dès juin, la défaite de la France laisse le Royaume-Uni presque seul face à Hitler en Europe.",
+  "carte": {
+   "pays": [
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -0.12,
+     51.5,
+     "Londres"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "munich-1938",
+    "texte": "Deux ans plus tôt, quel pays Londres avait-il abandonné à Hitler ?"
+   },
+   {
+    "type": "apres",
+    "id": "bataille-angleterre-1940",
+    "texte": "Comment Hitler essaie-t-il ensuite de faire plier le pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "rideau-de-fer",
+    "texte": "Après la guerre, quelle expression devient célèbre pour décrire l’Europe divisée ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Sir Winston Churchill",
+    "editeur": "Gouvernement du Royaume-Uni (en anglais)",
+    "url": "https://www.gov.uk/government/history/past-prime-ministers/winston-churchill",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "sir Winston Leonard Spencer Churchill",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/sir_Winston_Leonard_Spencer_Churchill/113615",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Du sang, du labeur, des larmes et de la sueur",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Du_sang,_du_labeur,_des_larmes_et_de_la_sueur",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "bataille-angleterre-1940",
+  "annee": 1940,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Comment l’Allemagne tente-t-elle de vaincre le Royaume-Uni pendant l’été 1940 ?",
+  "choix": [
+   "Par une bataille aérienne",
+   "Par un débarquement à Douvres",
+   "Par un blocus de Gibraltar",
+   "Par une attaque depuis l’Irlande"
+  ],
+  "contexte": "La bataille d’Angleterre oppose la Luftwaffe à la Royal Air Force, aidée par ses radars. Hitler repousse son projet de débarquement en septembre. L’aviation allemande bombarde alors les villes, surtout Londres : c’est le « Blitz », qui dure jusqu’en mai 1941. C’est le premier grand échec de Hitler.",
+  "carte": {
+   "pays": [
+    "GBR",
+    "DEU",
+    "FRA"
+   ],
+   "lieux": [
+    [
+     -0.12,
+     51.5,
+     "Londres"
+    ],
+    [
+     -1.51,
+     52.41,
+     "Coventry"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "churchill-1940",
+    "texte": "Dans quel état d’esprit le pays abordait-il cette bataille ?"
+   },
+   {
+    "type": "apres",
+    "id": "barbarossa-1941",
+    "texte": "Après cet échec, contre qui Hitler se tourne-t-il ?"
+   },
+   {
+    "type": "avant",
+    "id": "appel-18-juin",
+    "texte": "Quel général français venait de trouver refuge dans ce pays, et dans quelle ville ?"
+   },
+   {
+    "type": "apres",
+    "id": "beveridge-1942",
+    "texte": "Pendant la guerre, que préparent les Britanniques pour la paix ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "bataille d'Angleterre",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/bataille_d_Angleterre/105500",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "History of the Battle of Britain",
+    "editeur": "Royal Air Force Museum (en anglais)",
+    "url": "https://www.rafmuseum.org.uk/research/online-exhibitions/history-of-the-battle-of-britain/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Bataille d'Angleterre",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_d'Angleterre",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -4022,6 +5557,11 @@
     "type": "apres",
     "id": "hiroshima",
     "texte": "Comment se termine la guerre ouverte par cette attaque ?"
+   },
+   {
+    "type": "avant",
+    "id": "barbarossa-1941",
+    "texte": "La même année, quel front immense s’était ouvert en Europe ?"
    }
   ],
   "sources": [
@@ -4036,6 +5576,154 @@
     "titre": "Attaque de Pearl Harbor",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "barbarossa-1941",
+  "annee": 1941,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Quel pays l’Allemagne nazie envahit-elle le 22 juin 1941 ?",
+  "choix": [
+   "L’URSS",
+   "La Suisse",
+   "Le Royaume-Uni",
+   "La Turquie"
+  ],
+  "contexte": "L’opération Barbarossa engage plus de trois millions de soldats allemands : c’est la plus grande invasion terrestre de l’histoire. Hitler veut une guerre d’anéantissement contre les communistes et les Juifs. Derrière l’armée, des unités spéciales, les Einsatzgruppen, fusillent en masse les Juifs. L’avance est arrêtée devant Moscou en décembre.",
+  "carte": {
+   "pays": [
+    "RUS",
+    "DEU",
+    "UKR",
+    "BLR"
+   ],
+   "lieux": [
+    [
+     37.62,
+     55.75,
+     "Moscou"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "bataille-angleterre-1940",
+    "texte": "Quel pays Hitler n’avait-il pas réussi à vaincre un an plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "leningrad-1941",
+    "texte": "Quelle grande ville est bientôt encerclée ?"
+   },
+   {
+    "type": "apres",
+    "id": "pearl-harbor",
+    "texte": "Six mois plus tard, quelle attaque rend la guerre mondiale ?"
+   },
+   {
+    "type": "apres",
+    "id": "wannsee-1942",
+    "texte": "Que coordonnent les nazis six mois plus tard près de Berlin ?"
+   },
+   {
+    "type": "avant",
+    "id": "pacte-germano-sovietique",
+    "texte": "Quel accord Hitler trahit-il ?"
+   },
+   {
+    "type": "apres",
+    "id": "stalingrad",
+    "texte": "Où l’armée allemande subit-elle un grand désastre en 1943 ?"
+   },
+   {
+    "type": "avant",
+    "id": "grande-terreur-1937",
+    "texte": "Pourquoi l’armée soviétique manquait-elle d’officiers expérimentés ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Invasion of the Soviet Union, June 1941",
+    "editeur": "United States Holocaust Memorial Museum (en anglais)",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-the-soviet-union-june-1941",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "guerre germano-soviétique 1941-1945",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/guerre_germano-sovi%C3%A9tique/121238",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Opération Barbarossa",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Barbarossa",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "leningrad-1941",
+  "annee": 1941,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Combien de temps dure le siège de Leningrad par l’armée allemande, à partir de septembre 1941 ?",
+  "choix": [
+   "Près de 900 jours",
+   "Environ 30 jours",
+   "Environ 100 jours",
+   "Près de 2 000 jours"
+  ],
+  "contexte": "La ville, l’actuelle Saint-Pétersbourg, est presque coupée du monde. L’hiver, des camions passent sur la glace du lac Ladoga pour la ravitailler. Selon les estimations, de 500 000 à un million de civils meurent, surtout de faim et de froid. Le siège est levé en janvier 1944.",
+  "carte": {
+   "pays": [
+    "RUS"
+   ],
+   "lieux": [
+    [
+     30.32,
+     59.94,
+     "Leningrad"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "barbarossa-1941",
+    "texte": "Quelle invasion a mené les Allemands jusque-là ?"
+   },
+   {
+    "type": "apres",
+    "id": "stalingrad",
+    "texte": "Pendant ce siège, quelle bataille l’armée soviétique gagne-t-elle au sud ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Saint-Pétersbourg de 1914 à 1924 Petrograd et de 1924 à 1991 Leningrad",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/Saint-P%C3%A9tersbourg/142615",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Siège de Léningrad",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_L%C3%A9ningrad",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -4191,6 +5879,11 @@
     "type": "apres",
     "id": "eichmann-1961",
     "texte": "Un participant à cette réunion est jugé en 1961 : lequel ?"
+   },
+   {
+    "type": "avant",
+    "id": "barbarossa-1941",
+    "texte": "Où les massacres de masse avaient-ils déjà commencé ?"
    }
   ],
   "sources": [
@@ -4257,6 +5950,11 @@
     "type": "avant",
     "id": "dreyfus-1906",
     "texte": "Quelle affaire avait déjà révélé l’antisémitisme en France ?"
+   },
+   {
+    "type": "avant",
+    "id": "vichy-1940",
+    "texte": "D’où vient le régime au pouvoir au moment de cette rafle ?"
    }
   ],
   "sources": [
@@ -4429,12 +6127,81 @@
   ]
  },
  {
+  "id": "beveridge-1942",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 3,
+  "question": "Que propose le rapport Beveridge, publié à Londres en décembre 1942 ?",
+  "choix": [
+   "Une assurance sociale pour tous",
+   "Un débarquement en Normandie",
+   "La fin de l’Empire britannique",
+   "Le rationnement du charbon"
+  ],
+  "contexte": "L’économiste William Beveridge veut vaincre cinq « géants » : la misère, la maladie, l’ignorance, l’insalubrité et le chômage. Le rapport se vend à 500 000 exemplaires en pleine guerre. Il inspire la protection sociale britannique et influence d’autres pays.",
+  "carte": {
+   "pays": [
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -0.12,
+     51.5,
+     "Londres"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "bataille-angleterre-1940",
+    "texte": "Quelle épreuve le pays vient-il de traverser quand il imagine cet avenir ?"
+   },
+   {
+    "type": "apres",
+    "id": "nhs-1948",
+    "texte": "Six ans plus tard, quel grand service public naît de ces idées ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "cnr-1944",
+    "texte": "En France, que prépare aussi la Résistance en pleine guerre ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The foundation of the NHS",
+    "editeur": "The National Archives (en anglais)",
+    "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-foundation-of-the-nhs",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "lord William Henry Beveridge",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/lord_William_Henry_Beveridge/108757",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Rapport Beveridge",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Rapport_Beveridge",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "stalingrad",
   "annee": 1943,
   "periode": "1939-1945",
   "theme": "conflits",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Quelle bataille se termine le 2 février 1943 par la reddition des forces allemandes encerclées ?",
   "choix": [
    "Stalingrad",
@@ -4470,6 +6237,21 @@
     "type": "ailleurs",
     "id": "el-alamein-1942",
     "texte": "En Afrique, quel général allemand était battu au même moment ?"
+   },
+   {
+    "type": "apres",
+    "id": "attentat-1944",
+    "texte": "Après cette défaite, qui tente de tuer Hitler ?"
+   },
+   {
+    "type": "avant",
+    "id": "barbarossa-1941",
+    "texte": "Quand et comment cette guerre à l’est avait-elle commencé ?"
+   },
+   {
+    "type": "avant",
+    "id": "leningrad-1941",
+    "texte": "Au même moment, quelle autre ville soviétique résiste encerclée ?"
    }
   ],
   "sources": [
@@ -4584,6 +6366,11 @@
     "type": "avant",
     "id": "wannsee-1942",
     "texte": "Quel plan nazi condamnait le ghetto ?"
+   },
+   {
+    "type": "apres",
+    "id": "brandt-1970",
+    "texte": "Trente ans plus tard, comment un chancelier allemand rend-il hommage à ces morts ?"
    }
   ],
   "sources": [
@@ -4598,6 +6385,79 @@
     "titre": "Soulèvement du ghetto de Varsovie",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Soul%C3%A8vement_du_ghetto_de_Varsovie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "jean-moulin-1943",
+  "annee": 1943,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Qui préside, à Paris, la première réunion du Conseil national de la Résistance, en mai 1943 ?",
+  "choix": [
+   "Jean Moulin",
+   "Georges Bidault",
+   "Guy Môquet",
+   "Pierre Brossolette"
+  ],
+  "contexte": "Ancien préfet, il a été chargé par de Gaulle d’unir les mouvements de résistance, les partis et les syndicats. Il est arrêté près de Lyon le 21 juin 1943, torturé par la Gestapo de Klaus Barbie, et meurt lors de son transfert en Allemagne. Ses cendres présumées entrent au Panthéon en 1964.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     2.33,
+     48.85,
+     "Paris"
+    ],
+    [
+     4.83,
+     45.8,
+     "Caluire"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "vichy-1940",
+    "texte": "Contre quel régime ces résistants se battent-ils ?"
+   },
+   {
+    "type": "apres",
+    "id": "cnr-1944",
+    "texte": "Que prépare ce conseil pour l’après-guerre ?"
+   },
+   {
+    "type": "avant",
+    "id": "appel-18-juin",
+    "texte": "Trois ans plus tôt, d’où était parti le premier appel à résister ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Jean Moulin",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Jean_Moulin/126779",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Conseil national de la Résistance",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Conseil_national_de_la_R%C3%A9sistance",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Jean Moulin",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Jean_Moulin",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -4674,6 +6534,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Dans quelle région de France les Alliés débarquent-ils le 6 juin 1944 ?",
   "choix": [
    "La Normandie",
@@ -4714,6 +6575,11 @@
     "type": "avant",
     "id": "appel-18-juin",
     "texte": "D’où avait été lancé l’appel à résister, quatre ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "cnr-1944",
+    "texte": "Quelles réformes la Résistance prépare-t-elle avant même la libération ?"
    }
   ],
   "sources": [
@@ -4728,6 +6594,228 @@
     "titre": "Débarquement de Normandie",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "cnr-1944",
+  "annee": 1944,
+  "periode": "1939-1945",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que prévoit le programme adopté en mars 1944 par le Conseil national de la Résistance ?",
+  "choix": [
+   "Une sécurité sociale pour tous les Français",
+   "Le retour de la monarchie",
+   "L’indépendance de l’Algérie",
+   "La création de l’euro"
+  ],
+  "contexte": "Rédigé dans la clandestinité, le texte s’intitule « Les Jours heureux ». Il demande aussi le retour des libertés et la nationalisation de l’énergie et des grandes banques. La Sécurité sociale est créée par des ordonnances d’octobre 1945.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "jean-moulin-1943",
+    "texte": "Qui avait réuni ce conseil pour la première fois ?"
+   },
+   {
+    "type": "apres",
+    "id": "vote-femmes-france-1944",
+    "texte": "Le mois suivant, qui obtient enfin le droit de voter ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "beveridge-1942",
+    "texte": "À Londres, quel rapport avait déjà ouvert la voie ?"
+   },
+   {
+    "type": "apres",
+    "id": "debarquement-1944",
+    "texte": "Trois mois plus tard, où commence la libération du pays ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "nhs-1948",
+    "texte": "Au Royaume-Uni, quel service naît du même espoir d’après-guerre ?"
+   },
+   {
+    "type": "avant",
+    "id": "conges-payes-1936",
+    "texte": "Quel droit les salariés avaient-ils déjà gagné avant la guerre ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "CNR sigle de Conseil national de la Résistance",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/CNR/114439",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "sécurité sociale",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/s%C3%A9curit%C3%A9_sociale/90924",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Programme du Conseil national de la Résistance",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Programme_du_Conseil_national_de_la_R%C3%A9sistance",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "vote-femmes-france-1944",
+  "annee": 1944,
+  "periode": "1939-1945",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Quand les Françaises obtiennent-elles le droit de vote ?",
+  "choix": [
+   "En 1944",
+   "En 1918",
+   "En 1936",
+   "En 1968"
+  ],
+  "contexte": "L’ordonnance du 21 avril 1944 est signée à Alger par le gouvernement provisoire du général de Gaulle. Les femmes votent pour la première fois aux élections municipales d’avril 1945. Avant la guerre, la Chambre des députés avait plusieurs fois voté pour, mais le Sénat avait bloqué la réforme.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     3.06,
+     36.75,
+     "Alger"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "cnr-1944",
+    "texte": "Quel programme la Résistance vient-elle d’adopter pour l’après-guerre ?"
+   },
+   {
+    "type": "apres",
+    "id": "neuwirth-1967",
+    "texte": "Vingt-trois ans plus tard, quel nouveau droit concerne leur corps ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "vote-femmes-uk-1918",
+    "texte": "Et au Royaume-Uni, qui avait pu voter dès 1918 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "suisse-femmes-1971",
+    "texte": "En Suisse, combien de temps les femmes doivent-elles encore attendre ?"
+   },
+   {
+    "type": "apres",
+    "id": "parite-2000",
+    "texte": "Un demi-siècle plus tard, qu’impose une nouvelle loi aux partis politiques ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Chronologie des droits des femmes",
+    "editeur": "Vie publique",
+    "url": "https://www.vie-publique.fr/eclairage/19590-chronologie-des-droits-des-femmes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Droit de vote des femmes#France",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Droit_de_vote_des_femmes%23France",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "attentat-1944",
+  "annee": 1944,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Qui dépose une bombe pour tuer Hitler le 20 juillet 1944 ?",
+  "choix": [
+   "L’officier allemand Claus von Stauffenberg",
+   "Le résistant français Jean Moulin",
+   "L’étudiante Sophie Scholl",
+   "Un espion britannique"
+  ],
+  "contexte": "L’attentat a lieu au quartier général de Hitler, en Prusse-Orientale, dans l’actuelle Pologne. Hitler n’est que blessé et le coup d’État prévu à Berlin échoue dans la journée. Stauffenberg est fusillé le soir même, et les conjurés sont traqués.",
+  "carte": {
+   "pays": [
+    "DEU",
+    "POL"
+   ],
+   "lieux": [
+    [
+     21.5,
+     54.08,
+     "Quartier général de Hitler"
+    ],
+    [
+     13.4,
+     52.52,
+     "Berlin"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "stalingrad",
+    "texte": "Quelle défaite avait convaincu des officiers que la guerre était perdue ?"
+   },
+   {
+    "type": "apres",
+    "id": "auschwitz-1945",
+    "texte": "Six mois plus tard, quels crimes de ce régime le monde découvre-t-il en Pologne ?"
+   },
+   {
+    "type": "avant",
+    "id": "hitler-1933",
+    "texte": "Comment cet homme était-il arrivé au pouvoir ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The July 20, 1944, Plot to Assassinate Adolf Hitler",
+    "editeur": "United States Holocaust Memorial Museum (en anglais)",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/the-july-20-1944-plot-to-assassinate-adolf-hitler",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Claus comte Schenk von Stauffenberg",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Claus_comte_Schenk_von_Stauffenberg/145153",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Complot du 20 juillet 1944",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Complot_du_20_juillet_1944",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -4947,6 +7035,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Quelle armée libère le camp d’Auschwitz, le 27 janvier 1945 ?",
   "choix": [
    "L’armée soviétique",
@@ -4992,6 +7081,16 @@
     "type": "apres",
     "id": "israel-1948",
     "texte": "Trois ans après, qui proclame un État pour les Juifs ?"
+   },
+   {
+    "type": "apres",
+    "id": "ivg-1975",
+    "texte": "Quelle loi une survivante de ce camp fait-elle voter trente ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "attentat-1944",
+    "texte": "Des Allemands avaient-ils essayé d’arrêter ce régime ?"
    }
   ],
   "sources": [
@@ -5127,6 +7226,11 @@
     "type": "apres",
     "id": "blocus-berlin",
     "texte": "L’Allemagne occupée se divise : comment ravitaille-t-on Berlin-Ouest ?"
+   },
+   {
+    "type": "apres",
+    "id": "deux-allemagnes-1949",
+    "texte": "Que devient ce pays occupé quatre ans plus tard ?"
    }
   ],
   "sources": [
@@ -5388,6 +7492,11 @@
     "type": "apres",
     "id": "mur-1961",
     "texte": "À Berlin, cette coupure devient un mur : pourquoi ?"
+   },
+   {
+    "type": "avant",
+    "id": "churchill-1940",
+    "texte": "Quel autre discours l’avait rendu célèbre en 1940 ?"
    }
   ],
   "sources": [
@@ -5611,6 +7720,11 @@
     "type": "apres",
     "id": "inde-pakistan-2025",
     "texte": "Ces deux États se battent-ils encore aujourd’hui ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "irlande-1921",
+    "texte": "En Europe, comment les Britanniques avaient-ils réglé la question de l’Irlande ?"
    }
   ],
   "sources": [
@@ -5865,6 +7979,7 @@
   "theme": "economie",
   "zone": "europe",
   "niveau": 2,
+  "repere": true,
   "question": "À quoi sert le plan Marshall, proposé par les États-Unis en juin 1947 ?",
   "choix": [
    "À aider l’Europe à se reconstruire",
@@ -5909,6 +8024,11 @@
     "type": "apres",
     "id": "ceca-1951",
     "texte": "Une fois aidés, que mettent en commun six pays d’Europe ?"
+   },
+   {
+    "type": "apres",
+    "id": "prague-1948",
+    "texte": "Huit mois plus tard, quel pays bascule de l’autre côté ?"
    }
   ],
   "sources": [
@@ -6143,6 +8263,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 2,
+  "repere": true,
   "question": "Comment les Occidentaux ravitaillent-ils Berlin-Ouest pendant le blocus soviétique de 1948-1949 ?",
   "choix": [
    "Par avion",
@@ -6183,6 +8304,16 @@
     "type": "apres",
     "id": "berlin-est-1953",
     "texte": "Et de l’autre côté de la ville, qui se révolte en 1953 ?"
+   },
+   {
+    "type": "apres",
+    "id": "deux-allemagnes-1949",
+    "texte": "Après ce blocus, que devient le reste du pays ?"
+   },
+   {
+    "type": "avant",
+    "id": "prague-1948",
+    "texte": "Quelques mois plus tôt, quel coup de force avait eu lieu à l’Est ?"
    }
   ],
   "sources": [
@@ -6328,6 +8459,160 @@
   ]
  },
  {
+  "id": "nhs-1948",
+  "annee": 1948,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 2,
+  "repere": true,
+  "question": "Quel service public britannique est créé le 5 juillet 1948 ?",
+  "choix": [
+   "Un service de santé gratuit pour tous, le NHS",
+   "Une chaîne de télévision, la BBC",
+   "Une armée de métier",
+   "Une compagnie nationale de chemin de fer"
+  ],
+  "contexte": "Le ministre travailliste Aneurin Bevan l’impose malgré l’opposition d’une partie des médecins. Le pays est le premier d’Occident à offrir des soins gratuits à toute sa population. Les travaillistes avaient battu Churchill aux élections de 1945.",
+  "carte": {
+   "pays": [
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -2.36,
+     53.46,
+     "Manchester"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "beveridge-1942",
+    "texte": "Quel rapport écrit pendant la guerre l’avait annoncé ?"
+   },
+   {
+    "type": "apres",
+    "id": "thatcher-1979",
+    "texte": "Trente ans plus tard, quelle dirigeante veut réduire le rôle de l’État ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "cnr-1944",
+    "texte": "En France, que promettait la Résistance pour l’après-guerre ?"
+   },
+   {
+    "type": "avant",
+    "id": "penicilline-1940",
+    "texte": "Quel progrès médical britannique venait de changer les hôpitaux ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The foundation of the NHS",
+    "editeur": "The National Archives (en anglais)",
+    "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-foundation-of-the-nhs",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "The founding of the NHS, 75 years on",
+    "editeur": "History of government, Royaume-Uni (en anglais)",
+    "url": "https://history.blog.gov.uk/2023/07/13/the-founding-of-the-nhs-75-%20years-on/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "National Health Service",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/National_Health_Service",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "prague-1948",
+  "annee": 1948,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 2,
+  "repere": true,
+  "question": "Qui prend le pouvoir en Tchécoslovaquie en février 1948, lors du « coup de Prague » ?",
+  "choix": [
+   "Les communistes",
+   "L’armée américaine",
+   "Les sociaux-démocrates",
+   "Le parti nazi"
+  ],
+  "contexte": "Leur chef, Klement Gottwald, profite de la démission de ministres non communistes et fait défiler des milices ouvrières. Le président Beneš cède. Ce coup de force, soutenu par l’URSS, inquiète beaucoup l’Ouest et pousse à créer une alliance militaire.",
+  "carte": {
+   "pays": [
+    "CZE",
+    "SVK"
+   ],
+   "lieux": [
+    [
+     14.42,
+     50.09,
+     "Prague"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "marshall-1947",
+    "texte": "Quelle offre américaine ce pays avait-il dû refuser ?"
+   },
+   {
+    "type": "apres",
+    "id": "blocus-berlin",
+    "texte": "Quelle autre crise éclate quelques mois plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "otan-1949",
+    "texte": "Quelle alliance militaire naît l’année suivante ?"
+   },
+   {
+    "type": "avant",
+    "id": "munich-1938",
+    "texte": "Dix ans plus tôt, comment ce pays avait-il déjà été sacrifié ?"
+   },
+   {
+    "type": "apres",
+    "id": "prague-1968",
+    "texte": "Vingt ans plus tard, qui tente de réformer ce régime ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "North Atlantic Treaty Organization, 1949",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1945-1952/nato",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Klement Gottwald",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Klement_Gottwald/121914",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Coup de Prague",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coup_de_Prague",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "otan-1949",
   "annee": 1949,
   "periode": "1946-1968",
@@ -6378,6 +8663,11 @@
     "type": "apres",
     "id": "otan-suede",
     "texte": "Qui rejoint cette alliance en 2024, 75 ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "prague-1948",
+    "texte": "Quel coup de force avait effrayé les Occidentaux ?"
    }
   ],
   "sources": [
@@ -6606,6 +8896,90 @@
   ]
  },
  {
+  "id": "deux-allemagnes-1949",
+  "annee": 1949,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Que devient l’Allemagne en 1949 ?",
+  "choix": [
+   "Deux États : la RFA à l’ouest et la RDA à l’est",
+   "Un seul État neutre",
+   "Un territoire dirigé par l’ONU",
+   "Une région de la Pologne"
+  ],
+  "contexte": "La République fédérale naît en mai dans les zones américaine, britannique et française, avec Bonn pour capitale. La République démocratique est créée en octobre dans la zone soviétique. Cette division, prévue pour être provisoire, dure quarante et un ans.",
+  "carte": {
+   "pays": [
+    "DEU"
+   ],
+   "lieux": [
+    [
+     7.1,
+     50.73,
+     "Bonn"
+    ],
+    [
+     13.45,
+     52.52,
+     "Berlin-Est"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "blocus-berlin",
+    "texte": "Quelle épreuve de force venait de se terminer à Berlin ?"
+   },
+   {
+    "type": "apres",
+    "id": "berlin-est-1953",
+    "texte": "Quatre ans plus tard, qui se révolte à l’Est ?"
+   },
+   {
+    "type": "avant",
+    "id": "potsdam-1945",
+    "texte": "Quatre ans plus tôt, que décident les vainqueurs pour l’Allemagne ?"
+   },
+   {
+    "type": "apres",
+    "id": "mur-1961",
+    "texte": "Pourquoi un mur est-il construit douze ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "reunification-1990",
+    "texte": "À quelle date cette division prend-elle fin ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Création de la République fédérale d'Allemagne",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/256",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Création de la République démocratique allemande",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/257",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Histoire de l'Allemagne depuis 1945",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_l'Allemagne_depuis_1945",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "coree-1950",
   "annee": 1950,
   "periode": "1946-1968",
@@ -6707,6 +9081,11 @@
     "type": "apres",
     "id": "elysee-1963",
     "texte": "Qui scelle ensuite l’amitié franco-allemande ?"
+   },
+   {
+    "type": "avant",
+    "id": "ruhr-1923",
+    "texte": "Avant de coopérer, quelle région industrielle les Français avaient-ils occupée ?"
    }
   ],
   "sources": [
@@ -7007,6 +9386,11 @@
     "type": "apres",
     "id": "mur-1961",
     "texte": "Après l’échec de la révolte, pourquoi élever un mur ?"
+   },
+   {
+    "type": "avant",
+    "id": "deux-allemagnes-1949",
+    "texte": "Comment était né l’État contre lequel on se révolte ?"
    }
   ],
   "sources": [
@@ -7694,6 +10078,11 @@
     "type": "apres",
     "id": "budapest-1956",
     "texte": "Ce discours réveille l’espoir à l’Est : où cela finit-il mal ?"
+   },
+   {
+    "type": "avant",
+    "id": "grande-terreur-1937",
+    "texte": "De quoi parlait-il dans ce discours ?"
    }
   ],
   "sources": [
@@ -7981,6 +10370,7 @@
   "theme": "economie",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Qu’instaure le traité signé à Rome le 25 mars 1957 par six pays européens ?",
   "choix": [
    "La Communauté économique européenne",
@@ -8211,6 +10601,11 @@
     "type": "apres",
     "id": "enfant-unique",
     "texte": "Vingt ans plus tard, quelle mesure prend-on sur les naissances ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "quinquennal-1928",
+    "texte": "De quel modèle soviétique Mao s’inspire-t-il d’abord ?"
    }
   ],
   "sources": [
@@ -8237,6 +10632,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 2,
+  "repere": true,
   "question": "Quel événement ramène Charles de Gaulle au pouvoir en France, en juin 1958 ?",
   "choix": [
    "Une insurrection à Alger",
@@ -8293,6 +10689,11 @@
     "type": "apres",
     "id": "mai-68",
     "texte": "Dix ans après, quel mouvement ébranle son pouvoir ?"
+   },
+   {
+    "type": "apres",
+    "id": "mitterrand-1981",
+    "texte": "Combien de temps faut-il à la gauche pour gagner la présidence de cette Ve République ?"
    }
   ],
   "sources": [
@@ -8780,6 +11181,11 @@
     "type": "apres",
     "id": "indira-gandhi-1984",
     "texte": "En Inde voisine, comment finit une autre Première ministre ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "thatcher-1979",
+    "texte": "En Europe, qui sera la première femme à ce poste au Royaume-Uni ?"
    }
   ],
   "sources": [
@@ -8824,6 +11230,11 @@
     "type": "apres",
     "id": "roe-1973",
     "texte": "Treize ans plus tard, quel droit la Cour suprême reconnaît-elle ?"
+   },
+   {
+    "type": "apres",
+    "id": "neuwirth-1967",
+    "texte": "En France, que change une loi sept ans plus tard ?"
    }
   ],
   "sources": [
@@ -8971,6 +11382,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Pourquoi l’Allemagne de l’Est construit-elle le mur de Berlin, en août 1961 ?",
   "choix": [
    "Pour empêcher ses habitants de fuir à l’Ouest",
@@ -9011,6 +11423,16 @@
     "type": "apres",
     "id": "mur-de-berlin",
     "texte": "Quand ce mur tombe-t-il ?"
+   },
+   {
+    "type": "avant",
+    "id": "deux-allemagnes-1949",
+    "texte": "Quatre ans après sa défaite, qu’était devenue l’Allemagne ?"
+   },
+   {
+    "type": "apres",
+    "id": "brandt-1970",
+    "texte": "Comment un dirigeant de l’Ouest renoue-t-il ensuite avec l’Est ?"
    }
   ],
   "sources": [
@@ -10611,6 +13033,11 @@
     "type": "apres",
     "id": "tiananmen-1989",
     "texte": "Vingt ans plus tard, que réclame une autre jeunesse ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "grande-terreur-1937",
+    "texte": "En URSS, comment Staline avait-il éliminé ses rivaux ?"
    }
   ],
   "sources": [
@@ -11005,12 +13432,79 @@
   ]
  },
  {
+  "id": "neuwirth-1967",
+  "annee": 1967,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Qu’autorise la loi Neuwirth, votée en France en décembre 1967 ?",
+  "choix": [
+   "La contraception, dont la pilule",
+   "L’avortement",
+   "Le divorce par consentement mutuel",
+   "Le mariage civil"
+  ],
+  "contexte": "Une loi de 1920 interdisait jusque-là la vente et la publicité des moyens de contraception. Le texte est porté par Lucien Neuwirth, un député gaulliste. Son application traîne : certains décrets ne paraissent que plusieurs années plus tard.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "pilule-1960",
+    "texte": "Sept ans plus tôt, quel produit était arrivé sur le marché américain ?"
+   },
+   {
+    "type": "apres",
+    "id": "mai-68",
+    "texte": "Quelques mois plus tard, d’où part un grand mouvement de la jeunesse ?"
+   },
+   {
+    "type": "apres",
+    "id": "ivg-1975",
+    "texte": "Huit ans plus tard, quel droit une ministre fait-elle voter ?"
+   },
+   {
+    "type": "avant",
+    "id": "vote-femmes-france-1944",
+    "texte": "Quel droit politique les Françaises avaient-elles obtenu avant ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Chronologie des droits des femmes",
+    "editeur": "Vie publique",
+    "url": "https://www.vie-publique.fr/eclairage/19590-chronologie-des-droits-des-femmes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "contraception",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/contraception/36657",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Loi Neuwirth",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Loi_Neuwirth",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mai-68",
   "annee": 1968,
   "periode": "1946-1968",
   "theme": "regimes",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Dans quelle université commence le mouvement étudiant qui mène à Mai 68, en France ?",
   "choix": [
    "Nanterre",
@@ -11046,6 +13540,11 @@
     "type": "ailleurs",
     "id": "tlatelolco-1968",
     "texte": "Au Mexique, quel événement attendait le pays après le massacre des étudiants ?"
+   },
+   {
+    "type": "avant",
+    "id": "neuwirth-1967",
+    "texte": "Quelle loi venait déjà de bousculer la morale traditionnelle ?"
    }
   ],
   "sources": [
@@ -11118,6 +13617,11 @@
     "type": "apres",
     "id": "tchecoslovaquie-1993",
     "texte": "Que devient ce pays une fois libre ?"
+   },
+   {
+    "type": "avant",
+    "id": "prague-1948",
+    "texte": "Comment ce régime était-il arrivé au pouvoir ?"
    }
   ],
   "sources": [
@@ -11448,6 +13952,83 @@
   ]
  },
  {
+  "id": "brandt-1970",
+  "annee": 1970,
+  "periode": "1969-1991",
+  "theme": "diplomatie",
+  "zone": "europe",
+  "niveau": 2,
+  "repere": true,
+  "question": "Quel geste fait le chancelier ouest-allemand Willy Brandt à Varsovie, le 7 décembre 1970 ?",
+  "choix": [
+   "Il s’agenouille devant le monument du ghetto",
+   "Il déchire le traité de Versailles",
+   "Il traverse le mur à pied",
+   "Il refuse de serrer la main des dirigeants polonais"
+  ],
+  "contexte": "L’image fait le tour du monde et devient un symbole du repentir allemand. Brandt mène l’« Ostpolitik », une politique de dialogue avec l’Est : traités avec l’URSS et la Pologne, puis accord entre les deux Allemagnes. Lui-même avait fui le nazisme. Il reçoit le prix Nobel de la paix en 1971.",
+  "carte": {
+   "pays": [
+    "POL",
+    "DEU"
+   ],
+   "lieux": [
+    [
+     21.0,
+     52.25,
+     "Varsovie"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mur-1961",
+    "texte": "Quelle construction avait figé la division du pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "helsinki-1975",
+    "texte": "Quelle grande conférence prolonge cette détente en Europe ?"
+   },
+   {
+    "type": "avant",
+    "id": "ghetto-varsovie",
+    "texte": "Que s’était-il passé à cet endroit en avril 1943 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Attribution du prix Nobel de la paix au chancelier ouest-allemand Willy Brandt",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1771",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Willy Brandt, biographie",
+    "editeur": "NobelPrize.org (en anglais)",
+    "url": "https://www.nobelprize.org/prizes/peace/1971/brandt/biographical/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Karl Herbert Frahm dit Willy Brandt",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Karl_Herbert_Frahm_dit_Willy_Brandt/110006",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Willy Brandt",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Willy_Brandt",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "bangladesh-1971",
   "annee": 1971,
   "periode": "1969-1991",
@@ -11714,6 +14295,11 @@
     "type": "ailleurs",
     "id": "australie-vote-1902",
     "texte": "En Australie, toutes les femmes pouvaient-elles voter dès 1902 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "vote-femmes-france-1944",
+    "texte": "En France, à quelle époque les femmes ont-elles pu voter ?"
    }
   ],
   "sources": [
@@ -11832,6 +14418,11 @@
     "type": "ailleurs",
     "id": "octobre-1961",
     "texte": "À Paris, comment la police avait-elle réagi à une manifestation en 1961 ?"
+   },
+   {
+    "type": "avant",
+    "id": "irlande-1921",
+    "texte": "Un demi-siècle plus tôt, qu’avait décidé un traité pour cette île ?"
    }
   ],
   "sources": [
@@ -12174,6 +14765,11 @@
     "type": "avant",
     "id": "vote-femmes-usa",
     "texte": "Un demi-siècle plus tôt, que changeait l’amendement de 1920 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "ivg-1975",
+    "texte": "En France, qui défend une loi sur le même sujet ?"
    }
   ],
   "sources": [
@@ -12637,6 +15233,11 @@
     "type": "apres",
     "id": "catalogne-2017",
     "texte": "Quelle région, brimée sous Franco, veut partir en 2017 ?"
+   },
+   {
+    "type": "avant",
+    "id": "espagne-1936",
+    "texte": "Près de quarante ans plus tôt, quelle guerre avait déchiré le pays ?"
    }
   ],
   "sources": [
@@ -12693,6 +15294,11 @@
     "type": "apres",
     "id": "solidarnosc-1980",
     "texte": "Des opposants s’appuient sur Helsinki : que naît-il en Pologne ?"
+   },
+   {
+    "type": "avant",
+    "id": "brandt-1970",
+    "texte": "Qui avait déjà ouvert le dialogue avec l’Est ?"
    }
   ],
   "sources": [
@@ -13075,6 +15681,87 @@
     "titre": "Papouasie-Nouvelle-Guinée",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Papouasie-Nouvelle-Guin%C3%A9e",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "ivg-1975",
+  "annee": 1975,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Quelle ministre de la Santé fait voter la loi française qui autorise l’avortement, en 1975 ?",
+  "choix": [
+   "Simone Veil",
+   "Simone de Beauvoir",
+   "Édith Cresson",
+   "Gisèle Halimi"
+  ],
+  "contexte": "Rescapée d’Auschwitz, elle défend le texte devant une Assemblée presque entièrement masculine et subit des attaques très violentes. La loi, promulguée le 17 janvier 1975, est d’abord votée pour cinq ans, puis devient définitive en 1979. En mars 2024, la liberté d’avorter entre dans la Constitution.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     2.32,
+     48.86,
+     "Paris"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "neuwirth-1967",
+    "texte": "Huit ans plus tôt, quelle autre loi avait déjà bousculé la morale ?"
+   },
+   {
+    "type": "apres",
+    "id": "parite-2000",
+    "texte": "En 2000, quelle nouvelle règle change la composition de cette Assemblée ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "roe-1973",
+    "texte": "Aux États-Unis, que garantissait l’arrêt « Roe v. Wade » deux ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "auschwitz-1945",
+    "texte": "Dans quel camp cette ministre avait-elle été déportée, et qu’y trouve-t-on à sa libération ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Anniversaire de la loi Veil",
+    "editeur": "Assemblée nationale",
+    "url": "https://www2.assemblee-nationale.fr/14/evenements/2015/anniversaire-loi-veil",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Chronologie des droits des femmes",
+    "editeur": "Vie publique",
+    "url": "https://www.vie-publique.fr/eclairage/19590-chronologie-des-droits-des-femmes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Simone Veil",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Simone_Veil/148468",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Loi Veil",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Loi_Veil",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -13878,6 +16565,95 @@
   ]
  },
  {
+  "id": "thatcher-1979",
+  "annee": 1979,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Qui devient en mai 1979 la première femme Premier ministre du Royaume-Uni ?",
+  "choix": [
+   "Margaret Thatcher",
+   "Theresa May",
+   "Indira Gandhi",
+   "La reine Élisabeth II"
+  ],
+  "contexte": "La cheffe des conservateurs arrive dans un pays en crise, marqué par des grèves. Elle baisse les impôts directs, vend des entreprises publiques et affaiblit les syndicats. Ses partisans lui attribuent le redressement du pays ; ses adversaires, le chômage et les inégalités. Elle démissionne en 1990.",
+  "carte": {
+   "pays": [
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -0.12,
+     51.5,
+     "Londres"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "nhs-1948",
+    "texte": "Quel service public créé après la guerre survit à ses réformes ?"
+   },
+   {
+    "type": "apres",
+    "id": "malouines-1982",
+    "texte": "Contre quel pays part-elle en guerre en 1982 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "mitterrand-1981",
+    "texte": "En France, qui arrive au pouvoir deux ans plus tard avec un programme opposé ?"
+   },
+   {
+    "type": "apres",
+    "id": "mineurs-1984",
+    "texte": "Quel long conflit social l’oppose aux syndicats ?"
+   },
+   {
+    "type": "apres",
+    "id": "tunnel-1994",
+    "texte": "Quel ouvrage géant est inauguré quatre ans après son départ ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "bandaranaike-1960",
+    "texte": "Quel pays avait été le premier du monde à choisir une femme Premier ministre ?"
+   },
+   {
+    "type": "avant",
+    "id": "vote-femmes-uk-1918",
+    "texte": "Depuis quand les femmes votaient-elles dans ce pays ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Élection au Royaume-Uni d'un gouvernement conservateur dirigé par Margaret Thatcher",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/212",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Baroness Margaret Thatcher",
+    "editeur": "Gouvernement du Royaume-Uni (en anglais)",
+    "url": "https://www.gov.uk/government/history/past-prime-ministers/margaret-thatcher",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Margaret Thatcher",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Margaret_Thatcher",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "iran-irak-1980",
   "annee": 1980,
   "periode": "1969-1991",
@@ -14331,6 +17107,11 @@
     "type": "apres",
     "id": "peine-de-mort-2007",
     "texte": "Pourrait-on revenir en arrière ? La décision de 2007"
+   },
+   {
+    "type": "avant",
+    "id": "mitterrand-1981",
+    "texte": "Quel président vient d’arriver au pouvoir avec cette promesse ?"
    }
   ],
   "sources": [
@@ -14345,6 +17126,85 @@
     "titre": "Peine de mort en France",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Peine_de_mort_en_France",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "mitterrand-1981",
+  "annee": 1981,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Qui est élu président de la République française le 10 mai 1981 ?",
+  "choix": [
+   "François Mitterrand",
+   "Valéry Giscard d’Estaing",
+   "Jacques Chirac",
+   "Georges Marchais"
+  ],
+  "contexte": "Il bat le président sortant avec 51,8 % des voix et devient le premier président socialiste de la Ve République. Son premier gouvernement nationalise des banques et de grandes entreprises, puis passe à la rigueur économique en 1983. Réélu en 1988, il reste quatorze ans au pouvoir.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     2.35,
+     48.86,
+     "Paris"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "de-gaulle-1958",
+    "texte": "Quelle crise avait donné naissance à la Ve République ?"
+   },
+   {
+    "type": "apres",
+    "id": "peine-de-mort-1981",
+    "texte": "Quelle grande réforme son ministre de la Justice défend-il la même année ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "thatcher-1979",
+    "texte": "Au Royaume-Uni, quelle dirigeante suit au même moment une politique opposée ?"
+   },
+   {
+    "type": "apres",
+    "id": "decentralisation-1982",
+    "texte": "L’année suivante, à qui donne-t-il de nouveaux pouvoirs ?"
+   },
+   {
+    "type": "apres",
+    "id": "maastricht-1992",
+    "texte": "Quel traité européen fait-il approuver par référendum en 1992 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Élection de François Mitterrand à la présidence de la République française",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/237",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Élection présidentielle française de 1981",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1981",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "François Mitterrand",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -14500,6 +17360,11 @@
     "type": "avant",
     "id": "argentine-1976",
     "texte": "Quel régime voulait faire oublier ses crimes ? Les mères qui le dénoncent"
+   },
+   {
+    "type": "avant",
+    "id": "thatcher-1979",
+    "texte": "Quelle dirigeante britannique mène cette guerre ?"
    }
   ],
   "sources": [
@@ -14514,6 +17379,64 @@
     "titre": "Guerre des Malouines",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Guerre_des_Malouines",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "decentralisation-1982",
+  "annee": 1982,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "À qui les lois Defferre de 1982 donnent-elles plus de pouvoir en France ?",
+  "choix": [
+   "Aux communes, départements et régions",
+   "Aux préfets",
+   "Au Conseil constitutionnel",
+   "Au Parlement européen"
+  ],
+  "contexte": "Gaston Defferre est alors ministre de l’Intérieur et maire de Marseille. Ces lois donnent aux élus locaux une autonomie jamais atteinte jusque-là dans un pays très centralisé à Paris.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     5.37,
+     43.3,
+     "Marseille"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mitterrand-1981",
+    "texte": "Quelle élection avait rendu cette réforme possible ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "décentralisation",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/d%C3%A9centralisation/40070",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Gaston Defferre",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Gaston_Defferre/111303",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Lois Defferre",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Lois_Defferre",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -14922,6 +17845,57 @@
     "titre": "Catastrophe de Bhopal",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Catastrophe_de_Bhopal",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "mineurs-1984",
+  "annee": 1984,
+  "periode": "1969-1991",
+  "theme": "economie",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Quels salariés britanniques font grève pendant un an, en 1984-1985, contre le gouvernement Thatcher ?",
+  "choix": [
+   "Les mineurs de charbon",
+   "Les dockers de Liverpool",
+   "Les médecins des hôpitaux",
+   "Les conducteurs du métro de Londres"
+  ],
+  "contexte": "Ils refusent la fermeture de puits annoncée par l’entreprise publique du charbon. Leur syndicat, dirigé par Arthur Scargill, finit par céder en mars 1985 sans rien obtenir. Ce conflit change profondément la place des syndicats dans le pays.",
+  "carte": {
+   "pays": [
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -1.47,
+     53.38,
+     "Sheffield"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "thatcher-1979",
+    "texte": "Qui dirige le pays pendant ce conflit ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Fin d'une grève des mineurs au Royaume-Uni",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/982",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Grève des mineurs britanniques de 1984-1985",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_des_mineurs_britanniques_de_1984-1985",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -15914,6 +18888,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "En quelle année le mur de Berlin tombe-t-il ?",
   "choix": [
    "1989",
@@ -16297,6 +19272,11 @@
     "type": "apres",
     "id": "maastricht-1992",
     "texte": "L’Europe se resserre autour de l’Allemagne : que crée-t-on ?"
+   },
+   {
+    "type": "avant",
+    "id": "deux-allemagnes-1949",
+    "texte": "Quarante et un ans plus tôt, qu’était devenu ce pays occupé ?"
    }
   ],
   "sources": [
@@ -16441,6 +19421,7 @@
   "theme": "independances",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Quel événement d’août 1991 accélère la disparition de l’URSS ?",
   "choix": [
    "Un coup d’État manqué contre Gorbatchev",
@@ -16503,6 +19484,16 @@
     "type": "apres",
     "id": "ukraine-2022",
     "texte": "Trente ans plus tard, quand Moscou attaque-t-il un pays né de cette chute ?"
+   },
+   {
+    "type": "avant",
+    "id": "urss-1922",
+    "texte": "Quand cet État avait-il été fondé, et par qui ?"
+   },
+   {
+    "type": "apres",
+    "id": "moscou-1993",
+    "texte": "Deux ans plus tard, comment traite-t-il son propre Parlement ?"
    }
   ],
   "sources": [
@@ -16536,6 +19527,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 2,
+  "repere": true,
   "question": "Quel pays éclate en plusieurs États, dans la guerre, à partir de juin 1991 ?",
   "choix": [
    "La Yougoslavie",
@@ -16659,6 +19651,7 @@
   "theme": "diplomatie",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Que crée le traité de Maastricht, signé en février 1992 ?",
   "choix": [
    "L’Union européenne",
@@ -16714,6 +19707,16 @@
     "type": "apres",
     "id": "brexit-2016",
     "texte": "Peut-on en sortir ? Le vote britannique de 2016"
+   },
+   {
+    "type": "avant",
+    "id": "mitterrand-1981",
+    "texte": "Quel président français défend ce traité ?"
+   },
+   {
+    "type": "apres",
+    "id": "tunnel-1994",
+    "texte": "Quel ouvrage relie bientôt deux de ses membres ?"
    }
   ],
   "sources": [
@@ -17333,6 +20336,67 @@
   ]
  },
  {
+  "id": "moscou-1993",
+  "annee": 1993,
+  "periode": "1992-2008",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 3,
+  "question": "Que fait le président russe Boris Eltsine face au Parlement révolté, en octobre 1993 ?",
+  "choix": [
+   "Il le fait bombarder par des chars",
+   "Il démissionne",
+   "Il demande l’aide de l’ONU",
+   "Il rétablit l’URSS"
+  ],
+  "contexte": "Le conflit portait sur les réformes économiques brutales et sur le partage du pouvoir. Eltsine avait dissous le Parlement sans en avoir le droit. Le gouvernement compte 187 morts. Une nouvelle Constitution, votée en décembre, donne au président russe des pouvoirs très étendus.",
+  "carte": {
+   "pays": [
+    "RUS"
+   ],
+   "lieux": [
+    [
+     37.57,
+     55.755,
+     "Maison Blanche de Moscou"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "urss-1991",
+    "texte": "Deux ans plus tôt, quel coup manqué avait fait de lui un héros ?"
+   },
+   {
+    "type": "apres",
+    "id": "tchetchenie-1994",
+    "texte": "L’année suivante, contre quelle république envoie-t-il l’armée ?"
+   },
+   {
+    "type": "apres",
+    "id": "poutine-1999",
+    "texte": "À qui laisse-t-il ces grands pouvoirs ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Bill Clinton, Boris Yeltsin and U.S.-Russian Relations",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1993-2000/clinton-yeltsin",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise constitutionnelle russe",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_constitutionnelle_russe",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "rwanda-1994",
   "annee": 1994,
   "periode": "1992-2008",
@@ -17445,6 +20509,11 @@
     "type": "apres",
     "id": "georgie-2008",
     "texte": "Où la Russie intervient-elle ensuite dans le Caucase ?"
+   },
+   {
+    "type": "avant",
+    "id": "moscou-1993",
+    "texte": "Un an plus tôt, comment avait-il réglé son conflit avec le Parlement ?"
    }
   ],
   "sources": [
@@ -17642,6 +20711,80 @@
     "titre": "Organisation mondiale du commerce",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "tunnel-1994",
+  "annee": 1994,
+  "periode": "1992-2008",
+  "theme": "economie",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Que relie le tunnel ouvert en mai 1994 sous la mer ?",
+  "choix": [
+   "La France et le Royaume-Uni",
+   "L’Espagne et le Maroc",
+   "L’Italie et la Sicile",
+   "Le Danemark et la Suède"
+  ],
+  "contexte": "La reine Élisabeth II et François Mitterrand l’inaugurent le 6 mai 1994. Long d’environ 50 km, il ne sert qu’aux trains. Il a coûté deux à trois fois plus cher que prévu, selon les calculs.",
+  "carte": {
+   "pays": [
+    "FRA",
+    "GBR"
+   ],
+   "lieux": [
+    [
+     1.81,
+     50.92,
+     "Coquelles"
+    ],
+    [
+     1.12,
+     51.1,
+     "Folkestone"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "maastricht-1992",
+    "texte": "Deux ans plus tôt, quelle organisation ces pays créent-ils avec leurs voisins ?"
+   },
+   {
+    "type": "apres",
+    "id": "brexit-2016",
+    "texte": "Vingt-deux ans plus tard, les Britanniques veulent-ils rester liés au continent ?"
+   },
+   {
+    "type": "avant",
+    "id": "thatcher-1979",
+    "texte": "Quelle Première ministre avait signé l’accord pour le construire ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Inauguration d'un tunnel reliant la France et le Royaume-Uni",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/985",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "tunnel sous la Manche",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/tunnel_sous_la_Manche/131443",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Tunnel sous la Manche",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Tunnel_sous_la_Manche",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -18327,6 +21470,11 @@
     "type": "apres",
     "id": "brexit-2016",
     "texte": "Quel vote rend de nouveau la frontière irlandaise sensible ?"
+   },
+   {
+    "type": "avant",
+    "id": "irlande-1921",
+    "texte": "En 1921, quel traité avait préparé ce long conflit ?"
    }
   ],
   "sources": [
@@ -18622,6 +21770,11 @@
     "type": "apres",
     "id": "ukraine-2022",
     "texte": "Quel jour lance-t-il l’invasion de l’Ukraine ?"
+   },
+   {
+    "type": "avant",
+    "id": "moscou-1993",
+    "texte": "D’où viennent les pouvoirs très forts du président russe ?"
    }
   ],
   "sources": [
@@ -18636,6 +21789,55 @@
     "titre": "Vladimir Poutine",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Vladimir_Poutine",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "parite-2000",
+  "annee": 2000,
+  "periode": "1992-2008",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "À quoi la loi française du 6 juin 2000 oblige-t-elle les partis politiques ?",
+  "choix": [
+   "À présenter autant de femmes que d’hommes",
+   "À publier le patrimoine de leurs élus",
+   "À limiter l’âge de leurs candidats",
+   "À organiser des primaires"
+  ],
+  "contexte": "On l’appelle la loi sur la parité. Aux municipales, aux régionales ou aux européennes, les listes qui ne la respectent pas sont refusées. Pour les législatives, les partis perdent seulement une partie de leur financement public.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "ivg-1975",
+    "texte": "Quelle ministre avait dû convaincre une Assemblée presque sans femmes ?"
+   },
+   {
+    "type": "avant",
+    "id": "vote-femmes-france-1944",
+    "texte": "Depuis quand les Françaises pouvaient-elles voter et être élues ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Chronologie des droits des femmes",
+    "editeur": "Vie publique",
+    "url": "https://www.vie-publique.fr/eclairage/19590-chronologie-des-droits-des-femmes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Loi tendant à favoriser l'égal accès des femmes et des hommes aux mandats électoraux et fonctions électives",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Loi_tendant_%C3%A0_favoriser_l'%C3%A9gal_acc%C3%A8s_des_femmes_et_des_hommes_aux_mandats_%C3%A9lectoraux_et_fonctions_%C3%A9lectives",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -19581,6 +22783,69 @@
   ]
  },
  {
+  "id": "voile-2004",
+  "annee": 2004,
+  "periode": "1992-2008",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Qu’interdit la loi française du 15 mars 2004 dans les écoles, collèges et lycées publics ?",
+  "choix": [
+   "Les signes religieux portés de façon ostensible",
+   "Les téléphones portables",
+   "Les cours de religion",
+   "Les uniformes"
+  ],
+  "contexte": "La loi vise les tenues qui font tout de suite reconnaître une religion, comme le voile islamique, la kippa ou une grande croix. Les signes discrets restent permis. Le débat était ouvert depuis 1989, quand des élèves de Creil avaient été exclues pour avoir refusé d’enlever leur voile en classe.",
+  "carte": {
+   "pays": [
+    "FRA"
+   ],
+   "lieux": [
+    [
+     2.48,
+     49.26,
+     "Creil"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "laicite-1905",
+    "texte": "De quelle grande loi ce débat sur l’école est-il l’héritier ?"
+   },
+   {
+    "type": "apres",
+    "id": "caricatures-2005",
+    "texte": "L’année suivante, quelle affaire relance le débat sur la religion en Europe ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Loi du 15 mars 2004 (texte du Journal officiel)",
+    "editeur": "Université de Trèves",
+    "url": "https://www.uni-trier.de/universitaet/fachbereiche-faecher/fachbereich-v/forschung/ievr/forschungsschwerpunkte/staatskirchenrecht/frankreich/loi-15-mars-2004",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "laïcité",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/la%C3%AFcit%C3%A9/64364",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Loi sur les signes religieux dans les écoles publiques françaises",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Loi_sur_les_signes_religieux_dans_les_%C3%A9coles_publiques_fran%C3%A7aises",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "hariri-2005",
   "annee": 2005,
   "periode": "1992-2008",
@@ -19855,6 +23120,11 @@
     "type": "apres",
     "id": "charlie-2015",
     "texte": "Quel journal français, qui les avait reproduites, est attaqué ?"
+   },
+   {
+    "type": "avant",
+    "id": "voile-2004",
+    "texte": "Un an plus tôt, qu’avait décidé la France pour ses écoles publiques ?"
    }
   ],
   "sources": [
@@ -22059,6 +25329,7 @@
   "theme": "diplomatie",
   "zone": "europe",
   "niveau": 2,
+  "repere": true,
   "question": "En juin 2016, quelle part des votants britanniques choisit de quitter l’Union européenne ?",
   "choix": [
    "Environ 52 %",
@@ -22082,6 +25353,11 @@
     "type": "avant",
     "id": "maastricht-1992",
     "texte": "Quel traité, critiqué à Londres, avait tout changé en 1992 ?"
+   },
+   {
+    "type": "avant",
+    "id": "tunnel-1994",
+    "texte": "Quel grand ouvrage avait été inauguré vingt-deux ans plus tôt ?"
    }
   ],
   "sources": [
@@ -22236,6 +25512,11 @@
     "type": "ailleurs",
     "id": "quebec-1995",
     "texte": "Au Canada, qu’avaient répondu les Québécois ?"
+   },
+   {
+    "type": "avant",
+    "id": "espagne-1936",
+    "texte": "Quelle guerre avait mis fin à l’autonomie de cette région ?"
    }
   ],
   "sources": [
@@ -23307,6 +26588,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Quel jour la Russie lance-t-elle l’invasion à grande échelle de l’Ukraine ?",
   "choix": [
    "Le 24 février 2022",
