@@ -884,6 +884,62 @@
   ]
  },
  {
+  "id": "ford-1908",
+  "annee": 1908,
+  "periode": "1901-1918",
+  "theme": "economie",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "question": "Quelle automobile, lancée aux États-Unis en 1908, devient la première voiture accessible au plus grand nombre ?",
+  "choix": [
+   "La Ford T",
+   "La Rolls-Royce",
+   "La Coccinelle",
+   "La Cadillac"
+  ],
+  "contexte": "Henry Ford baisse les prix en standardisant les pièces, puis en organisant le travail à la chaîne. Plus de 15 millions d’exemplaires sont construits jusqu’en 1927. Cette méthode, le « fordisme », est reprise dans le monde entier. Elle rend aussi le travail très répétitif.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -83.05,
+     42.33,
+     "Détroit"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "krach-1929",
+    "texte": "Vingt et un ans plus tard, comment finit cette période de prospérité ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "quinquennal-1928",
+    "texte": "En URSS, quelle autre voie vers la grande industrie est choisie ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "fordisme de H Ford nom propre",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/fordisme/52975",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Ford T",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ford_T",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "electorats-1909",
   "annee": 1909,
   "periode": "1901-1918",
@@ -2431,6 +2487,7 @@
   "theme": "conflits",
   "zone": "amerique-nord",
   "niveau": 2,
+  "repere": true,
   "question": "Qu’est-ce qui pousse surtout les États-Unis à entrer dans la Première Guerre mondiale, en avril 1917 ?",
   "choix": [
    "La guerre sous-marine menée par l’Allemagne",
@@ -2547,6 +2604,11 @@
     "type": "apres",
     "id": "pcc-1921",
     "texte": "En Chine, quel parti s’en inspire quatre ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "winnipeg-1919",
+    "texte": "Deux ans plus tard, au Canada, quel événement fait craindre la contagion ?"
    }
   ],
   "sources": [
@@ -2561,6 +2623,62 @@
     "titre": "Révolution russe",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_russe",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "conscription-canada-1917",
+  "annee": 1917,
+  "periode": "1901-1918",
+  "theme": "conflits",
+  "zone": "amerique-nord",
+  "niveau": 3,
+  "question": "Pourquoi la loi sur le service militaire obligatoire divise-t-elle le Canada en 1917 ?",
+  "choix": [
+   "La plupart des Canadiens français y sont opposés",
+   "Elle ne concerne que les femmes",
+   "Elle impose de combattre les États-Unis",
+   "Elle interdit de parler anglais"
+  ],
+  "contexte": "Le Canada combat aux côtés du Royaume-Uni et manque de volontaires. Beaucoup de francophones, mais aussi des agriculteurs et des syndicats, refusent cette guerre qu’ils jugent lointaine. La loi passe malgré tout. La blessure entre anglophones et francophones reste longtemps ouverte.",
+  "carte": {
+   "pays": [
+    "CAN"
+   ],
+   "lieux": [
+    [
+     -71.21,
+     46.81,
+     "Québec"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "versailles-1919",
+    "texte": "Deux ans plus tard, où le Canada signe-t-il en son propre nom ?"
+   },
+   {
+    "type": "apres",
+    "id": "revolution-tranquille-1960",
+    "texte": "Quarante ans plus tard, comment les francophones s’affirment-ils au Québec ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Conscription, 1917",
+    "editeur": "Musée canadien de la guerre (en anglais)",
+    "url": "https://www.warmuseum.ca/firstworldwar/history/life-at-home-during-the-war/recruitment-and-conscription/conscription-1917/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise de la conscription (1917-1918)",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_de_la_conscription_(1917-1918)",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -3064,6 +3182,11 @@
     "type": "avant",
     "id": "quatre-mai-1919",
     "texte": "En Chine, qu’est-ce qui avait fait descendre les étudiants dans la rue un mois plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "conscription-canada-1917",
+    "texte": "Quel effort de guerre très contesté le Canada avait-il fourni ?"
    }
   ],
   "sources": [
@@ -3506,6 +3629,57 @@
   ]
  },
  {
+  "id": "winnipeg-1919",
+  "annee": 1919,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 3,
+  "question": "Que font environ 30 000 travailleurs de Winnipeg, au Canada, en mai 1919 ?",
+  "choix": [
+   "Une grève générale de six semaines",
+   "Une marche vers les États-Unis",
+   "Le siège de la Banque du Canada",
+   "Une course de charité"
+  ],
+  "contexte": "Ils demandent de meilleurs salaires et le droit de négocier ensemble. Les autorités, qui craignent une révolution comme en Russie, arrêtent les meneurs. Le 21 juin, la police charge les manifestants : deux personnes meurent. Ce « samedi sanglant » marque l’histoire du mouvement ouvrier canadien.",
+  "carte": {
+   "pays": [
+    "CAN"
+   ],
+   "lieux": [
+    [
+     -97.14,
+     49.9,
+     "Winnipeg"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "revolution-russe",
+    "texte": "Quelle révolution faisait peur aux autorités ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The Winnipeg General Strike",
+    "editeur": "Musée canadien pour les droits de la personne (en anglais)",
+    "url": "https://humanrights.ca/story/winnipeg-general-strike",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Grève générale de Winnipeg",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_g%C3%A9n%C3%A9rale_de_Winnipeg",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "sdn-etats-unis",
   "annee": 1920,
   "periode": "1919-1938",
@@ -3567,6 +3741,11 @@
     "type": "apres",
     "id": "charte-onu",
     "texte": "Où prépare-t-on l’organisation qui remplace la SDN ?"
+   },
+   {
+    "type": "apres",
+    "id": "quotas-1924",
+    "texte": "Quatre ans plus tard, quelle autre porte le pays ferme-t-il ?"
    }
   ],
   "sources": [
@@ -3636,6 +3815,16 @@
     "type": "ailleurs",
     "id": "suffrage-japon-1925",
     "texte": "Au Japon, à qui étend-on le vote cinq ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "prohibition-1920",
+    "texte": "La même année, quelle interdiction entre aussi dans la Constitution ?"
+   },
+   {
+    "type": "apres",
+    "id": "personnes-1929",
+    "texte": "Neuf ans plus tard, quelle victoire remportent des Canadiennes ?"
    }
   ],
   "sources": [
@@ -3810,6 +3999,69 @@
     "titre": "Mouvement de non-coopération",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Mouvement_de_non-coop%C3%A9ration",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "prohibition-1920",
+  "annee": 1920,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 1,
+  "question": "Quel produit les États-Unis interdisent-ils de fabriquer et de vendre de 1920 à 1933 ?",
+  "choix": [
+   "L’alcool",
+   "Le tabac",
+   "Le café",
+   "Les armes à feu"
+  ],
+  "contexte": "C’est la « Prohibition ». Ses partisans espéraient faire reculer la violence et la misère. Mais la contrebande et les bars clandestins enrichissent des gangsters comme Al Capone, à Chicago. L’interdiction, inscrite dans la Constitution, est abolie en 1933.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -87.63,
+     41.88,
+     "Chicago"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "vote-femmes-usa",
+    "texte": "La même année, quel autre amendement change la Constitution ?"
+   },
+   {
+    "type": "apres",
+    "id": "new-deal-1933",
+    "texte": "Treize ans plus tard, quel grand programme lance un nouveau président ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The Volstead Act",
+    "editeur": "Archives nationales des États-Unis (en anglais)",
+    "url": "https://www.archives.gov/education/lessons/volstead-act",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Alphonse Capone dit Al Capone",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Alphonse_Capone_dit_Al_Capone/111637",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Prohibition",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Prohibition",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -4721,6 +4973,73 @@
   ]
  },
  {
+  "id": "quotas-1924",
+  "annee": 1924,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que font les États-Unis avec la loi de 1924 sur l’immigration ?",
+  "choix": [
+   "Ils limitent l’immigration par des quotas selon le pays d’origine",
+   "Ils ouvrent leurs frontières à tous",
+   "Ils expulsent les Irlandais",
+   "Ils interdisent de quitter le pays"
+  ],
+  "contexte": "Les quotas favorisent les Britanniques et les Européens de l’Ouest, au détriment de ceux du Sud et de l’Est. Les Asiatiques sont exclus, ce qui choque le Japon. Ce système reste en place jusqu’en 1965.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -74.04,
+     40.7,
+     "Ellis Island"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "sdn-etats-unis",
+    "texte": "Quel autre signe de repli avait précédé cette loi ?"
+   },
+   {
+    "type": "apres",
+    "id": "scopes-1925",
+    "texte": "L’année suivante, quel procès passionne tout le pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "decret-9066",
+    "texte": "Dix-huit ans plus tard, quelle minorité subit la méfiance de l’État ?"
+   },
+   {
+    "type": "apres",
+    "id": "immigration-1965",
+    "texte": "Quarante et un ans plus tard, qu’est-ce qui change ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The Immigration Act of 1924",
+    "editeur": "Office of the Historian, États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1921-1936/immigration-act",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Immigration and Nationality Act of 1965",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Immigration_and_Nationality_Act_of_1965",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "pahlavi-1925",
   "annee": 1925,
   "periode": "1919-1938",
@@ -4855,6 +5174,62 @@
     "titre": "Démocratie Taishō",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/D%C3%A9mocratie_Taish%C5%8D",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "scopes-1925",
+  "annee": 1925,
+  "periode": "1919-1938",
+  "theme": "sciences",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "question": "Pourquoi le professeur John Scopes est-il jugé dans le Tennessee, aux États-Unis, en 1925 ?",
+  "choix": [
+   "Il a enseigné la théorie de l’évolution",
+   "Il a refusé de saluer le drapeau",
+   "Il a caché un singe échappé d’un zoo",
+   "Il a parlé de la bombe atomique"
+  ],
+  "contexte": "Une loi de l’État interdisait de contredire le récit de la Bible sur la création de l’homme. Ce « procès du singe » est suivi dans tout le pays, notamment à la radio. Scopes est condamné à une amende de 100 dollars. La loi n’est abolie qu’en 1967.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -85.01,
+     35.49,
+     "Dayton"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "quotas-1924",
+    "texte": "L’année précédente, quelle loi montrait aussi une Amérique inquiète ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "genome-2003",
+    "texte": "Bien plus tard, quelle grande carte du vivant la science achève-t-elle ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "State of Tennessee v. Scopes",
+    "editeur": "ACLU, association américaine de défense des libertés (en anglais)",
+    "url": "https://www.aclu.org/documents/state-tennessee-v-scopes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Procès du singe",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_du_singe",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -5195,13 +5570,18 @@
    },
    {
     "type": "ailleurs",
-    "id": "grand-bond",
-    "texte": "En Chine, quelle politique imite ce modèle trente ans plus tard ?"
+    "id": "ford-1908",
+    "texte": "Aux États-Unis, quelle voiture avait montré la force de l’industrie privée ?"
    },
    {
     "type": "apres",
     "id": "grande-terreur-1937",
     "texte": "Comment Staline traite-t-il ensuite les responsables de son propre parti ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "grand-bond",
+    "texte": "En Chine, quelle politique imite ce modèle trente ans plus tard ?"
    }
   ],
   "sources": [
@@ -5292,6 +5672,7 @@
   "theme": "economie",
   "zone": "amerique-nord",
   "niveau": 1,
+  "repere": true,
   "question": "En quelle année a lieu le krach boursier qui précède la Grande Dépression ?",
   "choix": [
    "1929",
@@ -5332,6 +5713,16 @@
     "type": "avant",
     "id": "inflation-1923",
     "texte": "Quelle crise les Allemands venaient-ils déjà de vivre ?"
+   },
+   {
+    "type": "avant",
+    "id": "ford-1908",
+    "texte": "Quel objet symbolisait la consommation de masse avant la crise ?"
+   },
+   {
+    "type": "apres",
+    "id": "new-deal-1933",
+    "texte": "Quatre ans plus tard, comment l’État réagit-il ?"
    }
   ],
   "sources": [
@@ -5398,6 +5789,75 @@
     "titre": "Aba Women’s Riots, November-December 1929",
     "editeur": "BlackPast (en anglais)",
     "url": "https://www.blackpast.org/global-african-history/aba-womens-riots-november-december-1929/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "personnes-1929",
+  "annee": 1929,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 3,
+  "question": "Que décide la justice en octobre 1929, dans l’affaire dite « personne », au Canada ?",
+  "choix": [
+   "Les femmes sont des « personnes » et peuvent siéger au Sénat",
+   "Les étrangers peuvent voter",
+   "Les enfants ne peuvent plus travailler",
+   "Les entreprises ont une nationalité"
+  ],
+  "contexte": "La Cour suprême du Canada avait dit non en 1928. Cinq militantes, les « Célèbres cinq », font appel à Londres, qui avait encore le dernier mot. La décision ouvre le Sénat aux femmes.",
+  "carte": {
+   "pays": [
+    "CAN",
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -75.7,
+     45.42,
+     "Ottawa"
+    ],
+    [
+     -0.13,
+     51.5,
+     "Londres"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "vote-femmes-usa",
+    "texte": "Qu’avaient déjà obtenu les Américaines neuf ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "statut-westminster",
+    "texte": "Deux ans plus tard, quel pouvoir Londres abandonne-t-il aux dominions ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Affaire des femmes non reconnues civilement",
+    "editeur": "Parcs Canada",
+    "url": "https://www.pc.gc.ca/apps/dfhd/page_nhs_fra.aspx?id=1809",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Why the Persons Case Matters",
+    "editeur": "Sénat du Canada (en anglais)",
+    "url": "https://sencanada.ca/en/sencaplus/how-why/why-the-persons-case-matters/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Edwards c. Canada (P.g.)",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Edwards_c._Canada_(P.g.)",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -5592,6 +6052,16 @@
     "type": "avant",
     "id": "union-sud-africaine-1910",
     "texte": "Quand ce pays d’Afrique était-il devenu un dominion ?"
+   },
+   {
+    "type": "avant",
+    "id": "personnes-1929",
+    "texte": "Dans quelle affaire Londres avait-il encore tranché pour le Canada ?"
+   },
+   {
+    "type": "apres",
+    "id": "charte-canada-1982",
+    "texte": "Cinquante ans plus tard, que manquait-il encore au Canada ?"
    }
   ],
   "sources": [
@@ -5904,6 +6374,11 @@
     "type": "apres",
     "id": "attentat-1944",
     "texte": "Onze ans plus tard, qui tente de le tuer ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "new-deal-1933",
+    "texte": "Aux États-Unis, comment une démocratie répond-elle à la même crise ?"
    }
   ],
   "sources": [
@@ -5918,6 +6393,79 @@
     "titre": "Adolf Hitler",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Adolf_Hitler",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "new-deal-1933",
+  "annee": 1933,
+  "periode": "1919-1938",
+  "theme": "economie",
+  "zone": "amerique-nord",
+  "niveau": 1,
+  "repere": true,
+  "question": "Comment s’appelle le programme lancé par le président Roosevelt en 1933 contre la crise économique ?",
+  "choix": [
+   "Le New Deal",
+   "Le plan Marshall",
+   "Le Great Reset",
+   "La Nouvelle Frontière"
+  ],
+  "contexte": "Le pays compte environ 13 millions de chômeurs. L’État fédéral contrôle les banques, lance de grands travaux et aide les agriculteurs. Le chômage recule sans disparaître. C’est la première fois que l’État américain intervient autant dans l’économie.",
+  "debat": "Les historiens discutent encore de son efficacité : beaucoup pensent que la reprise complète est venue de la production de guerre après 1940.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -77.04,
+     38.9,
+     "Washington"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "krach-1929",
+    "texte": "Quel choc avait précipité le pays dans la crise ?"
+   },
+   {
+    "type": "apres",
+    "id": "social-security-1935",
+    "texte": "Quelle protection sociale est créée deux ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "hitler-1933",
+    "texte": "En Allemagne, qui arrive au pouvoir la même année, dans la même crise ?"
+   },
+   {
+    "type": "avant",
+    "id": "prohibition-1920",
+    "texte": "Quelle interdiction prend fin la même année ?"
+   },
+   {
+    "type": "apres",
+    "id": "reagan-1981",
+    "texte": "Près de cinquante ans plus tard, quel président veut faire l’inverse ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "New Deal",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/New_Deal/135106",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "New Deal",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/New_Deal",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -6198,6 +6746,67 @@
   ]
  },
  {
+  "id": "social-security-1935",
+  "annee": 1935,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 3,
+  "question": "Que crée le Social Security Act, signé par Roosevelt aux États-Unis en août 1935 ?",
+  "choix": [
+   "Des pensions de retraite et une assurance chômage",
+   "Des soins gratuits pour tous",
+   "Des écoles militaires",
+   "Une carte d’identité obligatoire"
+  ],
+  "contexte": "Avant cette loi, les personnes âgées pauvres dépendaient de leur famille, de la charité ou des villes. Des cotisations sur les salaires financent les retraites. L’assurance maladie n’en fait pas partie : une partie des Américains l’obtient en 1965.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -77.04,
+     38.9,
+     "Washington"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "new-deal-1933",
+    "texte": "Dans quel grand programme cette loi prend-elle place ?"
+   },
+   {
+    "type": "apres",
+    "id": "medicare-1965",
+    "texte": "Trente ans plus tard, comment cette protection est-elle complétée ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "front-populaire-1936",
+    "texte": "En France, quelles réformes sociales sont votées l’année suivante ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Social Security Act (1935)",
+    "editeur": "Archives nationales des États-Unis (en anglais)",
+    "url": "https://www.archives.gov/milestone-documents/social-security-act",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Social Security Act",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Social_Security_Act",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "front-populaire-1936",
   "annee": 1936,
   "periode": "1919-1938",
@@ -6235,6 +6844,11 @@
     "type": "apres",
     "id": "conges-payes-1936",
     "texte": "Que gagnent les salariés pour leurs vacances ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "social-security-1935",
+    "texte": "Aux États-Unis, quelle protection vient d’être créée un an plus tôt ?"
    },
    {
     "type": "apres",
@@ -6765,13 +7379,18 @@
    },
    {
     "type": "ailleurs",
-    "id": "revolution-culturelle",
-    "texte": "En Chine, comment Mao s’en prend-il aussi à son propre parti ?"
+    "id": "maccarthy-1950",
+    "texte": "Aux États-Unis, quelle autre campagne reposait sur le soupçon, avec bien moins de victimes ?"
    },
    {
     "type": "apres",
     "id": "khrouchtchev-1956",
     "texte": "Trois ans après la mort de Staline, que révèle son successeur ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "revolution-culturelle",
+    "texte": "En Chine, comment Mao s’en prend-il aussi à son propre parti ?"
    }
   ],
   "sources": [
@@ -7623,6 +8242,7 @@
   "theme": "conflits",
   "zone": "amerique-nord",
   "niveau": 1,
+  "repere": true,
   "question": "Dans quel archipel se trouve Pearl Harbor, attaqué par le Japon le 7 décembre 1941 ?",
   "choix": [
    "Hawaï",
@@ -7679,6 +8299,11 @@
     "type": "avant",
     "id": "marco-polo-1937",
     "texte": "Dans quelle guerre le Japon était-il déjà engagé depuis quatre ans ?"
+   },
+   {
+    "type": "apres",
+    "id": "manhattan-1942",
+    "texte": "L’année suivante, quel projet secret les États-Unis accélèrent-ils ?"
    }
   ],
   "sources": [
@@ -7876,6 +8501,11 @@
     "type": "apres",
     "id": "guadalcanal",
     "texte": "Et sur le front, où se battent alors Américains et Japonais ?"
+   },
+   {
+    "type": "avant",
+    "id": "quotas-1924",
+    "texte": "Quelle loi avait déjà visé les immigrés asiatiques ?"
    }
   ],
   "sources": [
@@ -8373,6 +9003,67 @@
     "titre": "Quit India",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Quit_India",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "manhattan-1942",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "sciences",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "question": "Que prépare en secret le « projet Manhattan », lancé par les États-Unis en 1942 ?",
+  "choix": [
+   "La bombe atomique",
+   "Le débarquement en Normandie",
+   "Une fusée vers la Lune",
+   "Un métro à New York"
+  ],
+  "contexte": "Plus de 130 000 personnes y participent, souvent sans connaître le but. Le physicien Robert Oppenheimer dirige le laboratoire de Los Alamos. Les États-Unis craignaient que l’Allemagne nazie y arrive avant eux. Le premier essai a lieu dans le désert le 16 juillet 1945.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -106.3,
+     35.88,
+     "Los Alamos"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "pearl-harbor",
+    "texte": "Quelle attaque avait fait entrer le pays dans la guerre ?"
+   },
+   {
+    "type": "apres",
+    "id": "hiroshima",
+    "texte": "À quoi ce projet aboutit-il trois ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "tnp-1968",
+    "texte": "Vingt-six ans plus tard, comment essaie-t-on de limiter ces armes ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Julius Robert Oppenheimer",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Julius_Robert_Oppenheimer/136196",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Projet Manhattan",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Projet_Manhattan",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -9158,6 +9849,11 @@
     "type": "apres",
     "id": "tokyo-1964",
     "texte": "Dix-neuf ans plus tard, comment le Japon montre-t-il sa renaissance ?"
+   },
+   {
+    "type": "avant",
+    "id": "manhattan-1942",
+    "texte": "D’où venait l’arme utilisée ce jour-là ?"
    }
   ],
   "sources": [
@@ -10825,6 +11521,11 @@
     "type": "apres",
     "id": "charte-liberte-1955",
     "texte": "Que répondent les opposants sept ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "brown-1954",
+    "texte": "Aux États-Unis, que décide la justice six ans plus tard ?"
    }
   ],
   "sources": [
@@ -11358,6 +12059,11 @@
     "type": "apres",
     "id": "sino-sovietique-1960",
     "texte": "Onze ans plus tard, que devient l’amitié avec Moscou ?"
+   },
+   {
+    "type": "apres",
+    "id": "maccarthy-1950",
+    "texte": "L’année suivante, quelle peur s’empare des États-Unis ?"
    }
   ],
   "sources": [
@@ -11729,6 +12435,11 @@
     "type": "apres",
     "id": "sommet-coree-2000",
     "texte": "Cinquante ans plus tard, quel geste d’apaisement font les deux camps ?"
+   },
+   {
+    "type": "avant",
+    "id": "maccarthy-1950",
+    "texte": "La même année, quelle campagne trouble la vie politique américaine ?"
    }
   ],
   "sources": [
@@ -11819,6 +12530,75 @@
     "titre": "Constitution de l'Inde",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Constitution_de_l'Inde",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "maccarthy-1950",
+  "annee": 1950,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "repere": true,
+  "question": "Qui le sénateur américain Joseph McCarthy accuse-t-il à partir de février 1950 ?",
+  "choix": [
+   "Des communistes cachés dans l’État américain",
+   "Des gangsters de Chicago",
+   "Des partisans de Hitler",
+   "Des immigrés mexicains"
+  ],
+  "contexte": "C’est le début de la guerre froide. Beaucoup de fonctionnaires, d’artistes et d’enseignants perdent leur travail sur de simples soupçons : on parle de « chasse aux sorcières ». McCarthy tombe en 1954, après avoir attaqué l’armée devant les caméras de télévision.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -77.04,
+     38.9,
+     "Washington"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "chine-1949",
+    "texte": "Quel événement d’Asie venait d’affoler l’opinion américaine ?"
+   },
+   {
+    "type": "apres",
+    "id": "coree-1950",
+    "texte": "La même année, quelle guerre aggrave la peur ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "grande-terreur-1937",
+    "texte": "En URSS, quelle répression bien plus meurtrière avait eu lieu ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Vote retirant au sénateur américain Joseph McCarthy la présidence du sous-comité sénatorial d'enquête permanent",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1831",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "McCarthy and Army-McCarthy Hearings",
+    "editeur": "Sénat des États-Unis (en anglais)",
+    "url": "https://www.senate.gov/about/powers-procedures/investigations/mccarthy-and-army-mccarthy-hearings.htm",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Maccarthysme",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Maccarthysme",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -12861,6 +13641,73 @@
   ]
  },
  {
+  "id": "brown-1954",
+  "annee": 1954,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que juge la Cour suprême des États-Unis en mai 1954, dans l’affaire « Brown » ?",
+  "choix": [
+   "La séparation des élèves noirs et blancs est contraire à la Constitution",
+   "L’école doit être payante",
+   "La prière est obligatoire à l’école",
+   "Les Noirs ne peuvent pas être avocats"
+  ],
+  "contexte": "La Cour est unanime. Elle annule un principe de 1896 qui autorisait des écoles « séparées mais égales ». Beaucoup d’États du Sud résistent. En 1957, l’armée doit protéger neuf élèves noirs à l’entrée d’un lycée de Little Rock.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -95.69,
+     39.05,
+     "Topeka"
+    ],
+    [
+     -92.29,
+     34.75,
+     "Little Rock"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "rosa-parks",
+    "texte": "L’année suivante, qui défie la ségrégation dans un bus ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "apartheid-1948",
+    "texte": "En Afrique du Sud, quelle politique allait alors dans l’autre sens ?"
+   },
+   {
+    "type": "apres",
+    "id": "droits-civiques-1964",
+    "texte": "Dix ans plus tard, quelle loi va plus loin que l’école ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Brown v. Board of Education (1954)",
+    "editeur": "Archives nationales des États-Unis (en anglais)",
+    "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Brown v. Board of Education",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Brown_v._Board_of_Education",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "bandung",
   "annee": 1955,
   "periode": "1946-1968",
@@ -13038,6 +13885,11 @@
     "type": "apres",
     "id": "floyd-2020",
     "texte": "Le combat continue : quel mouvement grandit en 2020 ?"
+   },
+   {
+    "type": "avant",
+    "id": "brown-1954",
+    "texte": "Quelle décision de justice encourageait déjà les militants ?"
    }
   ],
   "sources": [
@@ -15163,6 +16015,68 @@
   ]
  },
  {
+  "id": "revolution-tranquille-1960",
+  "annee": 1960,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "repere": true,
+  "question": "Comment appelle-t-on la modernisation rapide du Québec dans les années 1960 ?",
+  "choix": [
+   "La Révolution tranquille",
+   "La Révolution de velours",
+   "Le Printemps de Montréal",
+   "Le Grand Bond"
+  ],
+  "contexte": "Le libéral Jean Lesage devient Premier ministre en 1960. L’État prend en main l’école et la santé, jusque-là confiées surtout à l’Église catholique, et développe l’entreprise publique Hydro-Québec. Les francophones affirment leur identité : on parle de plus en plus de « Québécois ».",
+  "carte": {
+   "pays": [
+    "CAN"
+   ],
+   "lieux": [
+    [
+     -71.21,
+     46.81,
+     "Québec"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "conscription-canada-1917",
+    "texte": "Quelle vieille blessure de 1917 divisait encore le pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "octobre-1970",
+    "texte": "Dix ans plus tard, quel drame frappe le Québec ?"
+   },
+   {
+    "type": "apres",
+    "id": "quebec-1995",
+    "texte": "Trente-cinq ans plus tard, sur quoi les Québécois votent-ils ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "province de Québec  : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/province_de_Qu%C3%A9bec_histoire/187060",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution tranquille",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_tranquille",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mur-1961",
   "annee": 1961,
   "periode": "1946-1968",
@@ -16413,6 +17327,11 @@
     "type": "apres",
     "id": "droits-civiques-1964",
     "texte": "Son successeur fait voter sa grande loi : que change-t-elle ?"
+   },
+   {
+    "type": "apres",
+    "id": "medicare-1965",
+    "texte": "Deux ans plus tard, quelle grande réforme sociale fait voter son successeur ?"
    }
   ],
   "sources": [
@@ -16724,6 +17643,11 @@
     "type": "avant",
     "id": "geneve-1954",
     "texte": "Qu’avait-on décidé pour le Vietnam dix ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "medicare-1965",
+    "texte": "Au même moment, quel ambitieux programme Johnson mène-t-il chez lui ?"
    }
   ],
   "sources": [
@@ -16764,6 +17688,7 @@
   "theme": "droits",
   "zone": "amerique-nord",
   "niveau": 1,
+  "repere": true,
   "question": "Qu’interdit la loi américaine sur les droits civiques signée en juillet 1964 ?",
   "choix": [
    "La ségrégation raciale dans les lieux publics",
@@ -16819,6 +17744,16 @@
     "type": "apres",
     "id": "floyd-2020",
     "texte": "La loi a-t-elle tout réglé ? Le mouvement né après George Floyd"
+   },
+   {
+    "type": "avant",
+    "id": "brown-1954",
+    "texte": "Quelle victoire en justice avait ouvert la voie dix ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "voting-rights-1965",
+    "texte": "Quel obstacle restait à lever un an plus tard ?"
    }
   ],
   "sources": [
@@ -17317,6 +18252,212 @@
     "titre": "Coup d'État de 1965 en Algérie",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1965_en_Alg%C3%A9rie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "voting-rights-1965",
+  "annee": 1965,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "question": "Que supprime le Voting Rights Act, signé par le président américain Johnson en août 1965 ?",
+  "choix": [
+   "Les obstacles au vote des Noirs, comme les tests de lecture",
+   "La peine de mort",
+   "Le vote des femmes",
+   "Les partis politiques du Sud"
+  ],
+  "contexte": "En théorie, les Noirs pouvaient voter depuis 1870. En pratique, des États du Sud les écartaient. L’attaque de manifestants pacifiques à Selma, dans l’Alabama, choque le pays. En quelques mois, 250 000 nouveaux électeurs noirs sont inscrits.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -87.02,
+     32.41,
+     "Selma"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "medicare-1965",
+    "texte": "Une semaine plus tôt, quelle réforme sociale Johnson avait-il signée ?"
+   },
+   {
+    "type": "apres",
+    "id": "immigration-1965",
+    "texte": "Deux mois plus tard, quelle autre loi abolit une discrimination ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "australie-1967",
+    "texte": "En Australie, que votent les électeurs deux ans plus tard au sujet des Aborigènes ?"
+   },
+   {
+    "type": "avant",
+    "id": "droits-civiques-1964",
+    "texte": "Quelle loi avait été votée l’année précédente ?"
+   },
+   {
+    "type": "apres",
+    "id": "obama-2008",
+    "texte": "Quarante-trois ans plus tard, quelle élection montre le chemin parcouru ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Voting Rights Act (1965)",
+    "editeur": "Archives nationales des États-Unis (en anglais)",
+    "url": "https://www.archives.gov/milestone-documents/voting-rights-act",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Voting Rights Act de 1965",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Voting_Rights_Act_de_1965",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "medicare-1965",
+  "annee": 1965,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 3,
+  "repere": true,
+  "question": "Que créent les États-Unis en juillet 1965 avec Medicare et Medicaid ?",
+  "choix": [
+   "Une assurance maladie publique pour les plus âgés et les plus pauvres",
+   "Une armée de médecins au Vietnam",
+   "Un permis de soigner",
+   "Des hôpitaux réservés aux Blancs"
+  ],
+  "contexte": "C’est l’un des piliers de la « Grande Société » du président Johnson, un programme contre la pauvreté et la ségrégation. Les autres Américains continuent de dépendre surtout d’assurances privées. La guerre du Vietnam absorbe bientôt l’argent et l’attention du pays.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -77.04,
+     38.9,
+     "Washington"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "tonkin-1964",
+    "texte": "Quelle guerre va peser sur ce programme ?"
+   },
+   {
+    "type": "apres",
+    "id": "voting-rights-1965",
+    "texte": "Une semaine plus tard, quelle autre grande loi Johnson signe-t-il ?"
+   },
+   {
+    "type": "avant",
+    "id": "kennedy-1963",
+    "texte": "Quel drame avait amené Johnson au pouvoir ?"
+   },
+   {
+    "type": "avant",
+    "id": "social-security-1935",
+    "texte": "Quelle loi de 1935 n’avait pas prévu les soins ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Medicare and Medicaid Act (1965)",
+    "editeur": "Archives nationales des États-Unis (en anglais)",
+    "url": "https://www.archives.gov/milestone-documents/medicare-and-medicaid-act",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Lyndon Baines Johnson",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Lyndon_Baines_Johnson/126029",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Grande société de Johnson",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Grande_soci%C3%A9t%C3%A9_de_Johnson",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "immigration-1965",
+  "annee": 1965,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 3,
+  "question": "Que supprime la loi américaine sur l’immigration d’octobre 1965 ?",
+  "choix": [
+   "Les quotas par pays d’origine créés dans les années 1920",
+   "Le droit d’asile",
+   "La nationalité par la naissance",
+   "Les visas de travail"
+  ],
+  "contexte": "La loi interdit de choisir les immigrés selon leur race ou leur nationalité. Elle donne la priorité aux familles et aux métiers utiles. L’ancien système écartait les Asiatiques et défavorisait l’Europe du Sud et de l’Est. Johnson signe la loi au pied de la statue de la Liberté.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -74.04,
+     40.69,
+     "New York"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "voting-rights-1965",
+    "texte": "Quelle autre discrimination venait d’être interdite deux mois plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "alena-1992",
+    "texte": "Vingt-sept ans plus tard, quel accord rapproche le pays de ses voisins ?"
+   },
+   {
+    "type": "avant",
+    "id": "quotas-1924",
+    "texte": "Quel système était en place depuis quarante et un ans ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Immigration and Nationality Act",
+    "editeur": "Bibliothèque présidentielle Lyndon B. Johnson (en anglais)",
+    "url": "https://www.lbjlibrary.org/news-and-press/media-kits/immigration-and-nationality-act",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Immigration and Nationality Act of 1965",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Immigration_and_Nationality_Act_of_1965",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -17909,6 +19050,11 @@
     "type": "apres",
     "id": "voice-2023",
     "texte": "Et au référendum suivant sur les Aborigènes, en 2023 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "voting-rights-1965",
+    "texte": "Aux États-Unis, quelle loi venait de protéger une minorité ?"
    }
   ],
   "sources": [
@@ -18394,6 +19540,11 @@
     "type": "apres",
     "id": "iran-nucleaire-2015",
     "texte": "L’Iran, signataire, est soupçonné : qu’accepte-t-il en 2015 ?"
+   },
+   {
+    "type": "avant",
+    "id": "manhattan-1942",
+    "texte": "Quel programme secret américain avait tout déclenché ?"
    }
   ],
   "sources": [
@@ -18481,6 +19632,7 @@
   "theme": "sciences",
   "zone": "amerique-nord",
   "niveau": 1,
+  "repere": true,
   "question": "Qui est la première personne à marcher sur la Lune, en juillet 1969 ?",
   "choix": [
    "Neil Armstrong",
@@ -18732,6 +19884,62 @@
     "titre": "Haut barrage d'Assouan",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Haut_barrage_d'Assouan",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "octobre-1970",
+  "annee": 1970,
+  "periode": "1969-1991",
+  "theme": "conflits",
+  "zone": "amerique-nord",
+  "niveau": 3,
+  "question": "Que fait le Front de libération du Québec en octobre 1970 ?",
+  "choix": [
+   "Il enlève un diplomate britannique et un ministre",
+   "Il gagne les élections",
+   "Il occupe la Maison-Blanche",
+   "Il signe la paix avec Ottawa"
+  ],
+  "contexte": "Ce petit groupe veut l’indépendance du Québec par la violence. Le ministre Pierre Laporte est tué. Le gouvernement de Pierre Elliott Trudeau envoie l’armée et suspend des libertés ; des centaines de personnes sont arrêtées. Le mouvement indépendantiste choisit ensuite les urnes.",
+  "carte": {
+   "pays": [
+    "CAN"
+   ],
+   "lieux": [
+    [
+     -73.57,
+     45.5,
+     "Montréal"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "revolution-tranquille-1960",
+    "texte": "Quel élan pacifique avait changé le Québec dix ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "quebec-1995",
+    "texte": "Vingt-cinq ans plus tard, comment les Québécois débattent-ils de leur avenir ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Déclenchement de la crise d'octobre au Québec",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/463",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise d'Octobre",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_d'Octobre",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -19922,6 +21130,7 @@
   "theme": "regimes",
   "zone": "amerique-nord",
   "niveau": 1,
+  "repere": true,
   "question": "Quel scandale pousse le président Nixon à démissionner en août 1974 ?",
   "choix": [
    "Le Watergate",
@@ -21596,6 +22805,11 @@
     "type": "ailleurs",
     "id": "zia-1977",
     "texte": "Au Pakistan voisin, quelle politique menait un général depuis deux ans ?"
+   },
+   {
+    "type": "apres",
+    "id": "reagan-1981",
+    "texte": "Deux ans plus tard, quel président américain en profite ?"
    }
   ],
   "sources": [
@@ -21898,6 +23112,11 @@
     "type": "ailleurs",
     "id": "guatemala-1996",
     "texte": "Au Guatemala voisin, combien de temps la guerre civile dure-t-elle ?"
+   },
+   {
+    "type": "apres",
+    "id": "reagan-1981",
+    "texte": "Quel président américain combat ensuite ce nouveau régime ?"
    }
   ],
   "sources": [
@@ -21967,6 +23186,11 @@
     "type": "ailleurs",
     "id": "mitterrand-1981",
     "texte": "En France, qui arrive au pouvoir deux ans plus tard avec un programme opposé ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "reagan-1981",
+    "texte": "Aux États-Unis, quel président partage bientôt ses idées ?"
    },
    {
     "type": "apres",
@@ -22812,6 +24036,85 @@
   ]
  },
  {
+  "id": "reagan-1981",
+  "annee": 1981,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "amerique-nord",
+  "niveau": 1,
+  "repere": true,
+  "question": "Quel ancien acteur devient président des États-Unis en janvier 1981 ?",
+  "choix": [
+   "Ronald Reagan",
+   "Jimmy Carter",
+   "George Bush",
+   "Clint Eastwood"
+  ],
+  "contexte": "Il baisse les impôts et une partie des dépenses sociales, et augmente le budget de l’armée. Il qualifie l’URSS d’« empire du mal », puis négocie avec Gorbatchev à partir de 1985. La dette de l’État augmente fortement.",
+  "carte": {
+   "pays": [
+    "USA"
+   ],
+   "lieux": [
+    [
+     -77.04,
+     38.9,
+     "Washington"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "iran-1979",
+    "texte": "Quelle révolution avait affaibli son prédécesseur ?"
+   },
+   {
+    "type": "apres",
+    "id": "fni-1987",
+    "texte": "Quel accord signe-t-il avec Moscou six ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "thatcher-1979",
+    "texte": "Quelle alliée partage ses idées au Royaume-Uni ?"
+   },
+   {
+    "type": "avant",
+    "id": "nicaragua-1979",
+    "texte": "Quel gouvernement d’Amérique centrale veut-il renverser ?"
+   },
+   {
+    "type": "avant",
+    "id": "new-deal-1933",
+    "texte": "Quel programme des années 1930 avait donné tant de place à l’État ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Élection de Ronald Reagan à la présidence des États-Unis",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/225",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Ronald Wilson Reagan",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Ronald_Wilson_Reagan/140465",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Ronald Reagan",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ronald_Reagan",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "sabra-chatila",
   "annee": 1982,
   "periode": "1969-1991",
@@ -23038,6 +24341,71 @@
     "titre": "Lois Defferre",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Lois_Defferre",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "charte-canada-1982",
+  "annee": 1982,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "amerique-nord",
+  "niveau": 3,
+  "repere": true,
+  "question": "Qu’obtient le Canada en avril 1982 ?",
+  "choix": [
+   "Le pouvoir de modifier seul sa Constitution, sans passer par Londres",
+   "Le départ de la reine",
+   "L’Alaska",
+   "Un siège permanent au Conseil de sécurité"
+  ],
+  "contexte": "La loi fondamentale de 1867 était un texte du Parlement britannique. Le Premier ministre Pierre Elliott Trudeau y ajoute une Charte des droits et libertés. Le Québec n’a jamais donné son accord. La reine reste chef de l’État.",
+  "carte": {
+   "pays": [
+    "CAN",
+    "GBR"
+   ],
+   "lieux": [
+    [
+     -75.7,
+     45.42,
+     "Ottawa"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "statut-westminster",
+    "texte": "Cinquante ans plus tôt, quelle étape avait déjà rendu le Canada presque souverain ?"
+   },
+   {
+    "type": "apres",
+    "id": "quebec-1995",
+    "texte": "Treize ans plus tard, quel vote montre le malaise du Québec ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Rapatriement constitutionnel au Canada",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/475",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Pierre Elliott Trudeau",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Pierre_Elliott_Trudeau/147561",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Rapatriement de la Constitution du Canada",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Rapatriement_de_la_Constitution_du_Canada",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -24101,6 +25469,11 @@
     "type": "avant",
     "id": "missiles-turquie",
     "texte": "Quand ces missiles avaient-ils failli servir ?"
+   },
+   {
+    "type": "avant",
+    "id": "reagan-1981",
+    "texte": "D’où venait ce président américain, si hostile à Moscou au départ ?"
    }
   ],
   "sources": [
@@ -25451,6 +26824,72 @@
   ]
  },
  {
+  "id": "oka-1990",
+  "annee": 1990,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 3,
+  "question": "Pourquoi des Mohawks dressent-ils des barricades à Oka, près de Montréal, en 1990 ?",
+  "choix": [
+   "Pour empêcher l’agrandissement d’un golf sur des terres qu’ils réclament",
+   "Pour obtenir un casino",
+   "Pour rejoindre les États-Unis",
+   "Pour protester contre une centrale nucléaire"
+  ],
+  "contexte": "Le projet menace une forêt de pins et un cimetière. Le conflit dure 78 jours. Un policier est tué et l’armée est appelée. Le projet de golf est annulé, mais la question des terres reste ouverte. La crise pousse le pays à regarder autrement les peuples autochtones.",
+  "carte": {
+   "pays": [
+    "CAN"
+   ],
+   "lieux": [
+    [
+     -74.09,
+     45.47,
+     "Oka"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "nunavut-1999",
+    "texte": "Neuf ans plus tard, qu’obtient un autre peuple autochtone du Canada ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "mabo-1992",
+    "texte": "En Australie, que reconnaît la justice deux ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "chiapas-1994",
+    "texte": "Au Mexique, qui prend les armes quatre ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "pensionnats-2015",
+    "texte": "Vingt-cinq ans plus tard, quel passé le Canada reconnaît-il ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Oka crisis timeline",
+    "editeur": "CBC, radio publique canadienne (en anglais)",
+    "url": "https://www.cbc.ca/news/indigenous/oka-crisis-timeline-summer-1990-1.5631229",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise d'Oka",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_d'Oka",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "urss-1991",
   "annee": 1991,
   "periode": "1969-1991",
@@ -26041,6 +27480,7 @@
   "theme": "economie",
   "zone": "amerique-nord",
   "niveau": 2,
+  "repere": true,
   "question": "Quels trois pays signent l’accord de libre-échange ALENA en décembre 1992 ?",
   "choix": [
    "Le Canada, les États-Unis et le Mexique",
@@ -26071,6 +27511,11 @@
     "type": "apres",
     "id": "droits-douane-2025",
     "texte": "Que reste-t-il du libre-échange ? L’annonce de Trump en 2025"
+   },
+   {
+    "type": "avant",
+    "id": "immigration-1965",
+    "texte": "Quelle loi avait changé l’origine des immigrés aux États-Unis ?"
    }
   ],
   "sources": [
@@ -26193,6 +27638,11 @@
     "type": "apres",
     "id": "pardon-2008",
     "texte": "Après la justice, à qui le gouvernement présente-t-il ses excuses ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "oka-1990",
+    "texte": "Au Canada, quel conflit avait éclaté deux ans plus tôt ?"
    }
   ],
   "sources": [
@@ -26935,6 +28385,11 @@
     "type": "avant",
     "id": "zapata-1911",
     "texte": "De quel combat de 1911 ce soulèvement s’inspire-t-il ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "oka-1990",
+    "texte": "Au Canada, quel autre peuple autochtone s’était dressé contre l’État ?"
    }
   ],
   "sources": [
@@ -27262,6 +28717,21 @@
     "type": "ailleurs",
     "id": "caledonie-2018",
     "texte": "En Nouvelle-Calédonie, que répondent les électeurs ?"
+   },
+   {
+    "type": "avant",
+    "id": "revolution-tranquille-1960",
+    "texte": "D’où venait la montée du sentiment national au Québec ?"
+   },
+   {
+    "type": "avant",
+    "id": "octobre-1970",
+    "texte": "Quelle page violente de cette question s’était tournée vingt-cinq ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "charte-canada-1982",
+    "texte": "Quelle réforme avait laissé le Québec amer ?"
    }
   ],
   "sources": [
@@ -28530,6 +30000,67 @@
   ]
  },
  {
+  "id": "nunavut-1999",
+  "annee": 1999,
+  "periode": "1992-2008",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "question": "Que crée le Canada le 1er avril 1999 pour les Inuits de l’Arctique ?",
+  "choix": [
+   "Un territoire autonome, le Nunavut",
+   "Une réserve fermée aux Inuits",
+   "Un pays indépendant",
+   "Une base spatiale"
+  ],
+  "contexte": "Son nom veut dire « notre terre » en langue inuite. Il est plus de trois fois plus grand que la France, pour moins de 40 000 habitants, dont environ 85 % d’autochtones. L’accord vient de longues négociations, approuvées par un vote en 1992.",
+  "carte": {
+   "pays": [
+    "CAN"
+   ],
+   "lieux": [
+    [
+     -68.52,
+     63.75,
+     "Iqaluit"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "oka-1990",
+    "texte": "Quelle crise avait tendu les relations avec les autochtones neuf ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "pensionnats-2015",
+    "texte": "Seize ans plus tard, quelle vérité le pays doit-il entendre ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "caledonie-2018",
+    "texte": "En Nouvelle-Calédonie, quel choix est soumis aux habitants ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Nunavut",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/autre-region/Nunavut/135771",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Nunavut",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Nunavut",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "parite-2000",
   "annee": 2000,
   "periode": "1992-2008",
@@ -28769,6 +30300,7 @@
   "theme": "conflits",
   "zone": "amerique-nord",
   "niveau": 1,
+  "repere": true,
   "question": "Quelle organisation commet les attentats du 11 septembre 2001 aux États-Unis ?",
   "choix": [
    "Al-Qaida",
@@ -29382,6 +30914,11 @@
     "type": "avant",
     "id": "adn-1953",
     "texte": "Quelle découverte de 1953 a tout rendu possible ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "scopes-1925",
+    "texte": "Aux États-Unis, pourquoi un professeur avait-il eu des ennuis avec la justice en 1925 ?"
    }
   ],
   "sources": [
@@ -30573,6 +32110,7 @@
   "theme": "droits",
   "zone": "amerique-nord",
   "niveau": 1,
+  "repere": true,
   "question": "Pourquoi l’élection de Barack Obama, en novembre 2008, est-elle historique ?",
   "choix": [
    "Il est le premier président noir des États-Unis",
@@ -30613,6 +32151,11 @@
     "type": "apres",
     "id": "cuba-usa-2014",
     "texte": "Avec quel ancien ennemi Obama renoue-t-il ?"
+   },
+   {
+    "type": "avant",
+    "id": "voting-rights-1965",
+    "texte": "Quelle loi de 1965 avait rendu cette élection possible ?"
    }
   ],
   "sources": [
@@ -30686,6 +32229,11 @@
     "type": "avant",
     "id": "australie-vote-1902",
     "texte": "D’où viennent ces injustices ? Une loi électorale de 1902"
+   },
+   {
+    "type": "ailleurs",
+    "id": "pensionnats-2015",
+    "texte": "Au Canada, quel rapport révèle une histoire proche sept ans plus tard ?"
    }
   ],
   "sources": [
@@ -32633,6 +34181,75 @@
   ]
  },
  {
+  "id": "pensionnats-2015",
+  "annee": 2015,
+  "periode": "2009-",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "repere": true,
+  "question": "Sur quoi enquête la Commission de vérité et réconciliation du Canada, qui rend son rapport en 2015 ?",
+  "choix": [
+   "Les pensionnats imposés aux enfants autochtones",
+   "Les crimes de l’armée en Afghanistan",
+   "Les accidents du travail dans les mines",
+   "Les fraudes électorales au Québec"
+  ],
+  "contexte": "Pendant plus d’un siècle, environ 150 000 enfants sont séparés de leur famille pour leur faire perdre leur langue et leur culture. Beaucoup subissent des violences et des milliers meurent. La commission parle de « génocide culturel » et formule 94 appels à l’action.",
+  "carte": {
+   "pays": [
+    "CAN"
+   ],
+   "lieux": [
+    [
+     -97.14,
+     49.9,
+     "Winnipeg"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "nunavut-1999",
+    "texte": "Quel progrès avaient obtenu les Inuits à la fin du siècle ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "pardon-2008",
+    "texte": "En Australie, à qui le gouvernement avait-il demandé pardon ?"
+   },
+   {
+    "type": "avant",
+    "id": "oka-1990",
+    "texte": "Quelle crise avait réveillé les consciences vingt-cinq ans plus tôt ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Canada’s Indian residential schools",
+    "editeur": "Musée canadien pour les droits de la personne (en anglais)",
+    "url": "https://humanrights.ca/story/childhood-denied",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Donner suite aux appels à l’action",
+    "editeur": "Gouvernement du Canada",
+    "url": "https://www.rcaanc-cirnac.gc.ca/fra/1450124405592/1529106060525",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Commission de vérité et réconciliation du Canada",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Commission_de_v%C3%A9rit%C3%A9_et_r%C3%A9conciliation_du_Canada",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "brexit-2016",
   "annee": 2016,
   "periode": "2009-",
@@ -33009,6 +34626,11 @@
     "type": "ailleurs",
     "id": "quebec-1995",
     "texte": "Au Canada, qu’avaient répondu les Québécois ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "nunavut-1999",
+    "texte": "Au Canada, quelle autre solution avait été trouvée pour un peuple autochtone ?"
    }
   ],
   "sources": [
