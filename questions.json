@@ -378,6 +378,7 @@
   "theme": "conflits",
   "zone": "asie-est",
   "niveau": 2,
+  "repere": true,
   "question": "Quelle puissance européenne le Japon affronte-t-il, avec succès, en 1904-1905 ?",
   "choix": [
    "La Russie",
@@ -438,6 +439,7 @@
   "theme": "independances",
   "zone": "asie-sud",
   "niveau": 3,
+  "repere": true,
   "question": "En 1905, quelle grande province de l’Inde britannique le vice-roi Curzon coupe-t-il en deux ?",
   "choix": [
    "Le Bengale",
@@ -1410,6 +1412,11 @@
    },
    {
     "type": "apres",
+    "id": "kanto-1923",
+    "texte": "Au Japon, quel drame touche des Coréens treize ans plus tard ?"
+   },
+   {
+    "type": "apres",
     "id": "coree-1948",
     "texte": "Que devient la Corée après la fin de cette occupation ?"
    }
@@ -2056,13 +2063,18 @@
   "liens": [
    {
     "type": "apres",
-    "id": "evita-1947",
-    "texte": "Trente-cinq ans plus tard, quelle avancée obtiennent les Argentines ?"
+    "id": "semaine-tragique-1919",
+    "texte": "Sept ans plus tard, comment réagit-on à une grande grève ?"
    },
    {
     "type": "ailleurs",
     "id": "suffrage-japon-1925",
     "texte": "Au Japon, que change une autre réforme treize ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "evita-1947",
+    "texte": "Trente-cinq ans plus tard, quelle avancée obtiennent les Argentines ?"
    }
   ],
   "sources": [
@@ -3040,6 +3052,11 @@
     "type": "apres",
     "id": "winnipeg-1919",
     "texte": "Deux ans plus tard, au Canada, quel événement fait craindre la contagion ?"
+   },
+   {
+    "type": "apres",
+    "id": "semaine-tragique-1919",
+    "texte": "En Argentine, jusqu’où mène la peur de la révolution ?"
    }
   ],
   "sources": [
@@ -4060,6 +4077,7 @@
   "theme": "independances",
   "zone": "asie-est",
   "niveau": 3,
+  "repere": true,
   "question": "Que demandent des centaines de milliers de Coréens qui défilent à partir du 1er mars 1919 ?",
   "choix": [
    "L’indépendance de leur pays",
@@ -4097,6 +4115,11 @@
     "type": "ailleurs",
     "id": "egypte-1919",
     "texte": "En Égypte, contre qui un soulèvement éclate-t-il le même mois ?"
+   },
+   {
+    "type": "apres",
+    "id": "kanto-1923",
+    "texte": "Quatre ans plus tard, quel drame touche des Coréens au Japon ?"
    },
    {
     "type": "avant",
@@ -4234,6 +4257,11 @@
    },
    {
     "type": "ailleurs",
+    "id": "semaine-tragique-1919",
+    "texte": "En Argentine, comment un mouvement semblable avait-il fini quelques mois plus tôt ?"
+   },
+   {
+    "type": "ailleurs",
     "id": "iquique-1907",
     "texte": "Au Chili, comment un autre mouvement ouvrier avait-il fini ?"
    }
@@ -4250,6 +4278,72 @@
     "titre": "Grève générale de Winnipeg",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_g%C3%A9n%C3%A9rale_de_Winnipeg",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "semaine-tragique-1919",
+  "annee": 1919,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "Que se passe-t-il à Buenos Aires en janvier 1919, pendant la « Semaine tragique » ?",
+  "choix": [
+   "Une grève ouvrière est réprimée dans le sang",
+   "Un séisme détruit la ville",
+   "La grippe espagnole tue le président",
+   "L’armée renverse le gouvernement"
+  ],
+  "contexte": "Tout part d’une usine métallurgique, où la police tire sur des grévistes. La répression fait plusieurs centaines de morts. Des groupes armés s’en prennent aussi au quartier juif, car ils accusent les Juifs de préparer une révolution comme en Russie.",
+  "carte": {
+   "pays": [
+    "ARG"
+   ],
+   "lieux": [
+    [
+     -58.38,
+     -34.6,
+     "Buenos Aires"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "revolution-russe",
+    "texte": "Quelle révolution faisait peur aux dirigeants du monde entier ?"
+   },
+   {
+    "type": "apres",
+    "id": "peron-1946",
+    "texte": "Bien plus tard, quel dirigeant s’appuie sur les ouvriers ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "winnipeg-1919",
+    "texte": "Au Canada, quel autre mouvement secoue une ville la même année ?"
+   },
+   {
+    "type": "avant",
+    "id": "saenz-pena-1912",
+    "texte": "Quelle réforme avait porté ce gouvernement au pouvoir ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Argentine : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Argentine_histoire/186995",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Semaine tragique (Argentine)",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Semaine_tragique_(Argentine)",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -5478,6 +5572,79 @@
   ]
  },
  {
+  "id": "kanto-1923",
+  "annee": 1923,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Que font des foules au Japon après le grand séisme de Tokyo et Yokohama, le 1er septembre 1923 ?",
+  "choix": [
+   "Elles massacrent des Coréens, accusés à tort par des rumeurs",
+   "Elles renversent l’empereur",
+   "Elles attaquent l’ambassade américaine",
+   "Elles fuient en masse vers la Chine"
+  ],
+  "contexte": "Le séisme et surtout les incendies font environ 105 000 morts et disparus. De fausses rumeurs visent les Coréens, dont le pays est alors une colonie japonaise. Des milliers d’entre eux sont tués, ainsi que des Chinois et des militants de gauche.",
+  "carte": {
+   "pays": [
+    "JPN"
+   ],
+   "lieux": [
+    [
+     139.69,
+     35.69,
+     "Tokyo"
+    ],
+    [
+     139.64,
+     35.44,
+     "Yokohama"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "premier-mars-1919",
+    "texte": "Quatre ans plus tôt, que réclamait la Corée ?"
+   },
+   {
+    "type": "apres",
+    "id": "fukushima-2011",
+    "texte": "Quelle autre catastrophe touche le Japon au XXIe siècle ?"
+   },
+   {
+    "type": "avant",
+    "id": "coree-1910",
+    "texte": "En Asie, quelle annexion avait eu lieu treize ans plus tôt ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Looking Back on the 1923 Great Kantō Earthquake",
+    "editeur": "Nippon.com",
+    "url": "https://www.nippon.com/en/japan-data/h00526/looking-back-on-the-1923-great-kanto-earthquake.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "The Great Kanto Earthquake of 1923",
+    "editeur": "Brown University Library",
+    "url": "https://library.brown.edu/cds/kanto/denewa.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Séisme de 1923 du Kantō",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1923_du_Kant%C5%8D",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "califat-1924",
   "annee": 1924,
   "periode": "1919-1938",
@@ -6291,13 +6458,18 @@
   "liens": [
    {
     "type": "apres",
-    "id": "indonesie-1945",
-    "texte": "Dix-sept ans plus tard, qui proclame l’indépendance de ce pays ?"
+    "id": "indonesie-1942",
+    "texte": "Quatorze ans plus tard, qui met fin au pouvoir néerlandais ?"
    },
    {
     "type": "ailleurs",
     "id": "langue-bengali-1952",
     "texte": "Au Pakistan, pourquoi le choix d’une langue provoque-t-il un drame ?"
+   },
+   {
+    "type": "apres",
+    "id": "indonesie-1945",
+    "texte": "Dix-sept ans plus tard, qui proclame l’indépendance de ce pays ?"
    }
   ],
   "sources": [
@@ -9911,6 +10083,7 @@
   "theme": "droits",
   "zone": "europe",
   "niveau": 3,
+  "repere": true,
   "question": "Que propose le rapport Beveridge, publié à Londres en décembre 1942 ?",
   "choix": [
    "Une assurance sociale pour tous",
@@ -9951,6 +10124,11 @@
     "type": "ailleurs",
     "id": "nz-securite-1938",
     "texte": "Quel pays lointain avait déjà tenté l’expérience quatre ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "windrush-1948",
+    "texte": "Six ans plus tard, qui vient participer à la vie de ce pays ?"
    }
   ],
   "sources": [
@@ -10039,6 +10217,68 @@
     "titre": "Quit India",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Quit_India",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "indonesie-1942",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Quel pays chasse les Néerlandais de l’Indonésie en 1942 ?",
+  "choix": [
+   "Le Japon",
+   "L’Australie",
+   "Les États-Unis",
+   "La Chine"
+  ],
+  "contexte": "L’archipel était une colonie des Pays-Bas, appelée Indes néerlandaises. Les nouveaux occupants veulent notamment son pétrole. Beaucoup d’Indonésiens subissent le travail forcé. Mais la fin du pouvoir néerlandais ouvre la voie à l’indépendance.",
+  "carte": {
+   "pays": [
+    "IDN",
+    "NLD"
+   ],
+   "lieux": [
+    [
+     106.85,
+     -6.21,
+     "Jakarta"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "singapour-1942",
+    "texte": "Quelle grande base voisine était tombée peu avant ?"
+   },
+   {
+    "type": "apres",
+    "id": "indonesie-1945",
+    "texte": "Trois ans plus tard, que font les nationalistes à la fin de la guerre ?"
+   },
+   {
+    "type": "avant",
+    "id": "serment-jeunesse-1928",
+    "texte": "Quel rêve des jeunes Indonésiens existait déjà avant la guerre ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Indonesia profile, Timeline",
+    "editeur": "BBC News",
+    "url": "https://www.bbc.com/news/world-asia-pacific-15114517",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Occupation japonaise des Indes néerlandaises",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Occupation_japonaise_des_Indes_n%C3%A9erlandaises",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -10215,6 +10455,11 @@
    },
    {
     "type": "apres",
+    "id": "indonesie-1942",
+    "texte": "Dans la région, quelle colonie voisine change aussi de maître ?"
+   },
+   {
+    "type": "apres",
     "id": "darwin-1942",
     "texte": "Quatre jours plus tard, quelle attaque frappe l’Australie elle-même ?"
    },
@@ -10365,6 +10610,11 @@
     "type": "avant",
     "id": "leningrad-1941",
     "texte": "Au même moment, quelle autre ville soviétique résiste encerclée ?"
+   },
+   {
+    "type": "apres",
+    "id": "capitulation-1945",
+    "texte": "Deux ans plus tard, comment finit la guerre entre ces deux pays ?"
    }
   ],
   "sources": [
@@ -10639,6 +10889,11 @@
     "type": "apres",
     "id": "brics-2023",
     "texte": "Qui conteste aujourd’hui cet ordre économique ?"
+   },
+   {
+    "type": "apres",
+    "id": "coree-fmi-1997",
+    "texte": "Un demi-siècle plus tard, comment réagit un peuple endetté ?"
    }
   ],
   "sources": [
@@ -10704,6 +10959,11 @@
     "type": "avant",
     "id": "cnr-1944",
     "texte": "Quelles réformes la Résistance prépare-t-elle avant même la libération ?"
+   },
+   {
+    "type": "apres",
+    "id": "capitulation-1945",
+    "texte": "Onze mois plus tard, comment la guerre se termine-t-elle en Europe ?"
    }
   ],
   "sources": [
@@ -11081,6 +11341,11 @@
     "texte": "Qui a encore le droit de posséder cette arme ?"
    },
    {
+    "type": "avant",
+    "id": "capitulation-1945",
+    "texte": "Trois mois plus tôt, que s’était-il passé en Europe ?"
+   },
+   {
     "type": "apres",
     "id": "vietnam-1945",
     "texte": "Le mois suivant, que se passe-t-il dans une colonie que le Japon occupait ?"
@@ -11160,6 +11425,11 @@
     "type": "apres",
     "id": "toussaint-1954",
     "texte": "Neuf ans plus tard, qui lance l’insurrection en Algérie ?"
+   },
+   {
+    "type": "apres",
+    "id": "capitulation-1945",
+    "texte": "Que fêtait-on en Europe ce jour-là ?"
    },
    {
     "type": "avant",
@@ -11388,6 +11658,11 @@
     "type": "apres",
     "id": "deux-allemagnes-1949",
     "texte": "Que devient ce pays occupé quatre ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "capitulation-1945",
+    "texte": "Quel événement venait de mettre fin aux combats en Europe ?"
    }
   ],
   "sources": [
@@ -11459,6 +11734,11 @@
     "type": "apres",
     "id": "cpi-1998",
     "texte": "Que crée-t-on à Rome, cinquante ans plus tard, en suivant cet exemple ?"
+   },
+   {
+    "type": "avant",
+    "id": "capitulation-1945",
+    "texte": "Quel événement avait permis de juger les chefs nazis ?"
    },
    {
     "type": "ailleurs",
@@ -11541,6 +11821,11 @@
     "type": "apres",
     "id": "indonesie-1949",
     "texte": "Comment ce défi se termine-t-il quatre ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "indonesie-1942",
+    "texte": "Quelle occupation avait affaibli le pouvoir néerlandais ?"
    }
   ],
   "sources": [
@@ -11555,6 +11840,89 @@
     "titre": "Révolution nationale indonésienne",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_nationale_indon%C3%A9sienne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "capitulation-1945",
+  "annee": 1945,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 1,
+  "repere": true,
+  "question": "Que signe l’armée allemande à Reims le 7 mai 1945, puis à Berlin le 8 mai ?",
+  "choix": [
+   "Sa capitulation sans condition",
+   "Un simple cessez-le-feu",
+   "Une alliance avec les Britanniques",
+   "La création de l’ONU"
+  ],
+  "contexte": "Hitler s’est suicidé le 30 avril. Staline exige une seconde signature à Berlin, prise par les Soviétiques. Il est déjà le 9 mai à Moscou, et c’est pourquoi la Russie fête la victoire ce jour-là. La guerre continue contre le Japon jusqu’en août.",
+  "carte": {
+   "pays": [
+    "FRA",
+    "DEU"
+   ],
+   "lieux": [
+    [
+     4.03,
+     49.26,
+     "Reims"
+    ],
+    [
+     13.4,
+     52.52,
+     "Berlin"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "setif-1945",
+    "texte": "Le même jour, que se passe-t-il en Algérie ?"
+   },
+   {
+    "type": "apres",
+    "id": "potsdam-1945",
+    "texte": "Deux mois plus tard, où les vainqueurs décident-ils du sort de l’Allemagne ?"
+   },
+   {
+    "type": "apres",
+    "id": "hiroshima",
+    "texte": "En Asie, quel bombardement précède la fin de la guerre ?"
+   },
+   {
+    "type": "apres",
+    "id": "nuremberg-1945",
+    "texte": "Quelques mois plus tard, comment les vainqueurs traitent-ils les chefs nazis ?"
+   },
+   {
+    "type": "avant",
+    "id": "debarquement-1944",
+    "texte": "Quelle opération avait ouvert un nouveau front à l’Ouest ?"
+   },
+   {
+    "type": "avant",
+    "id": "stalingrad",
+    "texte": "À l’Est, quelle bataille avait marqué un tournant ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Surrender of Germany (1945)",
+    "editeur": "National Archives (États-Unis)",
+    "url": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Actes de capitulation du Troisième Reich",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Actes_de_capitulation_du_Troisi%C3%A8me_Reich",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -11931,6 +12299,11 @@
    ]
   },
   "liens": [
+   {
+    "type": "avant",
+    "id": "semaine-tragique-1919",
+    "texte": "Quel souvenir douloureux gardaient les ouvriers argentins ?"
+   },
    {
     "type": "apres",
     "id": "evita-1947",
@@ -13057,8 +13430,8 @@
    },
    {
     "type": "apres",
-    "id": "thatcher-1979",
-    "texte": "Trente ans plus tard, quelle dirigeante veut réduire le rôle de l’État ?"
+    "id": "windrush-1948",
+    "texte": "La même année, quels nouveaux habitants le pays accueille-t-il ?"
    },
    {
     "type": "ailleurs",
@@ -13069,6 +13442,11 @@
     "type": "avant",
     "id": "penicilline-1940",
     "texte": "Quel progrès médical britannique venait de changer les hôpitaux ?"
+   },
+   {
+    "type": "apres",
+    "id": "thatcher-1979",
+    "texte": "Trente ans plus tard, quelle dirigeante veut réduire le rôle de l’État ?"
    }
   ],
   "sources": [
@@ -13170,6 +13548,73 @@
     "titre": "Coup de Prague",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Coup_de_Prague",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "windrush-1948",
+  "annee": 1948,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "europe",
+  "niveau": 3,
+  "question": "Qui arrive en Angleterre en juin 1948 à bord du navire Empire Windrush ?",
+  "choix": [
+   "Des immigrés venus des Caraïbes",
+   "Des soldats allemands prisonniers",
+   "Des réfugiés hongrois",
+   "Les athlètes des Jeux olympiques"
+  ],
+  "contexte": "Le bateau transporte un millier de passagers, dont plus de 800 vivaient dans les Caraïbes. Beaucoup avaient combattu pour les Britanniques pendant la guerre. On appelle « génération Windrush » les immigrés des anciennes colonies arrivés jusqu’en 1971.",
+  "carte": {
+   "pays": [
+    "GBR",
+    "JAM"
+   ],
+   "lieux": [
+    [
+     0.36,
+     51.46,
+     "Tilbury"
+    ],
+    [
+     -76.79,
+     17.97,
+     "Kingston"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "nhs-1948",
+    "texte": "Quel grand service public ouvre la même année ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "turcs-allemagne-1961",
+    "texte": "En Allemagne, d’où viennent les travailleurs invités ?"
+   },
+   {
+    "type": "avant",
+    "id": "beveridge-1942",
+    "texte": "Quel projet pendant la guerre annonçait un pays plus solidaire ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "History of the Windrush",
+    "editeur": "Royal Museums Greenwich",
+    "url": "https://www.rmg.co.uk/stories/windrush-histories/story-of-windrush-ship",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "HMT Empire Windrush",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/HMT_Empire_Windrush",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -13297,6 +13742,11 @@
     "type": "ailleurs",
     "id": "partition-indes",
     "texte": "Un an plus tôt, quel autre pays d’Asie était partagé ?"
+   },
+   {
+    "type": "apres",
+    "id": "coree-avril-1960",
+    "texte": "Douze ans plus tard, comment réagit la jeunesse du Sud ?"
    },
    {
     "type": "apres",
@@ -14231,6 +14681,7 @@
   "theme": "diplomatie",
   "zone": "asie-est",
   "niveau": 3,
+  "repere": true,
   "question": "Que retrouve le Japon grâce au traité signé à San Francisco en septembre 1951 ?",
   "choix": [
    "Sa souveraineté, après l’occupation américaine",
@@ -14277,6 +14728,11 @@
     "type": "avant",
     "id": "constitution-japon-1947",
     "texte": "Quel texte avait déjà transformé le Japon occupé ?"
+   },
+   {
+    "type": "apres",
+    "id": "okinawa-1972",
+    "texte": "Que récupère encore le pays vingt et un ans plus tard ?"
    }
   ],
   "sources": [
@@ -15562,6 +16018,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 2,
+  "repere": true,
   "question": "Que dénonce Khrouchtchev dans son discours secret de février 1956 ?",
   "choix": [
    "Les crimes de Staline",
@@ -15968,6 +16425,7 @@
   "theme": "sciences",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Quel pays met en orbite le premier satellite artificiel, le 4 octobre 1957 ?",
   "choix": [
    "L’URSS",
@@ -17448,6 +17906,78 @@
   ]
  },
  {
+  "id": "coree-avril-1960",
+  "annee": 1960,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "asie-est",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que provoquent les manifestations d’étudiants en Corée du Sud, en avril 1960 ?",
+  "choix": [
+   "La démission du président Syngman Rhee",
+   "La réunification avec le Nord",
+   "Le retour des Japonais",
+   "L’adhésion au bloc soviétique"
+  ],
+  "contexte": "La colère éclate après des élections truquées en mars. Le corps d’un étudiant, tué par une grenade lacrymogène, est retrouvé dans le port de Masan. Le pays connaît alors une courte période plus libre.",
+  "carte": {
+   "pays": [
+    "KOR"
+   ],
+   "lieux": [
+    [
+     126.98,
+     37.57,
+     "Séoul"
+    ],
+    [
+     128.57,
+     35.18,
+     "Masan"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "coree-1948",
+    "texte": "Comment ce jeune État était-il né, douze ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "park-1961",
+    "texte": "Un an plus tard, qui met fin à cette courte ouverture ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "tiananmen-1989",
+    "texte": "En Chine, comment finit un autre mouvement d’étudiants ?"
+   },
+   {
+    "type": "apres",
+    "id": "coree-sud-1987",
+    "texte": "Vingt-sept ans plus tard, que gagne une nouvelle mobilisation ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Rhee Syngman ou Yi Seung Man",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Rhee_Syngman/183017",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution d'Avril",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_d'Avril",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "revolution-tranquille-1960",
   "annee": 1960,
   "periode": "1946-1968",
@@ -17790,6 +18320,7 @@
   "theme": "sciences",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Qui est le premier humain dans l’espace, le 12 avril 1961 ?",
   "choix": [
    "Youri Gagarine",
@@ -18132,6 +18663,11 @@
     "type": "apres",
     "id": "refugies-2015",
     "texte": "Quel pays d’Europe s’ouvre de nouveau largement en 2015 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "windrush-1948",
+    "texte": "Au Royaume-Uni, d’où venaient des immigrés d’après-guerre ?"
    }
   ],
   "sources": [
@@ -18240,13 +18776,18 @@
   "liens": [
    {
     "type": "avant",
-    "id": "coree-1950",
-    "texte": "Quelle guerre avait ruiné le pays ?"
+    "id": "coree-avril-1960",
+    "texte": "Un an plus tôt, quel mouvement avait donné un espoir de liberté ?"
    },
    {
     "type": "apres",
     "id": "gwangju-1980",
     "texte": "Que se passe-t-il quand un autre général le remplace ?"
+   },
+   {
+    "type": "avant",
+    "id": "coree-1950",
+    "texte": "Quelle guerre avait ruiné le pays ?"
    }
   ],
   "sources": [
@@ -22212,6 +22753,11 @@
     "type": "avant",
     "id": "sino-sovietique-1960",
     "texte": "Pourquoi la Chine cherchait-elle un nouveau partenaire ?"
+   },
+   {
+    "type": "apres",
+    "id": "okinawa-1972",
+    "texte": "Quelques mois plus tard, quel geste Washington fait-il envers le Japon ?"
    }
   ],
   "sources": [
@@ -22273,6 +22819,11 @@
     "type": "apres",
     "id": "oslo-olp",
     "texte": "Israël peut-il négocier avec des Palestiniens ? L’accord de 1993"
+   },
+   {
+    "type": "ailleurs",
+    "id": "jo-moscou-1980",
+    "texte": "Huit ans plus tard, quelle autre crise politique touche les Jeux ?"
    }
   ],
   "sources": [
@@ -22287,6 +22838,62 @@
     "titre": "Prise d'otages des Jeux olympiques de Munich",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Prise_d'otages_des_Jeux_olympiques_de_Munich",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "okinawa-1972",
+  "annee": 1972,
+  "periode": "1969-1991",
+  "theme": "diplomatie",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Quelle région les États-Unis rendent-ils au Japon en mai 1972 ?",
+  "choix": [
+   "Okinawa",
+   "Hokkaido",
+   "Taïwan",
+   "Les îles Kouriles"
+  ],
+  "contexte": "L’archipel avait été conquis en 1945, après des combats très meurtriers. Les Américains l’avaient gardé après la fin de l’occupation du reste du pays, en 1952. Ils y conservent plusieurs bases militaires, toujours contestées par des habitants.",
+  "carte": {
+   "pays": [
+    "JPN"
+   ],
+   "lieux": [
+    [
+     127.68,
+     26.21,
+     "Naha"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "nixon-chine-1972",
+    "texte": "En Asie, quel autre grand geste Washington avait-il fait peu avant ?"
+   },
+   {
+    "type": "avant",
+    "id": "san-francisco-1951",
+    "texte": "Qu’avait changé pour le Japon un traité signé en 1951 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Okinawa",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/autre-region/Okinawa/135989",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Préfecture d'Okinawa",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9fecture_d'Okinawa",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -22562,6 +23169,7 @@
   "theme": "diplomatie",
   "zone": "asie-est",
   "niveau": 2,
+  "repere": true,
   "question": "Que prévoient les accords de Paris, signés en janvier 1973 au sujet du Vietnam ?",
   "choix": [
    "Le départ des troupes américaines",
@@ -25059,6 +25667,11 @@
     "texte": "Quarante ans plus tard, qui prend le pouvoir à Kaboul ?"
    },
    {
+    "type": "apres",
+    "id": "jo-moscou-1980",
+    "texte": "L’année suivante, comment le sport devient-il une arme politique ?"
+   },
+   {
     "type": "avant",
     "id": "zia-1977",
     "texte": "Qui dirige alors le pays par où passent les armes des résistants ?"
@@ -25562,6 +26175,69 @@
     "titre": "Variole",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Variole",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "jo-moscou-1980",
+  "annee": 1980,
+  "periode": "1969-1991",
+  "theme": "diplomatie",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Pourquoi les États-Unis boycottent-ils les Jeux olympiques de Moscou en 1980 ?",
+  "choix": [
+   "Pour protester contre l’invasion de l’Afghanistan",
+   "Pour protester contre la mort de Brejnev",
+   "À cause d’un scandale de dopage",
+   "Parce que Moscou refuse leurs athlètes noirs"
+  ],
+  "contexte": "Le président Jimmy Carter demande à ses alliés de le suivre. L’Allemagne de l’Ouest et le Japon restent aussi chez eux, mais des athlètes français et britanniques participent. Quatre ans plus tard, l’Union soviétique boycotte à son tour les Jeux de Los Angeles.",
+  "carte": {
+   "pays": [
+    "RUS"
+   ],
+   "lieux": [
+    [
+     37.62,
+     55.75,
+     "Moscou"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "afghanistan-1979",
+    "texte": "Que venait de faire l’armée soviétique quelques mois plus tôt ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "munich-1972",
+    "texte": "En Allemagne, quel drame avait frappé d’autres Jeux ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The 1980 Moscow Olympics Boycott",
+    "editeur": "Wilson Center",
+    "url": "https://www.wilsoncenter.org/blog-post/the-1980-moscow-olympics-boycott",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Olympic Boycotts",
+    "editeur": "EBSCO",
+    "url": "https://www.ebsco.com/research-starters/sports-and-leisure/olympic-boycotts",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Boycott des Jeux olympiques d'été de 1980",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Boycott_des_Jeux_olympiques_d'%C3%A9t%C3%A9_de_1980",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -27274,6 +27950,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 1,
+  "repere": true,
   "question": "Quel dirigeant arrive à la tête de l’URSS en mars 1985 et lance de grandes réformes ?",
   "choix": [
    "Mikhaïl Gorbatchev",
@@ -27805,6 +28482,7 @@
   "theme": "regimes",
   "zone": "asie-est",
   "niveau": 3,
+  "repere": true,
   "question": "Qu’obtiennent les Sud-Coréens après d’immenses manifestations en juin 1987 ?",
   "choix": [
    "L’élection du président au suffrage universel direct",
@@ -27845,6 +28523,11 @@
     "type": "avant",
     "id": "gwangju-1980",
     "texte": "Quel drame avait marqué les opposants sept ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "coree-avril-1960",
+    "texte": "Quelle révolte de 1960 avait ouvert la voie ?"
    },
    {
     "type": "ailleurs",
@@ -28846,6 +29529,11 @@
     "type": "ailleurs",
     "id": "gwangju-1980",
     "texte": "En Corée du Sud, quelle ville avait connu un drame semblable ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "coree-avril-1960",
+    "texte": "En Corée du Sud, qu’avait obtenu un autre mouvement d’étudiants ?"
    }
   ],
   "sources": [
@@ -31899,6 +32587,80 @@
   ]
  },
  {
+  "id": "coree-fmi-1997",
+  "annee": 1997,
+  "periode": "1992-2008",
+  "theme": "economie",
+  "zone": "asie-est",
+  "niveau": 2,
+  "question": "Qu’apportent des Sud-Coréens pour aider leur pays à rembourser le FMI, après la crise de 1997 ?",
+  "choix": [
+   "Leurs bijoux en or",
+   "Des sacs de riz",
+   "Leurs voitures",
+   "Des jours de congé"
+  ],
+  "contexte": "La crise financière part de Thaïlande et gagne toute la région. La monnaie coréenne s’effondre, et le pays emprunte au Fonds monétaire international. En un mois, les habitants vendent ou donnent environ 100 tonnes d’or. De nombreux salariés perdent leur emploi.",
+  "carte": {
+   "pays": [
+    "KOR",
+    "THA"
+   ],
+   "lieux": [
+    [
+     126.98,
+     37.57,
+     "Séoul"
+    ],
+    [
+     100.5,
+     13.75,
+     "Bangkok"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "bretton-woods",
+    "texte": "Quand cette institution financière avait-elle été imaginée ?"
+   },
+   {
+    "type": "apres",
+    "id": "suharto-1998",
+    "texte": "En Indonésie, que provoque la même crise quelques mois plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "argentine-2001",
+    "texte": "En Argentine, comment réagit-on à une autre crise financière ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Koreans Forgo Pop Tarts to Eat Into Public Debt",
+    "editeur": "Christian Science Monitor",
+    "url": "https://www.csmonitor.com/layout/set/amphtml/1998/0130/013098.intl.intl.4.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "1997, the year the bottom fell out",
+    "editeur": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261213/morning-calm-tales-1997-the-year-the-bottom-fell-out",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Crise économique asiatique",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_%C3%A9conomique_asiatique",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "essais-nucleaires-1998",
   "annee": 1998,
   "periode": "1992-2008",
@@ -32373,13 +33135,18 @@
   "liens": [
    {
     "type": "avant",
-    "id": "philippines-1986",
-    "texte": "Dans quel pays voisin la rue avait-elle chassé un autre président ?"
+    "id": "coree-fmi-1997",
+    "texte": "En Corée du Sud, comment réagit-on à la même crise ?"
    },
    {
     "type": "apres",
     "id": "timor-oriental",
     "texte": "Quel territoire occupé retrouve la liberté quatre ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "philippines-1986",
+    "texte": "Dans quel pays voisin la rue avait-elle chassé un autre président ?"
    },
    {
     "type": "avant",
@@ -32418,6 +33185,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 2,
+  "repere": true,
   "question": "Qui remplace Boris Eltsine quand il démissionne par surprise, le 31 décembre 1999 ?",
   "choix": [
    "Vladimir Poutine",
@@ -33100,6 +33868,11 @@
     "type": "avant",
     "id": "argentine-1983",
     "texte": "Quand le pays était-il redevenu une démocratie ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "coree-fmi-1997",
+    "texte": "En Corée du Sud, quel élan avait suscité une autre crise financière ?"
    },
    {
     "type": "ailleurs",
@@ -35450,6 +36223,11 @@
     "type": "avant",
     "id": "tokyo-1964",
     "texte": "Quel grand moment avait symbolisé la confiance du pays dans la technique ?"
+   },
+   {
+    "type": "avant",
+    "id": "kanto-1923",
+    "texte": "Que s’était-il passé après un autre grand séisme japonais ?"
    }
   ],
   "sources": [
