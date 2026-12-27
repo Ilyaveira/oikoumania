@@ -327,6 +327,11 @@
     "type": "apres",
     "id": "partition-indes",
     "texte": "Quarante ans plus tard, comment l’Empire des Indes est-il partagé ?"
+   },
+   {
+    "type": "apres",
+    "id": "ligue-musulmane-1906",
+    "texte": "L’année suivante, comment des notables musulmans s’organisent-ils ?"
    }
   ],
   "sources": [
@@ -687,6 +692,75 @@
   ]
  },
  {
+  "id": "ligue-musulmane-1906",
+  "annee": 1906,
+  "periode": "1901-1918",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "Que défend la Ligue musulmane, fondée en décembre 1906 à Dacca, dans l’Inde britannique ?",
+  "choix": [
+   "Les droits politiques des musulmans de l’Inde",
+   "L’expulsion des hindous",
+   "Le retour des empereurs moghols",
+   "Le rattachement de l’Inde à l’Empire ottoman"
+  ],
+  "contexte": "Des notables musulmans craignent d’être oubliés face au parti du Congrès, dominé par des hindous. Ils se disent d’abord loyaux envers les Britanniques. Le parti reste longtemps une affaire d’élites, puis devient un mouvement de masse sous la direction de Muhammad Ali Jinnah.",
+  "carte": {
+   "pays": [
+    "BGD",
+    "IND"
+   ],
+   "lieux": [
+    [
+     90.41,
+     23.81,
+     "Dacca"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "bengale-1905",
+    "texte": "Quelle décision britannique venait d’opposer hindous et musulmans ?"
+   },
+   {
+    "type": "apres",
+    "id": "electorats-1909",
+    "texte": "Que leur accordent les Britanniques trois ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "lahore-1940",
+    "texte": "Que réclame ce parti trente-quatre ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Muslim League",
+    "editeur": "Banglapedia (en anglais)",
+    "url": "https://en.banglapedia.org/index.php/Muslim_League",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Ligue musulmane",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Ligue_musulmane/129923",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Ligue musulmane",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ligue_musulmane",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "congo-1908",
   "annee": 1908,
   "periode": "1901-1918",
@@ -847,6 +921,11 @@
     "type": "apres",
     "id": "partition-indes",
     "texte": "Où conduit cette séparation politique en 1947 ?"
+   },
+   {
+    "type": "avant",
+    "id": "ligue-musulmane-1906",
+    "texte": "Quel parti venait de se former pour réclamer cette réforme ?"
    }
   ],
   "sources": [
@@ -3009,6 +3088,11 @@
    },
    {
     "type": "ailleurs",
+    "id": "amritsar-1919",
+    "texte": "En Inde, que font les soldats britanniques face à une foule la même année ?"
+   },
+   {
+    "type": "ailleurs",
     "id": "irlande-1921",
     "texte": "Quel traité Londres signe-t-elle bientôt avec un autre pays révolté ?"
    },
@@ -3107,6 +3191,74 @@
     "titre": "Guerre d'indépendance turque",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Guerre_d'ind%C3%A9pendance_turque",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "amritsar-1919",
+  "annee": 1919,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que font les soldats britanniques contre une foule réunie dans un jardin d’Amritsar, en Inde, le 13 avril 1919 ?",
+  "choix": [
+   "Ils tirent sans prévenir et bloquent la sortie",
+   "Ils arrêtent Gandhi",
+   "Ils distribuent du sel",
+   "Ils libèrent des prisonniers politiques"
+  ],
+  "contexte": "Des familles étaient là pour une fête, d’autres pour protester contre une loi répressive. Le général Dyer fait tirer pendant dix minutes. Le bilan officiel est de 379 morts ; d’autres estimations vont jusqu’à 1 500. Le massacre détourne beaucoup d’Indiens de l’Empire. En 2019, Londres exprime son « profond regret », sans s’excuser.",
+  "carte": {
+   "pays": [
+    "IND",
+    "GBR"
+   ],
+   "lieux": [
+    [
+     74.88,
+     31.62,
+     "Amritsar"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "non-cooperation-1920",
+    "texte": "Comment Gandhi répond-il l’année suivante ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "egypte-1919",
+    "texte": "En Égypte, contre qui une révolte éclate-t-elle un mois plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "marche-du-sel",
+    "texte": "Onze ans plus tard, par quel geste pacifique Gandhi défie-t-il l’Empire ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "sharpeville-1960",
+    "texte": "En Afrique du Sud, contre quoi manifestait une foule visée elle aussi par des tirs ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Non-Cooperation Movement",
+    "editeur": "Banglapedia (en anglais)",
+    "url": "https://en.banglapedia.org/index.php/Non-Cooperation_Movement",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Massacre d'Amritsar",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Massacre_d'Amritsar",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -3339,6 +3491,79 @@
     "titre": "Conférence de San Remo",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_San_Remo",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "non-cooperation-1920",
+  "annee": 1920,
+  "periode": "1919-1938",
+  "theme": "independances",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "question": "Que demande Gandhi aux Indiens avec le mouvement de « non-coopération », lancé en 1920 ?",
+  "choix": [
+   "De boycotter l’administration et les produits britanniques",
+   "De prendre les armes",
+   "D’émigrer en Afrique du Sud",
+   "De s’engager dans l’armée britannique"
+  ],
+  "contexte": "Les partisans quittent les tribunaux, les écoles et les emplois publics et portent des tissus indiens. Gandhi s’allie aussi à des musulmans qui défendent le calife ottoman. En 1922, il arrête tout après un premier incident sanglant, pour rester fidèle à la non-violence.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     77.21,
+     28.61,
+     "Delhi"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "amritsar-1919",
+    "texte": "Quel drame avait convaincu Gandhi de rompre avec Londres ?"
+   },
+   {
+    "type": "apres",
+    "id": "califat-1924",
+    "texte": "Que devient l’institution musulmane que ces Indiens défendaient ?"
+   },
+   {
+    "type": "apres",
+    "id": "marche-du-sel",
+    "texte": "Dix ans plus tard, quelle taxe défie-t-il à pied ?"
+   },
+   {
+    "type": "apres",
+    "id": "quit-india-1942",
+    "texte": "Vingt-deux ans plus tard, que demande-t-il, cette fois sans compromis ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Non-Cooperation Movement",
+    "editeur": "Banglapedia (en anglais)",
+    "url": "https://en.banglapedia.org/index.php/Non-Cooperation_Movement",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mohandas Karamchand Gandhi surnommé le Mahatma  la Grande Âme",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Mohandas_Karamchand_Gandhi/120779",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mouvement de non-coopération",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mouvement_de_non-coop%C3%A9ration",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -4144,6 +4369,11 @@
     "texte": "En France, quelle loi avait déjà éloigné la religion du pouvoir ?"
    },
    {
+    "type": "avant",
+    "id": "non-cooperation-1920",
+    "texte": "En Inde, quel mouvement s’était allié aux défenseurs du calife ?"
+   },
+   {
     "type": "apres",
     "id": "daech-2014",
     "texte": "Qui prétend rétablir ce titre quatre-vingt-dix ans plus tard ?"
@@ -4677,6 +4907,7 @@
   "theme": "independances",
   "zone": "asie-sud",
   "niveau": 1,
+  "repere": true,
   "question": "En 1930, Gandhi marche 24 jours jusqu’à la mer pour défier une taxe britannique. Sur quel produit porte-t-elle ?",
   "choix": [
    "Le sel",
@@ -4717,6 +4948,21 @@
     "type": "ailleurs",
     "id": "aba-1929",
     "texte": "En Afrique, quelle révolte de femmes venait d’ébranler les Britanniques ?"
+   },
+   {
+    "type": "avant",
+    "id": "amritsar-1919",
+    "texte": "Quel drame avait déjà ruiné la confiance des Indiens ?"
+   },
+   {
+    "type": "avant",
+    "id": "non-cooperation-1920",
+    "texte": "Quel premier grand mouvement Gandhi avait-il déjà lancé ?"
+   },
+   {
+    "type": "apres",
+    "id": "ambedkar-1956",
+    "texte": "Quel autre dirigeant parlait au nom des plus exclus, en désaccord avec Gandhi ?"
    }
   ],
   "sources": [
@@ -6490,6 +6736,74 @@
   ]
  },
  {
+  "id": "lahore-1940",
+  "annee": 1940,
+  "periode": "1939-1945",
+  "theme": "independances",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que réclame la Ligue musulmane à Lahore, en mars 1940, pour les musulmans de l’Inde britannique ?",
+  "choix": [
+   "Des États indépendants, séparés du reste de l’Inde",
+   "Un roi musulman pour toute l’Inde",
+   "Le départ vers l’Arabie",
+   "Un siège à la Société des Nations"
+  ],
+  "contexte": "Son chef, Muhammad Ali Jinnah, soutient qu’hindous et musulmans forment deux nations. Le texte ne contient pas le mot « Pakistan » : c’est la presse hindoue qui l’appelle ainsi. Le Pakistan fête encore cet événement le 23 mars.",
+  "carte": {
+   "pays": [
+    "PAK",
+    "IND"
+   ],
+   "lieux": [
+    [
+     74.35,
+     31.55,
+     "Lahore"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "ligue-musulmane-1906",
+    "texte": "Quel but plus modeste ce parti avait-il à sa naissance ?"
+   },
+   {
+    "type": "apres",
+    "id": "calcutta-1946",
+    "texte": "Six ans plus tard, où cette demande tourne-t-elle à l’émeute ?"
+   },
+   {
+    "type": "apres",
+    "id": "partition-indes",
+    "texte": "Sept ans plus tard, quel pays naît de cette demande ?"
+   },
+   {
+    "type": "apres",
+    "id": "bangladesh-1971",
+    "texte": "Que devient ensuite la partie orientale de ce nouveau pays ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Lahore Resolution",
+    "editeur": "Banglapedia (en anglais)",
+    "url": "https://en.banglapedia.org/index.php/Lahore_Resolution",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Résolution de Lahore",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9solution_de_Lahore",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "charte-atlantique",
   "annee": 1941,
   "periode": "1939-1945",
@@ -7238,6 +7552,73 @@
   ]
  },
  {
+  "id": "quit-india-1942",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "independances",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que demande Gandhi aux Britanniques en août 1942, avec le mot d’ordre « Quit India » ?",
+  "choix": [
+   "De quitter l’Inde immédiatement",
+   "De libérer la France",
+   "De supprimer les castes",
+   "D’envoyer plus de troupes contre le Japon"
+  ],
+  "contexte": "En pleine Seconde Guerre mondiale, le parti du Congrès appelle à la désobéissance civile. Dès le lendemain, Gandhi, Nehru et les autres chefs sont arrêtés. Des lignes de téléphone et des voies ferrées sont sabotées. Plus de 90 000 personnes sont emprisonnées.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     72.88,
+     18.96,
+     "Bombay"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "non-cooperation-1920",
+    "texte": "Quelle première campagne nationale avait-il menée vingt-deux ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "famine-bengale",
+    "texte": "L’année suivante, quelle région est frappée par une catastrophe ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "indonesie-1945",
+    "texte": "Dans la colonie néerlandaise voisine, qui proclame l’indépendance trois ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "retrait-britannique-1947",
+    "texte": "Cinq ans plus tard, comment Londres organise-t-elle son départ ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Mohandas Karamchand Gandhi surnommé le Mahatma  la Grande Âme",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Mohandas_Karamchand_Gandhi/120779",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Quit India",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Quit_India",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "stalingrad",
   "annee": 1943,
   "periode": "1939-1945",
@@ -7358,6 +7739,16 @@
     "type": "apres",
     "id": "partition-indes",
     "texte": "Que devient l’Empire des Indes après la guerre ?"
+   },
+   {
+    "type": "avant",
+    "id": "quit-india-1942",
+    "texte": "Quelle révolte venait d’être écrasée dans le pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "revolution-verte-1968",
+    "texte": "Vingt-cinq ans plus tard, comment le pays s’éloigne-t-il de ce risque ?"
    }
   ],
   "sources": [
@@ -8411,6 +8802,11 @@
     "type": "apres",
     "id": "indonesie-1965",
     "texte": "Vingt ans plus tard, qui est massacré en Indonésie ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "quit-india-1942",
+    "texte": "En Inde, quel mot d’ordre avait déjà défié un empire colonial ?"
    }
   ],
   "sources": [
@@ -8478,6 +8874,11 @@
     "type": "apres",
     "id": "partition-indes",
     "texte": "Sur quoi débouchent ces violences un an plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "lahore-1940",
+    "texte": "Quelle demande politique avait fait monter la tension ?"
    }
   ],
   "sources": [
@@ -8698,6 +9099,7 @@
   "theme": "independances",
   "zone": "asie-sud",
   "niveau": 1,
+  "repere": true,
   "question": "En 1947, l’Empire britannique des Indes est partagé en deux États : l’Inde et…",
   "choix": [
    "Le Pakistan",
@@ -8778,6 +9180,36 @@
     "type": "ailleurs",
     "id": "irlande-1921",
     "texte": "En Europe, comment les Britanniques avaient-ils réglé la question de l’Irlande ?"
+   },
+   {
+    "type": "avant",
+    "id": "lahore-1940",
+    "texte": "Quelle demande votée en 1940 avait préparé ce partage ?"
+   },
+   {
+    "type": "apres",
+    "id": "hyderabad-1948",
+    "texte": "Après ce partage, que devient un prince qui refuse de choisir ?"
+   },
+   {
+    "type": "apres",
+    "id": "constitution-inde-1950",
+    "texte": "Trois ans plus tard, quel régime choisit l’Inde ?"
+   },
+   {
+    "type": "apres",
+    "id": "langue-bengali-1952",
+    "texte": "Cinq ans plus tard, qu’est-ce qui divise déjà les deux moitiés du Pakistan ?"
+   },
+   {
+    "type": "apres",
+    "id": "ayub-1958",
+    "texte": "Onze ans plus tard, qui prend le pouvoir dans ce nouveau pays musulman ?"
+   },
+   {
+    "type": "apres",
+    "id": "ayodhya-1992",
+    "texte": "Quarante-cinq ans plus tard, quel événement ravive les violences religieuses en Inde ?"
    }
   ],
   "sources": [
@@ -8852,6 +9284,11 @@
     "type": "apres",
     "id": "cachemire-1947",
     "texte": "Quelle région reste disputée après ce départ ?"
+   },
+   {
+    "type": "avant",
+    "id": "quit-india-1942",
+    "texte": "Quel appel Gandhi avait-il lancé cinq ans plus tôt ?"
    }
   ],
   "sources": [
@@ -8947,6 +9384,7 @@
   "theme": "conflits",
   "zone": "asie-sud",
   "niveau": 2,
+  "repere": true,
   "question": "Quelle région l’Inde et le Pakistan se disputent-ils depuis 1947 ?",
   "choix": [
    "Le Cachemire",
@@ -8999,6 +9437,11 @@
     "type": "apres",
     "id": "inde-pakistan-2025",
     "texte": "Pourquoi l’Inde frappe-t-elle le Pakistan en 2025 ?"
+   },
+   {
+    "type": "apres",
+    "id": "hyderabad-1948",
+    "texte": "Quel autre prince refuse aussi de choisir, et que lui arrive-t-il ?"
    }
   ],
   "sources": [
@@ -9678,6 +10121,74 @@
   ]
  },
  {
+  "id": "hyderabad-1948",
+  "annee": 1948,
+  "periode": "1946-1968",
+  "theme": "conflits",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "Comment l’État princier de Hyderabad, au centre de l’Inde, rejoint-il l’Inde en septembre 1948 ?",
+  "choix": [
+   "Il est envahi par l’armée indienne",
+   "Il vote par référendum",
+   "Il est vendu par les Britanniques",
+   "Il est échangé contre le Cachemire"
+  ],
+  "contexte": "Après 1947, les princes devaient rejoindre l’Inde ou le Pakistan. Le nizam, prince musulman d’un État à majorité hindoue, voulait rester indépendant. Sa défaite prend quelques jours. Des massacres de musulmans suivent : un rapport officiel longtemps gardé secret les estime entre 27 000 et 40 000 morts.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     78.47,
+     17.36,
+     "Hyderabad"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "cachemire-1947",
+    "texte": "Quel autre État princier provoque une guerre entre l’Inde et le Pakistan ?"
+   },
+   {
+    "type": "apres",
+    "id": "langues-inde-1956",
+    "texte": "Huit ans plus tard, selon quelle règle redessine-t-on la région ?"
+   },
+   {
+    "type": "avant",
+    "id": "partition-indes",
+    "texte": "Quel partage avait obligé les princes à choisir leur camp ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Hyderabad 1948, India’s hidden massacre",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.com/news/magazine-24159594",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Hyderabad",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/Hyderabad/124554",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Annexion de l'État de Hyderabad par l'Inde",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Annexion_de_l'%C3%89tat_de_Hyderabad_par_l'Inde",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "otan-1949",
   "annee": 1949,
   "periode": "1946-1968",
@@ -10107,6 +10618,75 @@
   ]
  },
  {
+  "id": "constitution-inde-1950",
+  "annee": 1950,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que devient l’Inde le 26 janvier 1950, quand sa Constitution entre en vigueur ?",
+  "choix": [
+   "Une république",
+   "Une monarchie",
+   "Un État hindou",
+   "Une dictature militaire"
+  ],
+  "contexte": "Le pays était resté lié à la Couronne britannique depuis l’indépendance de 1947. Le texte, le plus long du monde avec 395 articles, crée une démocratie parlementaire et fédérale. Il abolit aussi l’intouchabilité, l’exclusion des plus basses castes. Le 26 janvier est depuis une fête nationale.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     77.21,
+     28.61,
+     "New Delhi"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "partition-indes",
+    "texte": "Dans quelles conditions l’Inde était-elle devenue indépendante ?"
+   },
+   {
+    "type": "apres",
+    "id": "ambedkar-1956",
+    "texte": "Quel choix religieux fait plus tard le principal auteur de ce texte ?"
+   },
+   {
+    "type": "apres",
+    "id": "urgence-inde-1975",
+    "texte": "Quelle crise traverse cette démocratie vingt-cinq ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Entrée en vigueur de la première Constitution indienne",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1138",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Bhimrao Ram-ji Ambedkar",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Bhimrao_Ram-ji_Ambedkar/182253",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Constitution de l'Inde",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Constitution_de_l'Inde",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "ceca-1951",
   "annee": 1951,
   "periode": "1946-1968",
@@ -10426,6 +11006,79 @@
     "titre": "Coup d'État de 1952 en Égypte",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1952_en_%C3%89gypte",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "langue-bengali-1952",
+  "annee": 1952,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "repere": true,
+  "question": "Pourquoi des étudiants manifestent-ils à Dacca, au Pakistan oriental, le 21 février 1952 ?",
+  "choix": [
+   "Pour faire reconnaître leur langue, le bengali",
+   "Pour réclamer la fin de la guerre du Cachemire",
+   "Pour soutenir le roi",
+   "Pour obtenir la gratuité de l’université"
+  ],
+  "contexte": "Le pouvoir, installé au Pakistan occidental, voulait l’ourdou comme seule langue officielle. La police tire et tue plusieurs manifestants. Le bengali devient langue officielle à côté de l’ourdou en 1956. Depuis, l’Unesco a fait du 21 février la Journée internationale de la langue maternelle.",
+  "carte": {
+   "pays": [
+    "BGD",
+    "PAK"
+   ],
+   "lieux": [
+    [
+     90.41,
+     23.81,
+     "Dacca"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "partition-indes",
+    "texte": "Comment ce pays s’était-il retrouvé coupé en deux morceaux éloignés ?"
+   },
+   {
+    "type": "apres",
+    "id": "six-points-1966",
+    "texte": "Quatorze ans plus tard, que réclame cette région ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "langues-inde-1956",
+    "texte": "En Inde, comment une autre question sensible est-elle réglée quatre ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "bangladesh-1971",
+    "texte": "Où mène finalement ce désaccord ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "soweto-1976",
+    "texte": "En Afrique du Sud, contre quelle langue des élèves manifestent-ils aussi ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Language Movement",
+    "editeur": "Banglapedia (en anglais)",
+    "url": "https://en.banglapedia.org/index.php/Language_Movement",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Journée internationale de la langue maternelle",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_internationale_de_la_langue_maternelle",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -10947,6 +11600,11 @@
     "type": "apres",
     "id": "brics-2023",
     "texte": "Quels pays du Sud s’organisent aujourd’hui face à l’Occident ?"
+   },
+   {
+    "type": "apres",
+    "id": "non-alignes-1961",
+    "texte": "Quel mouvement prolonge cette conférence six ans plus tard ?"
    }
   ],
   "sources": [
@@ -11510,6 +12168,138 @@
   ]
  },
  {
+  "id": "ambedkar-1956",
+  "annee": 1956,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "Pourquoi le juriste indien Ambedkar se convertit-il au bouddhisme en octobre 1956, avec des centaines de milliers de personnes ?",
+  "choix": [
+   "Pour échapper au système des castes",
+   "Pour s’installer au Tibet",
+   "Pour plaire à Gandhi",
+   "Pour devenir moine"
+  ],
+  "contexte": "Né dans une famille d’« intouchables », il avait subi des humiliations malgré ses diplômes de New York et de Londres. Il avait été le principal rédacteur de la Constitution indienne. Il jugeait que les lois ne suffisaient pas à changer le sort des siens. Il meurt deux mois plus tard.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     79.09,
+     21.15,
+     "Nagpur"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "constitution-inde-1950",
+    "texte": "Quel grand texte ce juriste avait-il rédigé ?"
+   },
+   {
+    "type": "apres",
+    "id": "langues-inde-1956",
+    "texte": "Quelques semaines plus tard, qu’est-ce qui change sur la carte de l’Inde ?"
+   },
+   {
+    "type": "avant",
+    "id": "marche-du-sel",
+    "texte": "Quel autre dirigeant indien, avec qui il était en désaccord, était déjà célèbre ?"
+   },
+   {
+    "type": "apres",
+    "id": "modi-2014",
+    "texte": "Quel courant politique gouverne l’Inde bien plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Bhimrao Ram-ji Ambedkar",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Bhimrao_Ram-ji_Ambedkar/182253",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Bhimrao Ramji Ambedkar",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bhimrao_Ramji_Ambedkar",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "langues-inde-1956",
+  "annee": 1956,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "Selon quel critère l’Inde redessine-t-elle les frontières de ses États en novembre 1956 ?",
+  "choix": [
+   "La langue parlée par les habitants",
+   "La religion des habitants",
+   "Le nombre d’habitants",
+   "Les anciennes frontières des princes"
+  ],
+  "contexte": "Le Premier ministre Nehru avait d’abord refusé ce choix. Après des manifestations parfois violentes, il cède : 14 États sont formés, comme le Kerala, où l’on parle malayalam. L’Inde compte des centaines de langues. L’hindi, la plus parlée, n’est pas majoritaire.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     77.21,
+     28.61,
+     "New Delhi"
+    ],
+    [
+     76.95,
+     8.5,
+     "Trivandrum"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "ambedkar-1956",
+    "texte": "La même année, quel autre combat agite la société indienne ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "langue-bengali-1952",
+    "texte": "Au Pakistan, quelle question avait déjà fait des morts ?"
+   },
+   {
+    "type": "avant",
+    "id": "hyderabad-1948",
+    "texte": "D’où venait l’un des États découpés à cette occasion ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Entrée en vigueur du States Reorganization Act en Inde",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1139",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Réorganisations des États indiens#States Reorganisations Act de 1956",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9organisations_des_%C3%89tats_indiens%23States_Reorganisations_Act_de_1956",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "ghana-1957",
   "annee": 1957,
   "periode": "1946-1968",
@@ -11881,6 +12671,11 @@
     "type": "ailleurs",
     "id": "ujamaa-1967",
     "texte": "En Afrique, quel président tente aussi de regrouper les paysans ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "revolution-verte-1968",
+    "texte": "En Inde, quelle autre voie prend l’agriculture ?"
    }
   ],
   "sources": [
@@ -12050,6 +12845,80 @@
     "titre": "République arabe unie",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_arabe_unie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "ayub-1958",
+  "annee": 1958,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "repere": true,
+  "question": "Que vit le Pakistan pour la première fois en octobre 1958 ?",
+  "choix": [
+   "Un coup d’État militaire",
+   "Un essai nucléaire",
+   "L’élection d’une femme à la tête du pays",
+   "Une guerre contre l’Iran"
+  ],
+  "contexte": "Le général Ayub Khan prend le pouvoir sans effusion de sang. Il dirige le pays pendant plus de dix ans et décide de bâtir une nouvelle capitale, Islamabad. Des manifestations le forcent à partir en 1969. L’armée reviendra au pouvoir en 1977 et en 1999.",
+  "carte": {
+   "pays": [
+    "PAK"
+   ],
+   "lieux": [
+    [
+     73.05,
+     33.68,
+     "Islamabad"
+    ],
+    [
+     67.01,
+     24.86,
+     "Karachi"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "partition-indes",
+    "texte": "Comment ce jeune pays était-il né onze ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "six-points-1966",
+    "texte": "Quelle région se dit alors maltraitée par ce régime ?"
+   },
+   {
+    "type": "apres",
+    "id": "zia-1977",
+    "texte": "Dix-neuf ans plus tard, comment l’histoire se répète-t-elle ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Démission du président pakistanais Ayub Khan",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/434",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Muhammad Ayyub Khan",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Muhammad_Ayyub_Khan/106980",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Muhammad Ayub Khan",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Muhammad_Ayub_Khan",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -12483,6 +13352,11 @@
     "type": "apres",
     "id": "rivonia-1964",
     "texte": "Après ce massacre, que risque un dirigeant de l’ANC ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "amritsar-1919",
+    "texte": "En Inde, que s’était-il passé face à une foule sans armes, quarante ans plus tôt ?"
    }
   ],
   "sources": [
@@ -12509,6 +13383,7 @@
   "theme": "droits",
   "zone": "asie-sud",
   "niveau": 3,
+  "repere": true,
   "question": "Dans quel pays une femme devient-elle pour la première fois au monde Première ministre, en 1960 ?",
   "choix": [
    "Ceylan (aujourd’hui le Sri Lanka)",
@@ -12549,6 +13424,11 @@
     "type": "ailleurs",
     "id": "thatcher-1979",
     "texte": "En Europe, qui sera la première femme à ce poste au Royaume-Uni ?"
+   },
+   {
+    "type": "apres",
+    "id": "urgence-inde-1975",
+    "texte": "En Inde, comment une autre dirigeante s’accroche-t-elle au pouvoir ?"
    }
   ],
   "sources": [
@@ -12948,6 +13828,11 @@
     "type": "apres",
     "id": "brandt-1970",
     "texte": "Comment un dirigeant de l’Ouest renoue-t-il ensuite avec l’Est ?"
+   },
+   {
+    "type": "apres",
+    "id": "non-alignes-1961",
+    "texte": "Le mois suivant, que veulent les pays réunis à Belgrade ?"
    }
   ],
   "sources": [
@@ -13452,6 +14337,71 @@
   ]
  },
  {
+  "id": "non-alignes-1961",
+  "annee": 1961,
+  "periode": "1946-1968",
+  "theme": "diplomatie",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "question": "Que refusent les pays « non-alignés », réunis à Belgrade en septembre 1961 ?",
+  "choix": [
+   "De choisir entre le camp américain et le camp soviétique",
+   "De commercer entre eux",
+   "D’entrer à l’ONU",
+   "De rendre leurs colonies"
+  ],
+  "contexte": "L’Indien Nehru, l’Égyptien Nasser, l’Indonésien Sukarno et le Yougoslave Tito sont parmi les fondateurs. Beaucoup de ces pays viennent d’être libérés de la colonisation. Beaucoup souhaitent aussi le désarmement, juste après la construction du mur de Berlin.",
+  "carte": {
+   "pays": [
+    "SRB",
+    "IND",
+    "EGY",
+    "IDN",
+    "GHA"
+   ],
+   "lieux": [
+    [
+     20.46,
+     44.82,
+     "Belgrade"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mur-1961",
+    "texte": "Quelle crise venait de couper l’Europe en deux ?"
+   },
+   {
+    "type": "apres",
+    "id": "chine-inde-1962",
+    "texte": "L’année suivante, quelle guerre fragilise l’Inde ?"
+   },
+   {
+    "type": "avant",
+    "id": "bandung",
+    "texte": "Quelle conférence avait préparé ce mouvement ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Ouverture d'une conférence des pays non-alignés à Belgrade",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/441",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mouvement des non-alignés",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mouvement_des_non-align%C3%A9s",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "missiles-turquie",
   "annee": 1962,
   "periode": "1946-1968",
@@ -13650,6 +14600,11 @@
     "type": "avant",
     "id": "cachemire-1947",
     "texte": "L’Inde avait-elle déjà une région disputée avec un autre voisin ?"
+   },
+   {
+    "type": "avant",
+    "id": "non-alignes-1961",
+    "texte": "Quel idéal de paix l’Inde défendait-elle un an plus tôt ?"
    }
   ],
   "sources": [
@@ -14967,6 +15922,85 @@
   ]
  },
  {
+  "id": "six-points-1966",
+  "annee": 1966,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "Que réclame Sheikh Mujibur Rahman en 1966 avec son programme en « six points » pour le Pakistan oriental ?",
+  "choix": [
+   "Une large autonomie",
+   "Le retour à l’Inde",
+   "L’interdiction du bengali",
+   "Une guerre contre la Birmanie"
+  ],
+  "contexte": "Le Pakistan est alors formé de deux parties séparées par l’Inde. L’est se dit exploité par l’ouest, qui tient l’armée et l’argent. Mujib demande une vraie fédération, avec un contrôle local des impôts. Il est arrêté, mais son parti gagne les élections de décembre 1970.",
+  "carte": {
+   "pays": [
+    "BGD",
+    "PAK"
+   ],
+   "lieux": [
+    [
+     90.41,
+     23.81,
+     "Dacca"
+    ],
+    [
+     74.35,
+     31.55,
+     "Lahore"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "ayub-1958",
+    "texte": "Quel régime dirigeait alors tout le Pakistan ?"
+   },
+   {
+    "type": "apres",
+    "id": "bangladesh-1971",
+    "texte": "Cinq ans plus tard, que se passe-t-il quand l’armée refuse ces demandes ?"
+   },
+   {
+    "type": "apres",
+    "id": "mujib-1975",
+    "texte": "Comment finit l’auteur de ce programme ?"
+   },
+   {
+    "type": "avant",
+    "id": "langue-bengali-1952",
+    "texte": "Quel combat avait déjà opposé la région au pouvoir central ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Six-point Programme",
+    "editeur": "Banglapedia (en anglais)",
+    "url": "https://en.banglapedia.org/index.php/Six-point_Programme",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mujibur Rahman",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Mujibur_Rahman/140185",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mouvement en six points",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mouvement_en_six_points",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "six-jours-1967",
   "annee": 1967,
   "periode": "1946-1968",
@@ -15819,6 +16853,67 @@
   ]
  },
  {
+  "id": "revolution-verte-1968",
+  "annee": 1968,
+  "periode": "1946-1968",
+  "theme": "economie",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "question": "Que permet la « révolution verte » en Inde, à partir des années 1960 ?",
+  "choix": [
+   "Une forte hausse des récoltes de céréales",
+   "La sauvegarde des forêts",
+   "La fin des pesticides",
+   "L’élection d’un parti écologiste"
+  ],
+  "contexte": "De nouvelles variétés de blé, mises au point avec l’Américain Norman Borlaug, sont associées aux engrais et à l’irrigation. L’Inde, qui craignait la famine, devient capable de se nourrir. Mais les dégâts sur l’environnement sont importants. Borlaug reçoit le prix Nobel de la paix en 1970.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     75.85,
+     30.9,
+     "Pendjab"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "famine-bengale",
+    "texte": "Quelle catastrophe hantait encore les Indiens ?"
+   },
+   {
+    "type": "apres",
+    "id": "bhopal-1984",
+    "texte": "Quelle usine de pesticides devient tristement célèbre ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "grand-bond",
+    "texte": "En Chine, qu’avait provoqué une autre politique agricole dix ans plus tôt ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Norman Borlaug, Facts",
+    "editeur": "NobelPrize.org (en anglais)",
+    "url": "https://www.nobelprize.org/prizes/peace/1970/borlaug/facts/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution verte en Inde",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_verte_en_Inde",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "apollo-11",
   "annee": 1969,
   "periode": "1969-1991",
@@ -16088,6 +17183,7 @@
   "theme": "independances",
   "zone": "asie-sud",
   "niveau": 2,
+  "repere": true,
   "question": "Quel État naît en 1971 de la sécession du Pakistan oriental ?",
   "choix": [
    "Le Bangladesh",
@@ -16122,6 +17218,36 @@
     "type": "apres",
     "id": "essais-nucleaires-1998",
     "texte": "Comment évolue ensuite la rivalité entre l’Inde et le Pakistan ?"
+   },
+   {
+    "type": "avant",
+    "id": "lahore-1940",
+    "texte": "Que demandait déjà la Ligue musulmane en 1940 ?"
+   },
+   {
+    "type": "avant",
+    "id": "langue-bengali-1952",
+    "texte": "Quelle colère avait déjà éclaté à Dacca dix-neuf ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "six-points-1966",
+    "texte": "Cinq ans plus tôt, que demandait cette région, sans parler encore d’indépendance ?"
+   },
+   {
+    "type": "apres",
+    "id": "urgence-inde-1975",
+    "texte": "En Inde, comment gouverne ensuite la dirigeante victorieuse de cette guerre ?"
+   },
+   {
+    "type": "apres",
+    "id": "mujib-1975",
+    "texte": "Quatre ans plus tard, que devient le père de l’indépendance ?"
+   },
+   {
+    "type": "apres",
+    "id": "hasina-2024",
+    "texte": "Un demi-siècle plus tard, quelle dirigeante tombe pour une affaire liée aux anciens combattants ?"
    }
   ],
   "sources": [
@@ -16735,6 +17861,11 @@
     "type": "apres",
     "id": "chili-1988",
     "texte": "Quinze ans plus tard, que répondent les Chiliens à Pinochet ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "turquie-1980",
+    "texte": "En Turquie, qui prend le pouvoir par la force sept ans plus tard ?"
    }
   ],
   "sources": [
@@ -17928,6 +19059,153 @@
   ]
  },
  {
+  "id": "urgence-inde-1975",
+  "annee": 1975,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que décide la Première ministre indienne Indira Gandhi en juin 1975 ?",
+  "choix": [
+   "De proclamer l’état d’urgence et de suspendre les libertés",
+   "De démissionner",
+   "D’abolir les castes",
+   "De déclarer la guerre à la Chine"
+  ],
+  "contexte": "Un tribunal venait d’annuler son élection de 1971 pour fraude. Environ 100 000 opposants sont emprisonnés et les élections repoussées. L’état d’urgence dure vingt et un mois. Quand elle rappelle les électeurs aux urnes, en 1977, elle est battue ; elle revient au pouvoir en 1980.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     77.21,
+     28.61,
+     "New Delhi"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "bangladesh-1971",
+    "texte": "Quelle victoire l’avait rendue très populaire quatre ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "indira-gandhi-1984",
+    "texte": "Comment meurt-elle neuf ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "bandaranaike-1960",
+    "texte": "Dans quel pays voisin une femme avait-elle gouverné avant elle ?"
+   },
+   {
+    "type": "apres",
+    "id": "liberalisation-inde-1991",
+    "texte": "Seize ans plus tard, quel autre tournant change le pays ?"
+   },
+   {
+    "type": "avant",
+    "id": "constitution-inde-1950",
+    "texte": "Quel texte garantissait les libertés suspendues ce jour-là ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Proclamation de l'état d'urgence en Inde",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1146",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Indira Gandhi",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Indira_Gandhi/120780",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "État d'urgence (Inde)",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89tat_d'urgence_(Inde)",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "mujib-1975",
+  "annee": 1975,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "Qu’arrive-t-il à Sheikh Mujibur Rahman, fondateur du Bangladesh, le 15 août 1975 ?",
+  "choix": [
+   "Il est assassiné lors d’un coup d’État militaire",
+   "Il reçoit le prix Nobel de la paix",
+   "Il part vivre à Londres",
+   "Il est réélu président"
+  ],
+  "contexte": "Après la guerre, le pays restait fragile. Mujib avait décrété l’état d’urgence en 1974, puis obtenu les pleins pouvoirs. Les membres de sa famille présents sont tués avec lui. Une de ses filles, Sheikh Hasina, alors à l’étranger, dirigera plus tard le pays.",
+  "carte": {
+   "pays": [
+    "BGD"
+   ],
+   "lieux": [
+    [
+     90.41,
+     23.81,
+     "Dacca"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "bangladesh-1971",
+    "texte": "Quel pays cet homme avait-il fondé ?"
+   },
+   {
+    "type": "apres",
+    "id": "hasina-2024",
+    "texte": "Que devient sa fille, un demi-siècle plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "six-points-1966",
+    "texte": "Quel programme l’avait rendu populaire ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Mujibur Rahman",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Mujibur_Rahman/140185",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Rahman, Bangabandhu Sheikh Mujibur",
+    "editeur": "Banglapedia (en anglais)",
+    "url": "https://en.banglapedia.org/index.php/Rahman,_Bangabandhu_Sheikh_Mujibur",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Sheikh Mujibur Rahman",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Sheikh_Mujibur_Rahman",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "soweto-1976",
   "annee": 1976,
   "periode": "1969-1991",
@@ -17975,6 +19253,11 @@
     "type": "apres",
     "id": "biko-1977",
     "texte": "Que devient l’un des inspirateurs de cette jeunesse un an plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "langue-bengali-1952",
+    "texte": "Au Pakistan, pourquoi des étudiants avaient-ils déjà été tués vingt-quatre ans plus tôt ?"
    }
   ],
   "sources": [
@@ -18227,6 +19510,80 @@
     "titre": "Steve Biko",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Steve_Biko",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "zia-1977",
+  "annee": 1977,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "repere": true,
+  "question": "Quelle politique le général Zia-ul-Haq mène-t-il au Pakistan après son coup d’État de juillet 1977 ?",
+  "choix": [
+   "Il islamise la société et les lois",
+   "Il interdit les mosquées",
+   "Il rend le pouvoir au bout d’un mois",
+   "Il réunit le Pakistan et l’Inde"
+  ],
+  "contexte": "Il renverse le Premier ministre Zulfikar Ali Bhutto, qui est pendu en 1979. Il devient un allié des États-Unis en aidant les combattants afghans contre l’armée soviétique. Il meurt en 1988 dans un accident d’avion jamais vraiment expliqué.",
+  "carte": {
+   "pays": [
+    "PAK"
+   ],
+   "lieux": [
+    [
+     73.05,
+     33.68,
+     "Islamabad"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "ayub-1958",
+    "texte": "Quel général avait montré l’exemple ?"
+   },
+   {
+    "type": "apres",
+    "id": "afghanistan-1979",
+    "texte": "Quelle guerre voisine fait de lui un allié précieux de Washington ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "iran-1979",
+    "texte": "En Iran, qui prend aussi le pouvoir au nom de la religion ?"
+   },
+   {
+    "type": "apres",
+    "id": "benazir-1988",
+    "texte": "Qui gagne les élections après sa mort ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Renversement du gouvernement de Zulfikar Ali Bhutto au Pakistan",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/655",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Décès du président pakistanais Zia-ul-Haq",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/435",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Muhammad Zia-ul-Haq",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Muhammad_Zia-ul-Haq",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -18496,6 +19853,11 @@
     "type": "avant",
     "id": "revolution-blanche-1963",
     "texte": "Quelles réformes le chah avait-il tentées avant sa chute ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "zia-1977",
+    "texte": "Au Pakistan voisin, quelle politique menait un général depuis deux ans ?"
    }
   ],
   "sources": [
@@ -18696,6 +20058,7 @@
   "theme": "conflits",
   "zone": "asie-sud",
   "niveau": 2,
+  "repere": true,
   "question": "Quel pays envahit l’Afghanistan en décembre 1979 ?",
   "choix": [
    "L’URSS",
@@ -18731,6 +20094,11 @@
     "type": "apres",
     "id": "kaboul-2021",
     "texte": "Quarante ans plus tard, qui prend le pouvoir à Kaboul ?"
+   },
+   {
+    "type": "avant",
+    "id": "zia-1977",
+    "texte": "Qui dirige alors le pays par où passent les armes des résistants ?"
    }
   ],
   "sources": [
@@ -18866,6 +20234,11 @@
     "type": "apres",
     "id": "mineurs-1984",
     "texte": "Quel long conflit social l’oppose aux syndicats ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "benazir-1988",
+    "texte": "Au Pakistan, quelle autre femme arrive au pouvoir neuf ans plus tard ?"
    },
    {
     "type": "apres",
@@ -19249,6 +20622,11 @@
     "type": "apres",
     "id": "akp-2002",
     "texte": "Quel parti l’emporte ensuite, malgré la méfiance des généraux ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "chili-allende",
+    "texte": "Au Chili, quel président un coup d’État avait-il renversé sept ans plus tôt ?"
    },
    {
     "type": "avant",
@@ -20078,6 +21456,7 @@
   "theme": "regimes",
   "zone": "asie-sud",
   "niveau": 2,
+  "repere": true,
   "question": "Par qui la Première ministre indienne Indira Gandhi est-elle assassinée en 1984 ?",
   "choix": [
    "Par ses gardes du corps sikhs",
@@ -20123,6 +21502,11 @@
     "type": "avant",
     "id": "partition-indes",
     "texte": "Pourquoi le Pendjab était-il si meurtri ? Le partage de 1947"
+   },
+   {
+    "type": "avant",
+    "id": "urgence-inde-1975",
+    "texte": "Quel épisode avait marqué sa carrière neuf ans plus tôt ?"
    }
   ],
   "sources": [
@@ -20185,6 +21569,11 @@
     "type": "ailleurs",
     "id": "saro-wiwa-1995",
     "texte": "Au Nigeria, quelles entreprises un écrivain accuse-t-il dix ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "revolution-verte-1968",
+    "texte": "Pourquoi l’agriculture indienne utilisait-elle autant de produits chimiques ?"
    }
   ],
   "sources": [
@@ -21373,6 +22762,77 @@
   ]
  },
  {
+  "id": "benazir-1988",
+  "annee": 1988,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 1,
+  "question": "Qui devient en décembre 1988 la première femme élue à la tête d’un pays musulman ?",
+  "choix": [
+   "Benazir Bhutto",
+   "Indira Gandhi",
+   "Malala Yousafzai",
+   "Sheikh Hasina"
+  ],
+  "contexte": "Elle prend la tête du Pakistan à 35 ans. Son père, Premier ministre, avait été pendu par les militaires. Renvoyée deux fois pour des accusations de corruption, elle part en exil. Elle est assassinée le 27 décembre 2007 pendant une campagne électorale.",
+  "carte": {
+   "pays": [
+    "PAK"
+   ],
+   "lieux": [
+    [
+     73.05,
+     33.68,
+     "Islamabad"
+    ],
+    [
+     73.05,
+     33.6,
+     "Rawalpindi"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "zia-1977",
+    "texte": "Quel général avait fait exécuter son père ?"
+   },
+   {
+    "type": "apres",
+    "id": "essais-nucleaires-1998",
+    "texte": "Quelle démonstration de force fait le Pakistan dix ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "thatcher-1979",
+    "texte": "Au Royaume-Uni, quelle autre femme gouvernait déjà depuis neuf ans ?"
+   },
+   {
+    "type": "apres",
+    "id": "malala-2014",
+    "texte": "Quelle jeune Pakistanaise devient à son tour célèbre dans le monde ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Assassinat de Benazir Bhutto au Pakistan",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/972",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Benazir Bhutto",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Benazir_Bhutto",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mur-de-berlin",
   "annee": 1989,
   "periode": "1969-1991",
@@ -22255,6 +23715,68 @@
   ]
  },
  {
+  "id": "liberalisation-inde-1991",
+  "annee": 1991,
+  "periode": "1969-1991",
+  "theme": "economie",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que décide l’Inde en 1991, face à une grave crise financière ?",
+  "choix": [
+   "D’ouvrir son économie au marché mondial",
+   "De nationaliser toutes les usines",
+   "De quitter l’ONU",
+   "D’abandonner la roupie"
+  ],
+  "contexte": "Le ministre des Finances, Manmohan Singh, baisse les droits de douane, attire les entreprises étrangères et privatise. Le pays protégeait beaucoup son économie depuis l’indépendance. La croissance accélère, mais les inégalités de revenus augmentent. Singh sera Premier ministre de 2004 à 2014.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     77.21,
+     28.61,
+     "New Delhi"
+    ],
+    [
+     77.59,
+     12.97,
+     "Bangalore"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "urgence-inde-1975",
+    "texte": "Quelle crise politique avait marqué la période précédente ?"
+   },
+   {
+    "type": "apres",
+    "id": "lune-inde-2023",
+    "texte": "Quel exploit montre la montée en puissance de l’Inde ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Manmohan Singh",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Manmohan_Singh/144973",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Économie de l'Inde",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_de_l'Inde",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "algerie-1992",
   "annee": 1992,
   "periode": "1992-2008",
@@ -22710,6 +24232,64 @@
     "titre": "Terra nullius",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Terra_nullius",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "ayodhya-1992",
+  "annee": 1992,
+  "periode": "1992-2008",
+  "theme": "conflits",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que détruisent des militants hindous à Ayodhya, en Inde, le 6 décembre 1992 ?",
+  "choix": [
+   "Une mosquée du XVIe siècle",
+   "Une usine américaine",
+   "Le palais du vice-roi",
+   "Une statue de Gandhi"
+  ],
+  "contexte": "Ils affirment qu’elle se trouvait sur le lieu de naissance du dieu Rama. Les émeutes qui suivent font plus de 2 000 morts, en majorité musulmans. L’affaire fait grandir le parti nationaliste hindou, le BJP. Un temple est inauguré au même endroit en janvier 2024 par le Premier ministre Narendra Modi.",
+  "debat": "Des nationalistes hindous disent qu’un temple avait été détruit pour bâtir cet édifice. En 2010, des juges ont conclu à la présence de vestiges d’un temple. Ce point et le sens de ces vestiges sont restés disputés.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     82.19,
+     26.8,
+     "Ayodhya"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "partition-indes",
+    "texte": "D’où viennent les tensions entre hindous et musulmans de l’Inde moderne ?"
+   },
+   {
+    "type": "apres",
+    "id": "modi-2014",
+    "texte": "Quel dirigeant profite plus tard de ce courant politique ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Ayodhya",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/Ayodhya/106972",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mosquée de Babri",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_de_Babri",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -24294,6 +25874,7 @@
   "theme": "conflits",
   "zone": "asie-sud",
   "niveau": 2,
+  "repere": true,
   "question": "En mai 1998, que font l’Inde puis le Pakistan, à quelques jours d’intervalle ?",
   "choix": [
    "Des essais nucléaires",
@@ -24338,6 +25919,11 @@
     "type": "avant",
     "id": "cachemire-1947",
     "texte": "Quelle région oppose ces deux pays depuis 1947 ?"
+   },
+   {
+    "type": "avant",
+    "id": "benazir-1988",
+    "texte": "Qui avait dirigé le pays dans les années précédentes ?"
    }
   ],
   "sources": [
@@ -27807,6 +29393,11 @@
     "type": "ailleurs",
     "id": "bhopal-1984",
     "texte": "En Inde, quelle catastrophe avait déjà frappé une ville ouvrière ?"
+   },
+   {
+    "type": "apres",
+    "id": "hasina-2024",
+    "texte": "Onze ans plus tard, quelle colère renverse le gouvernement ?"
    }
   ],
   "sources": [
@@ -28375,6 +29966,11 @@
     "type": "avant",
     "id": "pekin-1995",
     "texte": "De quoi le monde avait-il débattu à Pékin en 1995 ?"
+   },
+   {
+    "type": "avant",
+    "id": "benazir-1988",
+    "texte": "Quelle femme avait déjà marqué l’histoire de ce pays ?"
    }
   ],
   "sources": [
@@ -28389,6 +29985,72 @@
     "titre": "Malala Yousafzai",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Malala_Yousafzai",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "modi-2014",
+  "annee": 2014,
+  "periode": "2009-",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 1,
+  "question": "Quel dirigeant du parti nationaliste hindou devient Premier ministre de l’Inde en mai 2014 ?",
+  "choix": [
+   "Narendra Modi",
+   "Rahul Gandhi",
+   "Manmohan Singh",
+   "Imran Khan"
+  ],
+  "contexte": "Son parti, le BJP, obtient à lui seul la majorité absolue à la Chambre du peuple, contre le parti du Congrès, qui avait dominé le pays depuis l’indépendance. Il est reconduit en 2019 et en 2024. Ses opposants lui reprochent sa politique envers les musulmans.",
+  "carte": {
+   "pays": [
+    "IND"
+   ],
+   "lieux": [
+    [
+     77.21,
+     28.61,
+     "New Delhi"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "ayodhya-1992",
+    "texte": "Quelle affaire avait fait grandir son parti ?"
+   },
+   {
+    "type": "apres",
+    "id": "lune-inde-2023",
+    "texte": "Quel succès scientifique marque son deuxième mandat ?"
+   },
+   {
+    "type": "apres",
+    "id": "inde-pakistan-2025",
+    "texte": "À quel événement répond-il par des frappes en 2025 ?"
+   },
+   {
+    "type": "avant",
+    "id": "ambedkar-1956",
+    "texte": "Quel juriste avait défendu une autre idée de l’Inde ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Élection en Inde d'un gouvernement dirigé par le Parti Bharatiya Janata de Narendra Modi",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1225",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Narendra Modi",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Narendra_Modi",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -29745,6 +31407,7 @@
   "theme": "regimes",
   "zone": "asie-sud",
   "niveau": 1,
+  "repere": true,
   "question": "Qui reprend le pouvoir à Kaboul le 15 août 2021 ?",
   "choix": [
    "Les talibans",
@@ -30508,6 +32171,16 @@
     "type": "ailleurs",
     "id": "lune-chine-2019",
     "texte": "Et la Chine, où s’était-elle posée en 2019 ?"
+   },
+   {
+    "type": "avant",
+    "id": "liberalisation-inde-1991",
+    "texte": "Quel virage économique avait changé l’Inde trente ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "modi-2014",
+    "texte": "Qui dirige l’Inde à ce moment-là ?"
    }
   ],
   "sources": [
@@ -30803,6 +32476,73 @@
   ]
  },
  {
+  "id": "hasina-2024",
+  "annee": 2024,
+  "periode": "2009-",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "question": "Qui fait tomber Sheikh Hasina, Première ministre du Bangladesh, le 5 août 2024 ?",
+  "choix": [
+   "Un mouvement de protestation mené par des étudiants",
+   "Une invasion indienne",
+   "Une défaite aux élections",
+   "Un parti islamiste armé"
+  ],
+  "contexte": "Tout part d’un système de quotas qui réservait des emplois publics aux descendants des combattants de 1971. La répression fait des centaines de morts. Hasina s’enfuit en Inde après plus de vingt ans de pouvoir en tout. Le prix Nobel de la paix Muhammad Yunus dirige le pays par intérim.",
+  "carte": {
+   "pays": [
+    "BGD",
+    "IND"
+   ],
+   "lieux": [
+    [
+     90.41,
+     23.81,
+     "Dacca"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "rana-plaza-2013",
+    "texte": "Quel drame avait déjà montré les conditions de travail du pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "nepal-2025",
+    "texte": "L’année suivante, quel pays voisin connaît une révolte semblable ?"
+   },
+   {
+    "type": "avant",
+    "id": "mujib-1975",
+    "texte": "De quel drame familial cette dirigeante est-elle la survivante ?"
+   },
+   {
+    "type": "avant",
+    "id": "bangladesh-1971",
+    "texte": "De quelle guerre venaient ces combattants ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Démission de la première ministre du Bangladesh, Sheikh Hasina",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/2121",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Sheikh Hasina",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Sheikh_Hasina",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "inde-pakistan-2025",
   "annee": 2025,
   "periode": "2009-",
@@ -30846,6 +32586,11 @@
     "type": "avant",
     "id": "cachemire-1947",
     "texte": "À quand remonte la dispute derrière ces frappes ?"
+   },
+   {
+    "type": "avant",
+    "id": "modi-2014",
+    "texte": "Quel dirigeant ordonne ces frappes, et depuis quand gouverne-t-il ?"
    }
   ],
   "sources": [
@@ -31075,6 +32820,11 @@
     "type": "avant",
     "id": "nepal-2001",
     "texte": "Quel drame avait déjà ébranlé le Népal ?"
+   },
+   {
+    "type": "avant",
+    "id": "hasina-2024",
+    "texte": "Dans la région, quel gouvernement était déjà tombé un an plus tôt ?"
    }
   ],
   "sources": [
