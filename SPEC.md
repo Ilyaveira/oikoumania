@@ -2,10 +2,11 @@
 
 ## Décisions d'Apolline
 - Nom : Oikoumania. Mode solo. Langue : français.
+- Partie sans fin (27/12/2026, à la place des 10 questions du prototype) : les questions s'enchaînent, « Arrêter » mène au bilan. Toutes les questions sont posées avant qu'une revienne. Seule la révision des erreurs a une fin.
 - C'est avant tout un jeu de quiz ; chaque question est suivie d'un petit « Pour aller plus loin » qui donne du contexte.
 
 ## Cadrage proposé (à confirmer par Apolline)
-- Partie de 10 questions à 4 choix, sans chrono.
+- Questions à 4 choix, sans chrono.
 - Environ 50 questions pour le prototype, puis environ 300 si le format convient.
 
 ## Classement

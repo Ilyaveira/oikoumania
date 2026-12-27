@@ -1,6 +1,5 @@
 'use strict';
-const APP_V='0.1.0';
-const PAR_PARTIE=10;
+const APP_V='0.2.0';
 const DEBUT=1901,FIN=Math.max(2026,new Date().getFullYear());
 const CLE='oikoumania:v1';
 const AXES=[['periodes','periode','Périodes','toutes'],['themes','theme','Thèmes','tous'],['zones','zone','Zones du monde','toutes'],['niveaux','niveau','Niveaux','tous']];
@@ -36,14 +35,10 @@ const filtre=axe=>mem.filtres[axe]||[];
 const selection=()=>Q.filter(q=>AXES.every(([axe,champ])=>!filtre(axe).length||filtre(axe).includes(q[champ])));
 // Priorité aux questions ratées, puis aux inédites, puis aux moins réussies.
 function poids(q){const s=mem.suivi[q.id];return !s?3:!s.ok?4:1/(1+s.justes)}
-function tirer(pool,n){
-  const reste=[...pool],pris=[];
-  while(pris.length<n&&reste.length){
-    let x=Math.random()*reste.reduce((a,q)=>a+poids(q),0),i=0;
-    while(i<reste.length-1&&(x-=poids(reste[i]))>0)i++;
-    pris.push(...reste.splice(i,1));
-  }
-  return pris;
+function tirer(pool){
+  let x=Math.random()*pool.reduce((a,q)=>a+poids(q),0),i=0;
+  while(i<pool.length-1&&(x-=poids(pool[i]))>0)i++;
+  return pool[i];
 }
 
 /* ---------- Frise ---------- */
@@ -59,8 +54,9 @@ const aRevoir=()=>Q.filter(q=>mem.suivi[q.id]&&!mem.suivi[q.id].ok);
 function accueil(){
   partie=null;
   const vues=Q.filter(q=>mem.suivi[q.id]),erreurs=aRevoir();
-  const jouer=h('button',{class:'principal',onclick:()=>lancer(tirer(selection(),PAR_PARTIE))});
-  const maj=()=>{const n=selection().length;jouer.disabled=!n;jouer.textContent=n?`Jouer ${pluriel(Math.min(n,PAR_PARTIE),'question')}`:'Aucune question pour ces filtres'};
+  const jouer=h('button',{class:'principal',onclick:()=>lancer(selection())});
+  const compte=h('span');
+  const maj=()=>{const n=selection().length;jouer.disabled=!n;jouer.textContent=n?'Jouer':'Aucune question pour ces filtres';compte.textContent=n===Q.length?`${n} questions, toutes sourcées.`:`${pluriel(n,'question')} sur ${Q.length} avec ces filtres.`};
   maj();
   afficher(
     h('header',{class:'bandeau accueil'},h('h1',{tabindex:'-1'},'Oikoumania'),
@@ -68,10 +64,10 @@ function accueil(){
       frise(vues.map(q=>({an:q.annee,ok:mem.suivi[q.id].ok})))),
     h('div',{class:'corps'},
       jouer,
-      erreurs.length>0&&h('button',{class:'second',onclick:()=>lancer(tirer(erreurs,PAR_PARTIE))},`Revoir mes erreurs (${erreurs.length})`),
+      erreurs.length>0&&h('button',{class:'second',onclick:()=>lancer(erreurs,true)},`Revoir mes erreurs (${erreurs.length})`),
       vues.length>0&&h('button',{class:'second',onclick:progression},'Ma progression'),
       h('section',{'aria-label':'Choisir les questions'},AXES.map(a=>blocFiltre(a,maj))),
-      h('p',{class:'aide'},`${Q.length} questions, toutes sourcées. Version ${APP_V}.`)));
+      h('p',{class:'aide'},compte,` Version ${APP_V}.`)));
 }
 function blocFiltre([axe,,titre,tout],maj){
   const resume=h('span');
@@ -88,18 +84,33 @@ function blocFiltre([axe,,titre,tout],maj){
 }
 
 /* ---------- Partie ---------- */
-function lancer(questions){
-  if(!questions.length)return;
-  partie={questions,i:0,res:[]};
+// Partie sans fin : les questions s'enchaînent jusqu'à « Arrêter ». Une fois toutes posées, un nouveau tour commence.
+// Révision des erreurs (unTour) : chaque question est posée une seule fois, puis le bilan s'affiche.
+function lancer(pool,unTour=false){
+  if(!pool.length)return;
+  partie={pool,unTour,posees:new Set(),q:null,res:[]};
+  avancer();
+}
+const restantes=()=>partie.pool.filter(q=>!partie.posees.has(q.id));
+function avancer(){
+  let reste=restantes();
+  if(!reste.length){
+    if(partie.unTour)return bilan();
+    partie.posees.clear();
+    // Ne pas reposer aussitôt la dernière question, sauf si c'est la seule.
+    reste=partie.pool.length>1?partie.pool.filter(q=>q!==partie.q):partie.pool;
+  }
+  partie.q=tirer(reste);
+  partie.posees.add(partie.q.id);
   poser();
 }
 function barre(){
   const quitter=()=>partie.res.length?bilan():accueil();
   return h('div',{class:'barre'},h('button',{onclick:quitter},'Arrêter'),
-    h('span',{},`Question ${partie.i+1} sur ${partie.questions.length}`));
+    h('span',{},`Question ${partie.res.length+1}${partie.unTour?` sur ${partie.pool.length}`:''}`));
 }
 function poser(){
-  const q=partie.questions[partie.i];
+  const q=partie.q;
   const faites=partie.res.map(r=>({an:r.q.annee,ok:r.ok}));
   const zoneFrise=h('div',{},frise(faites));
   const suite=h('div',{class:'corps',style:'padding:0','aria-live':'polite'});
@@ -117,9 +128,10 @@ function poser(){
       else b.classList.add('autre');
     }
     zoneFrise.replaceChildren(frise([...faites,{an:q.annee,ok,neuf:true}]));
-    const derniere=partie.i===partie.questions.length-1;
-    const suivant=h('button',{class:'principal',onclick:()=>{if(derniere)bilan();else{partie.i++;poser()}}},derniere?'Voir le bilan':'Question suivante');
-    suite.replaceChildren(plusLoin(q,ok?'Bonne réponse.':`La réponse était : ${q.choix[0]}.`),suivant);
+    const derniere=partie.unTour&&!restantes().length;
+    const suivant=h('button',{class:'principal',onclick:avancer},derniere?'Voir le bilan':'Question suivante');
+    suite.replaceChildren(plusLoin(q,ok?'Bonne réponse.':`La réponse était : ${q.choix[0]}.`),suivant,
+      ...(derniere?[]:[h('button',{class:'second',onclick:bilan},'Arrêter et voir le bilan')]));
   }
   afficher(
     h('header',{class:'bandeau'},barre(),zoneFrise),
@@ -150,14 +162,15 @@ function plusLoin(q,verdict){
 function bilan(){
   const{res}=partie,ok=res.filter(r=>r.ok).length;
   const chrono=[...res].sort((a,b)=>a.q.annee-b.q.annee);
-  const ratees=res.filter(r=>!r.ok).map(r=>r.q);
+  // Une question peut revenir au tour suivant : seul le dernier essai compte.
+  const ratees=[...new Map(res.map(r=>[r.q,r.ok]))].filter(([,juste])=>!juste).map(([q])=>q);
   afficher(
     h('header',{class:'bandeau'},h('div',{class:'barre'},h('button',{onclick:accueil},'Accueil'),h('span',{},'Bilan')),
       h('h1',{class:'score',tabindex:'-1','aria-label':`${ok} sur ${res.length}`},String(ok),h('small',{},` / ${res.length}`)),
       frise(chrono.map(r=>({an:r.q.annee,ok:r.ok})))),
     h('div',{class:'corps'},
-      h('button',{class:'principal',onclick:()=>lancer(tirer(selection().length?selection():Q,PAR_PARTIE))},'Rejouer'),
-      ratees.length>0&&h('button',{class:'second',onclick:()=>lancer(melanger(ratees))},`Reprendre ${ratees.length>1?`les ${ratees.length} questions ratées`:'la question ratée'}`),
+      h('button',{class:'principal',onclick:()=>lancer(selection().length?selection():Q)},'Rejouer'),
+      ratees.length>0&&h('button',{class:'second',onclick:()=>lancer(ratees,true)},`Reprendre ${ratees.length>1?`les ${ratees.length} questions ratées`:'la question ratée'}`),
       h('h2',{},'Ta partie, dans l’ordre du temps'),
       h('div',{class:'recap'},chrono.map(r=>h('details',{class:r.ok?'ok':'ko'},
         h('summary',{},h('b',{},String(r.q.annee)),h('span',{},r.q.question,h('small',{},r.ok?`Juste : ${r.q.choix[0]}`:`Raté. Réponse : ${r.q.choix[0]}`))),
