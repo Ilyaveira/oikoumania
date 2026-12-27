@@ -271,6 +271,11 @@
     "type": "apres",
     "id": "revolution-1905",
     "texte": "Quelles conséquences cette guerre a-t-elle chez le vaincu ?"
+   },
+   {
+    "type": "apres",
+    "id": "coree-1910",
+    "texte": "Cinq ans plus tard, qu’arrive-t-il au royaume voisin de Corée ?"
    }
   ],
   "sources": [
@@ -1032,6 +1037,70 @@
   ]
  },
  {
+  "id": "coree-1910",
+  "annee": 1910,
+  "periode": "1901-1918",
+  "theme": "independances",
+  "zone": "asie-est",
+  "niveau": 2,
+  "repere": true,
+  "question": "Quel pays annexe la Corée en août 1910 ?",
+  "choix": [
+   "Le Japon",
+   "La Chine",
+   "La Russie",
+   "Les États-Unis"
+  ],
+  "contexte": "La Corée était déjà sous sa tutelle depuis 1905. Le traité lui enlève toute existence comme État. L’occupation dure trente-cinq ans, jusqu’en 1945. En Corée, le 29 août est appelé « jour de la honte nationale », et cette période pèse encore sur les relations entre les deux pays.",
+  "carte": {
+   "pays": [
+    "KOR",
+    "PRK",
+    "JPN"
+   ],
+   "lieux": [
+    [
+     126.98,
+     37.57,
+     "Séoul"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "guerre-russo-japonaise",
+    "texte": "Quelle victoire avait laissé le vainqueur libre d’agir en Corée ?"
+   },
+   {
+    "type": "apres",
+    "id": "premier-mars-1919",
+    "texte": "Comment les Coréens répondent-ils neuf ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "coree-1948",
+    "texte": "Que devient la Corée après la fin de cette occupation ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Key Points across East Asia, 1900-1950",
+    "editeur": "Asia for Educators, université Columbia (en anglais)",
+    "url": "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Traité d'annexion de la Corée",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_d'annexion_de_la_Cor%C3%A9e",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mexique-diaz",
   "annee": 1911,
   "periode": "1901-1918",
@@ -1367,6 +1436,7 @@
   "theme": "regimes",
   "zone": "asie-est",
   "niveau": 2,
+  "repere": true,
   "question": "Qui est élu premier président provisoire de la République de Chine, à la chute de l’empire ?",
   "choix": [
    "Sun Yat-sen",
@@ -1397,6 +1467,11 @@
     "type": "apres",
     "id": "chine-1949",
     "texte": "Que proclame Mao 37 ans après la fin de l’empire ?"
+   },
+   {
+    "type": "apres",
+    "id": "quatre-mai-1919",
+    "texte": "Sept ans plus tard, pourquoi la jeunesse chinoise se révolte-t-elle ?"
    }
   ],
   "sources": [
@@ -2467,6 +2542,11 @@
     "type": "apres",
     "id": "urss-1922",
     "texte": "Quel nouvel État fonde ce parti après la guerre civile ?"
+   },
+   {
+    "type": "apres",
+    "id": "pcc-1921",
+    "texte": "En Chine, quel parti s’en inspire quatre ans plus tard ?"
    }
   ],
   "sources": [
@@ -2533,6 +2613,11 @@
     "type": "apres",
     "id": "charte-atlantique",
     "texte": "Qui reprend l’idée d’un programme de paix en 1941 ?"
+   },
+   {
+    "type": "apres",
+    "id": "premier-mars-1919",
+    "texte": "En Asie, quel peuple colonisé descend dans la rue un an plus tard ?"
    }
   ],
   "sources": [
@@ -2974,6 +3059,11 @@
     "type": "avant",
     "id": "egypte-1919",
     "texte": "Quel peuple arabe se soulève parce qu’on lui refuse la parole à cette conférence ?"
+   },
+   {
+    "type": "avant",
+    "id": "quatre-mai-1919",
+    "texte": "En Chine, qu’est-ce qui avait fait descendre les étudiants dans la rue un mois plus tôt ?"
    }
   ],
   "sources": [
@@ -3090,6 +3180,11 @@
     "type": "ailleurs",
     "id": "amritsar-1919",
     "texte": "En Inde, que font les soldats britanniques face à une foule la même année ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "premier-mars-1919",
+    "texte": "Le même mois, que demandent les Coréens dans la rue ?"
    },
    {
     "type": "ailleurs",
@@ -3265,6 +3360,152 @@
   ]
  },
  {
+  "id": "premier-mars-1919",
+  "annee": 1919,
+  "periode": "1919-1938",
+  "theme": "independances",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Que demandent des centaines de milliers de Coréens qui défilent à partir du 1er mars 1919 ?",
+  "choix": [
+   "L’indépendance de leur pays",
+   "L’entrée en guerre contre l’Allemagne",
+   "Le retour des Russes",
+   "Le droit de vote des femmes"
+  ],
+  "contexte": "Un manifeste est lu dans un parc de Séoul et le mouvement gagne tout le pays. La répression japonaise est très violente ; elle aurait fait environ 7 000 morts. Le Japon assouplit ensuite un peu son contrôle. Le 1er mars est férié en Corée du Sud.",
+  "carte": {
+   "pays": [
+    "KOR",
+    "PRK",
+    "JPN"
+   ],
+   "lieux": [
+    [
+     126.98,
+     37.57,
+     "Séoul"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "quatorze-points",
+    "texte": "L’année précédente, quel président avait parlé du droit des peuples ?"
+   },
+   {
+    "type": "apres",
+    "id": "quatre-mai-1919",
+    "texte": "Deux mois plus tard, quelle colère éclate en Chine ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "egypte-1919",
+    "texte": "En Égypte, contre qui un soulèvement éclate-t-il le même mois ?"
+   },
+   {
+    "type": "avant",
+    "id": "coree-1910",
+    "texte": "Depuis quand les Coréens subissaient-ils cette domination ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Key Points across East Asia, 1900-1950",
+    "editeur": "Asia for Educators, université Columbia (en anglais)",
+    "url": "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mouvement du 1er mars",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mouvement_du_1er_mars",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "quatre-mai-1919",
+  "annee": 1919,
+  "periode": "1919-1938",
+  "theme": "diplomatie",
+  "zone": "asie-est",
+  "niveau": 2,
+  "repere": true,
+  "question": "Pourquoi des étudiants chinois manifestent-ils à Pékin le 4 mai 1919 ?",
+  "choix": [
+   "Le traité de Versailles donne au Japon des droits sur un territoire chinois",
+   "L’empereur vient d’être rétabli",
+   "La Russie vient d’envahir Pékin",
+   "Les écoles viennent d’être fermées"
+  ],
+  "contexte": "La Chine avait pourtant rejoint les vainqueurs de 1914-1918. Elle espérait récupérer les anciens droits de l’Allemagne dans la province du Shandong. Sous la pression, elle refuse de signer le traité. Les étudiants critiquent aussi les traditions et réclament « science et démocratie ».",
+  "carte": {
+   "pays": [
+    "CHN",
+    "JPN"
+   ],
+   "lieux": [
+    [
+     116.4,
+     39.9,
+     "Pékin"
+    ],
+    [
+     117.0,
+     36.65,
+     "Shandong"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "premier-mars-1919",
+    "texte": "Deux mois plus tôt, quel autre peuple d’Asie s’était soulevé ?"
+   },
+   {
+    "type": "apres",
+    "id": "versailles-1919",
+    "texte": "Quel traité, signé le mois suivant, imposait aussi ses conditions à l’Allemagne ?"
+   },
+   {
+    "type": "apres",
+    "id": "pcc-1921",
+    "texte": "Quel parti certains de ces militants fondent-ils deux ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "chine-republique",
+    "texte": "Quel régime était tombé sept ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "tiananmen-1989",
+    "texte": "Soixante-dix ans plus tard, que réclame une autre jeunesse au même endroit ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Before and After the May Fourth Movement",
+    "editeur": "Asia for Educators, université Columbia (en anglais)",
+    "url": "https://afe.easia.columbia.edu/special/china_1750_mayfourth.htm",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mouvement du 4 Mai",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mouvement_du_4_Mai",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "sdn-etats-unis",
   "annee": 1920,
   "periode": "1919-1938",
@@ -3390,6 +3631,11 @@
     "type": "ailleurs",
     "id": "vote-femmes-uk-1918",
     "texte": "Au Royaume-Uni, qui avait gagné ce droit deux ans avant ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "suffrage-japon-1925",
+    "texte": "Au Japon, à qui étend-on le vote cinq ans plus tard ?"
    }
   ],
   "sources": [
@@ -3705,6 +3951,11 @@
     "texte": "L’année suivante, quel État est fondé ?"
    },
    {
+    "type": "ailleurs",
+    "id": "reformes-chine-1978",
+    "texte": "En Chine, quel dirigeant communiste ouvrira aussi l’économie ?"
+   },
+   {
     "type": "apres",
     "id": "quinquennal-1928",
     "texte": "Par quoi Staline remplace-t-il ce compromis ?"
@@ -3722,6 +3973,79 @@
     "titre": "Nouvelle politique économique",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Nouvelle_politique_%C3%A9conomique",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "pcc-1921",
+  "annee": 1921,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "asie-est",
+  "niveau": 2,
+  "question": "Quel parti, qui dirige encore la Chine, est fondé en juillet 1921 ?",
+  "choix": [
+   "Le Parti communiste chinois",
+   "Le Guomindang",
+   "Le Parti libéral-démocrate",
+   "Le Parti du Congrès"
+  ],
+  "contexte": "Son premier dirigeant est l’intellectuel Chen Duxiu, marqué par le mouvement du 4 mai 1919. L’Internationale communiste, dirigée depuis Moscou, aide à sa création. Le parti s’allie d’abord aux nationalistes, puis les combat. Il prend le pouvoir en 1949.",
+  "carte": {
+   "pays": [
+    "CHN"
+   ],
+   "lieux": [
+    [
+     121.47,
+     31.23,
+     "Shanghai"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "quatre-mai-1919",
+    "texte": "Quelle révolte avait rapproché ses fondateurs ?"
+   },
+   {
+    "type": "apres",
+    "id": "shanghai-1927",
+    "texte": "Que lui font subir ses alliés six ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "revolution-russe",
+    "texte": "Quelle révolution servait de modèle à ses fondateurs ?"
+   },
+   {
+    "type": "apres",
+    "id": "chine-1949",
+    "texte": "Que fait son chef vingt-huit ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Chen Duxiu",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Chen_Duxiu/113205",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "PCC sigle de parti communiste chinois",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/PCC/137351",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Parti communiste chinois",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Parti_communiste_chinois",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -4476,6 +4800,67 @@
   ]
  },
  {
+  "id": "suffrage-japon-1925",
+  "annee": 1925,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Qui obtient le droit de vote au Japon avec la loi de 1925 ?",
+  "choix": [
+   "Tous les hommes adultes, même sans payer d’impôt",
+   "Les femmes seulement",
+   "Les habitants de la Corée",
+   "Uniquement les propriétaires"
+  ],
+  "contexte": "Avant cette loi, il fallait payer un certain montant d’impôts pour voter. Cette réforme marque le sommet de la « démocratie de Taisho ». Mais une autre loi, votée la même année, permet de poursuivre les communistes et d’autres opposants. Les femmes attendent la fin de la Seconde Guerre mondiale.",
+  "carte": {
+   "pays": [
+    "JPN"
+   ],
+   "lieux": [
+    [
+     139.75,
+     35.68,
+     "Tokyo"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "mandchourie-1931",
+    "texte": "Six ans plus tard, qui impose ses choix au gouvernement japonais ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "vote-femmes-usa",
+    "texte": "Aux États-Unis, qui venait d’obtenir le droit de vote ?"
+   },
+   {
+    "type": "apres",
+    "id": "fevrier-1936-japon",
+    "texte": "Onze ans plus tard, qui menace ce régime ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Adoption of Universal Manhood Suffrage Law and Peace Preservation Law",
+    "editeur": "Bibliothèque de la Diète, Japon (en anglais)",
+    "url": "https://www.ndl.go.jp/modern/e/cha3/description13.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Démocratie Taishō",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/D%C3%A9mocratie_Taish%C5%8D",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "rif-1926",
   "annee": 1926,
   "periode": "1919-1938",
@@ -4538,6 +4923,67 @@
     "titre": "Guerre du Rif",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Guerre_du_Rif",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "shanghai-1927",
+  "annee": 1927,
+  "periode": "1919-1938",
+  "theme": "conflits",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Que fait le chef nationaliste Tchang Kaï-chek à Shanghai en avril 1927 ?",
+  "choix": [
+   "Il fait tuer ses alliés communistes",
+   "Il proclame la République",
+   "Il signe la paix avec le Japon",
+   "Il vend la ville aux Britanniques"
+  ],
+  "contexte": "Nationalistes et communistes s’étaient alliés contre les chefs militaires qui se partageaient la Chine. Des ouvriers avaient même ouvert la ville à ses troupes. Le bilan est très discuté : 300 morts selon le gouvernement d’alors, et des milliers de disparus. La guerre civile chinoise commence.",
+  "carte": {
+   "pays": [
+    "CHN"
+   ],
+   "lieux": [
+    [
+     121.47,
+     31.23,
+     "Shanghai"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "pcc-1921",
+    "texte": "Quel jeune parti était visé par cette attaque ?"
+   },
+   {
+    "type": "apres",
+    "id": "longue-marche",
+    "texte": "Sept ans plus tard, comment les survivants échappent-ils à l’encerclement ?"
+   },
+   {
+    "type": "apres",
+    "id": "xian-1936",
+    "texte": "Neuf ans plus tard, qui oblige Tchang à changer d’ennemi ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Jiang Jieshi dit aussi Tchang Kaï-chek ou Chiang Kai-shek",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Jiang_Jieshi/125933",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Massacre de Shanghai",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Massacre_de_Shanghai",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -4777,6 +5223,63 @@
     "titre": "Économie planifiée#Plan quinquennal",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_planifi%C3%A9e%23Plan_quinquennal",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "serment-jeunesse-1928",
+  "annee": 1928,
+  "periode": "1919-1938",
+  "theme": "independances",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Dans la colonie des Indes néerlandaises, que promettent des jeunes réunis en octobre 1928 ?",
+  "choix": [
+   "De former une seule nation, avec une seule langue",
+   "De rester fidèles à la reine des Pays-Bas",
+   "De partir au Japon",
+   "De créer un État pour chaque île"
+  ],
+  "contexte": "La future Indonésie compte des centaines de langues et des milliers d’îles. Ces jeunes choisissent l’indonésien, une forme du malais, qui servait déjà aux échanges entre les îles. L’indonésien est la langue officielle du pays depuis l’indépendance.",
+  "carte": {
+   "pays": [
+    "IDN",
+    "NLD"
+   ],
+   "lieux": [
+    [
+     106.85,
+     -6.2,
+     "Batavia (Jakarta)"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "indonesie-1945",
+    "texte": "Dix-sept ans plus tard, qui proclame l’indépendance de ce pays ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "langue-bengali-1952",
+    "texte": "Au Pakistan, pourquoi le choix d’une langue provoque-t-il un drame ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Indonesia profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-asia-pacific-15114517",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Indonésien",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Indon%C3%A9sien",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -5115,6 +5618,7 @@
   "theme": "conflits",
   "zone": "asie-est",
   "niveau": 3,
+  "repere": true,
   "question": "Quelle région de Chine l’armée japonaise envahit-elle à partir de septembre 1931 ?",
   "choix": [
    "La Mandchourie",
@@ -5155,6 +5659,26 @@
     "type": "avant",
     "id": "guerre-russo-japonaise",
     "texte": "Quelle victoire avait déjà installé le Japon dans la région ?"
+   },
+   {
+    "type": "avant",
+    "id": "suffrage-japon-1925",
+    "texte": "Quel espoir de démocratie avait connu le Japon juste avant ?"
+   },
+   {
+    "type": "apres",
+    "id": "fevrier-1936-japon",
+    "texte": "Cinq ans plus tard, jusqu’où vont certains officiers à Tokyo ?"
+   },
+   {
+    "type": "apres",
+    "id": "xian-1936",
+    "texte": "Cinq ans plus tard, quel choix impose-t-on au chef de la Chine ?"
+   },
+   {
+    "type": "apres",
+    "id": "marco-polo-1937",
+    "texte": "Six ans plus tard, quel nouvel incident sert de prétexte au Japon ?"
    }
   ],
   "sources": [
@@ -5406,6 +5930,7 @@
   "theme": "regimes",
   "zone": "asie-est",
   "niveau": 2,
+  "repere": true,
   "question": "Que fuient les communistes chinois lors de la Longue Marche, en 1934-1935 ?",
   "choix": [
    "L’armée nationaliste de Tchang Kaï-chek",
@@ -5441,6 +5966,16 @@
     "type": "apres",
     "id": "chine-1949",
     "texte": "Quinze ans après cette retraite, que proclame Mao à Pékin ?"
+   },
+   {
+    "type": "avant",
+    "id": "shanghai-1927",
+    "texte": "Quelle rupture avait lancé cette guerre civile ?"
+   },
+   {
+    "type": "apres",
+    "id": "xian-1936",
+    "texte": "Deux ans plus tard, comment les rescapés deviennent-ils des alliés du pouvoir ?"
    }
   ],
   "sources": [
@@ -5932,6 +6467,140 @@
   ]
  },
  {
+  "id": "fevrier-1936-japon",
+  "annee": 1936,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Que tentent de jeunes officiers japonais à Tokyo, le 26 février 1936 ?",
+  "choix": [
+   "Un coup d’État",
+   "Une évasion vers la Chine",
+   "L’assassinat de l’ambassadeur américain",
+   "Un vol sans escale vers Berlin"
+  ],
+  "contexte": "Environ 1 400 soldats occupent le centre de la capitale et tuent plusieurs dirigeants, au nom de l’empereur. Hirohito exige qu’on les arrête, et la révolte cède au bout de trois jours. L’armée en sort pourtant plus puissante, car les hommes politiques ont peur.",
+  "carte": {
+   "pays": [
+    "JPN"
+   ],
+   "lieux": [
+    [
+     139.75,
+     35.68,
+     "Tokyo"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mandchourie-1931",
+    "texte": "Quel coup de force de l’armée était resté impuni ?"
+   },
+   {
+    "type": "apres",
+    "id": "marco-polo-1937",
+    "texte": "Où mène l’influence des militaires l’année suivante ?"
+   },
+   {
+    "type": "avant",
+    "id": "suffrage-japon-1925",
+    "texte": "Quel progrès démocratique avait connu le Japon onze ans plus tôt ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The 2.26 Incident of 1936",
+    "editeur": "Bibliothèque de la Diète, Japon (en anglais)",
+    "url": "https://www.ndl.go.jp/modern/e/cha4/description07.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Incident du 26 Février",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Incident_du_26_F%C3%A9vrier",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "xian-1936",
+  "annee": 1936,
+  "periode": "1919-1938",
+  "theme": "conflits",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Pourquoi le chef nationaliste chinois Tchang Kaï-chek est-il enlevé à Xi’an en décembre 1936 par un de ses généraux ?",
+  "choix": [
+   "Pour le forcer à s’allier aux communistes contre le Japon",
+   "Pour obtenir une rançon",
+   "Pour rétablir l’empereur",
+   "Pour le livrer aux Soviétiques"
+  ],
+  "contexte": "Tchang voulait écraser les communistes avant de résister au Japon, qui occupait déjà la Mandchourie. Il est relâché après avoir accepté un front commun. Le général Zhang Xueliang, auteur de l’enlèvement, est ensuite privé de liberté jusqu’en 1990.",
+  "carte": {
+   "pays": [
+    "CHN"
+   ],
+   "lieux": [
+    [
+     108.94,
+     34.27,
+     "Xi’an"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "longue-marche",
+    "texte": "D’où venaient les communistes installés près de Xi’an ?"
+   },
+   {
+    "type": "apres",
+    "id": "marco-polo-1937",
+    "texte": "Sept mois plus tard, quel incident met cette alliance à l’épreuve ?"
+   },
+   {
+    "type": "avant",
+    "id": "mandchourie-1931",
+    "texte": "Quelle région chinoise le Japon occupait-il déjà ?"
+   },
+   {
+    "type": "avant",
+    "id": "shanghai-1927",
+    "texte": "Pourquoi une nouvelle alliance était-elle si difficile à accepter ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Zhang Xueliang EFEO Tchang Hiue-leang",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Zhang_Xueliang/183750",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Jiang Jieshi dit aussi Tchang Kaï-chek ou Chiang Kai-shek",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Jiang_Jieshi/125933",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Accord de Xi'an",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Accord_de_Xi'an",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "guernica-1937",
   "annee": 1937,
   "periode": "1919-1938",
@@ -5994,6 +6663,7 @@
   "theme": "conflits",
   "zone": "asie-est",
   "niveau": 2,
+  "repere": true,
   "question": "Quelle armée massacre la population de Nankin, en Chine, à partir de décembre 1937 ?",
   "choix": [
    "L’armée japonaise",
@@ -6030,6 +6700,11 @@
     "type": "avant",
     "id": "mandchourie-1931",
     "texte": "Où l’invasion de la Chine avait-elle commencé ?"
+   },
+   {
+    "type": "avant",
+    "id": "marco-polo-1937",
+    "texte": "Quel incident avait lancé cette guerre ?"
    }
   ],
   "sources": [
@@ -6111,6 +6786,86 @@
     "titre": "Grandes Purges",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Grandes_Purges",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "marco-polo-1937",
+  "annee": 1937,
+  "periode": "1919-1938",
+  "theme": "conflits",
+  "zone": "asie-est",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que déclenche l’incident du pont Marco-Polo, près de Pékin, le 7 juillet 1937 ?",
+  "choix": [
+   "La guerre entre le Japon et la Chine",
+   "La guerre de Corée",
+   "La révolution communiste",
+   "La guerre entre le Japon et la Russie"
+  ],
+  "contexte": "Des soldats japonais en manœuvre disent avoir perdu un homme et exigent de fouiller une petite ville. Des tirs éclatent, et le Japon s’en sert de prétexte. Le conflit se fond ensuite dans la Seconde Guerre mondiale et dure jusqu’en 1945.",
+  "carte": {
+   "pays": [
+    "CHN",
+    "JPN"
+   ],
+   "lieux": [
+    [
+     116.21,
+     39.85,
+     "Pont Marco-Polo"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "fevrier-1936-japon",
+    "texte": "Quel choc avait renforcé l’armée japonaise un an plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "nankin-1937",
+    "texte": "Que se passe-t-il cinq mois plus tard dans la capitale chinoise ?"
+   },
+   {
+    "type": "avant",
+    "id": "xian-1936",
+    "texte": "Quel accord venait de rapprocher les Chinois entre eux ?"
+   },
+   {
+    "type": "apres",
+    "id": "pearl-harbor",
+    "texte": "Quatre ans plus tard, quel nouvel adversaire le Japon attaque-t-il ?"
+   },
+   {
+    "type": "avant",
+    "id": "mandchourie-1931",
+    "texte": "Quel autre prétexte avait servi au Japon six ans plus tôt ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Japan profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-asia-pacific-15219730",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Guomindang ou Kouo-min-tang ou Kuomintang  parti nationaliste",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Guomindang/122781",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Incident du pont Marco-Polo",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Incident_du_pont_Marco-Polo",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -6919,6 +7674,11 @@
     "type": "avant",
     "id": "barbarossa-1941",
     "texte": "La même année, quel front immense s’était ouvert en Europe ?"
+   },
+   {
+    "type": "avant",
+    "id": "marco-polo-1937",
+    "texte": "Dans quelle guerre le Japon était-il déjà engagé depuis quatre ans ?"
    }
   ],
   "sources": [
@@ -8331,6 +9091,7 @@
   "theme": "conflits",
   "zone": "asie-est",
   "niveau": 1,
+  "repere": true,
   "question": "Sur quelle ville la première bombe atomique utilisée dans une guerre est-elle larguée, le 6 août 1945 ?",
   "choix": [
    "Hiroshima",
@@ -8382,6 +9143,21 @@
     "type": "apres",
     "id": "tnp-1968",
     "texte": "Qui a encore le droit de posséder cette arme ?"
+   },
+   {
+    "type": "apres",
+    "id": "vietnam-1945",
+    "texte": "Le mois suivant, que se passe-t-il dans une colonie que le Japon occupait ?"
+   },
+   {
+    "type": "apres",
+    "id": "constitution-japon-1947",
+    "texte": "Deux ans plus tard, quelle nouvelle règle le Japon se donne-t-il ?"
+   },
+   {
+    "type": "apres",
+    "id": "tokyo-1964",
+    "texte": "Dix-neuf ans plus tard, comment le Japon montre-t-il sa renaissance ?"
    }
   ],
   "sources": [
@@ -8772,6 +9548,7 @@
   "theme": "independances",
   "zone": "asie-est",
   "niveau": 3,
+  "repere": true,
   "question": "Qui proclame l’indépendance de l’Indonésie, en août 1945 ?",
   "choix": [
    "Sukarno",
@@ -8807,6 +9584,21 @@
     "type": "ailleurs",
     "id": "quit-india-1942",
     "texte": "En Inde, quel mot d’ordre avait déjà défié un empire colonial ?"
+   },
+   {
+    "type": "avant",
+    "id": "serment-jeunesse-1928",
+    "texte": "Quel serment avait préparé l’unité du pays ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "vietnam-1945",
+    "texte": "Au Vietnam, qui fait la même chose deux semaines plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "indonesie-1949",
+    "texte": "Comment ce défi se termine-t-il quatre ans plus tard ?"
    }
   ],
   "sources": [
@@ -8821,6 +9613,76 @@
     "titre": "Révolution nationale indonésienne",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_nationale_indon%C3%A9sienne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "vietnam-1945",
+  "annee": 1945,
+  "periode": "1939-1945",
+  "theme": "independances",
+  "zone": "asie-est",
+  "niveau": 2,
+  "repere": true,
+  "question": "Qui proclame l’indépendance du Vietnam à Hanoï, le 2 septembre 1945 ?",
+  "choix": [
+   "Hô Chi Minh",
+   "Ngô Dinh Diêm",
+   "Sukarno",
+   "Pol Pot"
+  ],
+  "contexte": "Le Japon, qui occupait l’Indochine française, vient de capituler. Le Viêt-minh, dirigé par des communistes, prend le pouvoir et l’empereur Bao Dai abdique. La France refuse de perdre sa colonie. La guerre éclate à la fin de 1946.",
+  "carte": {
+   "pays": [
+    "VNM",
+    "FRA"
+   ],
+   "lieux": [
+    [
+     105.85,
+     21.03,
+     "Hanoï"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "hiroshima",
+    "texte": "Quel événement venait de précipiter la défaite du Japon ?"
+   },
+   {
+    "type": "apres",
+    "id": "dien-bien-phu",
+    "texte": "Neuf ans plus tard, quelle bataille décide du sort de la colonie ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "indonesie-1945",
+    "texte": "Dans la colonie voisine, qui avait fait la même chose deux semaines plus tôt ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Viêt Nam : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Vi%C3%AAt_Nam_histoire/187039",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Vietnam profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-asia-pacific-16568035",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution d'Août",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_d'Ao%C3%BBt",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -9210,6 +10072,11 @@
     "type": "apres",
     "id": "ayodhya-1992",
     "texte": "Quarante-cinq ans plus tard, quel événement ravive les violences religieuses en Inde ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "coree-1948",
+    "texte": "En Corée, que se passe-t-il l’année suivante ?"
    }
   ],
   "sources": [
@@ -9663,6 +10530,83 @@
     "titre": "Exodus 1947",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Exodus_1947",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "constitution-japon-1947",
+  "annee": 1947,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "asie-est",
+  "niveau": 2,
+  "repere": true,
+  "question": "À quoi le Japon renonce-t-il dans l’article 9 de sa Constitution, en vigueur depuis mai 1947 ?",
+  "choix": [
+   "À faire la guerre",
+   "À avoir un empereur",
+   "À commercer avec la Chine",
+   "À sa langue écrite"
+  ],
+  "contexte": "Le texte est préparé sous l’occupation américaine, dirigée par le général MacArthur. L’empereur ne gouverne plus : il devient un simple « symbole ». Les femmes gagnent des droits. Le Japon a pourtant recréé des « forces d’autodéfense » en 1954.",
+  "carte": {
+   "pays": [
+    "JPN",
+    "USA"
+   ],
+   "lieux": [
+    [
+     139.75,
+     35.68,
+     "Tokyo"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "hiroshima",
+    "texte": "Quel choc avait précédé la capitulation du pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "deux-allemagnes-1949",
+    "texte": "En Allemagne, que donne une autre occupation deux ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "san-francisco-1951",
+    "texte": "Quatre ans plus tard, que change la paix signée avec les vainqueurs ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Entrée en vigueur de la nouvelle Constitution japonaise",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/13",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Occupation and Reconstruction of Japan, 1945-52",
+    "editeur": "Office of the Historian, États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1945-1952/japan-reconstruction",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Constitution du Japon",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Constitution_du_Japon",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Forces japonaises d'autodéfense",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Forces_japonaises_d'autod%C3%A9fense",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -10189,6 +11133,84 @@
   ]
  },
  {
+  "id": "coree-1948",
+  "annee": 1948,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "asie-est",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que devient la Corée en août et septembre 1948 ?",
+  "choix": [
+   "Deux États rivaux, au Nord et au Sud",
+   "Une province chinoise",
+   "Une colonie américaine",
+   "Une monarchie unie"
+  ],
+  "contexte": "En 1945, Soviétiques et Américains avaient libéré le pays du Japon et l’avaient partagé au 38e parallèle, une ligne choisie sur une carte en une demi-heure. Le partage devait être provisoire. Syngman Rhee dirige Séoul, Kim Il-sung dirige Pyongyang, et chacun revendique tout le pays.",
+  "carte": {
+   "pays": [
+    "KOR",
+    "PRK"
+   ],
+   "lieux": [
+    [
+     126.98,
+     37.57,
+     "Séoul"
+    ],
+    [
+     125.75,
+     39.03,
+     "Pyongyang"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "coree-1910",
+    "texte": "Quelle puissance occupait la Corée avant 1945 ?"
+   },
+   {
+    "type": "apres",
+    "id": "coree-1950",
+    "texte": "Que se passe-t-il deux ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "deux-allemagnes-1949",
+    "texte": "En Europe, que devient l’Allemagne un an plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "partition-indes",
+    "texte": "Un an plus tôt, quel autre pays d’Asie était partagé ?"
+   },
+   {
+    "type": "apres",
+    "id": "sommet-coree-2000",
+    "texte": "Un demi-siècle plus tard, quel geste rapproche les Coréens ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Proclamation de l'indépendance de la République de Corée",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/21",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Partition de la Corée",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Partition_de_la_Cor%C3%A9e",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "otan-1949",
   "annee": 1949,
   "periode": "1946-1968",
@@ -10270,6 +11292,7 @@
   "theme": "regimes",
   "zone": "asie-est",
   "niveau": 1,
+  "repere": true,
   "question": "Que proclame Mao Zedong à Pékin le 1er octobre 1949 ?",
   "choix": [
    "La République populaire de Chine",
@@ -10325,6 +11348,16 @@
     "type": "apres",
     "id": "xi-2018",
     "texte": "Que change Xi Jinping dans le système fondé par Mao ?"
+   },
+   {
+    "type": "avant",
+    "id": "pcc-1921",
+    "texte": "Quand ce parti était-il né ?"
+   },
+   {
+    "type": "apres",
+    "id": "sino-sovietique-1960",
+    "texte": "Onze ans plus tard, que devient l’amitié avec Moscou ?"
    }
   ],
   "sources": [
@@ -10516,6 +11549,16 @@
     "texte": "Quatre ans plus tard, qui se révolte à l’Est ?"
    },
    {
+    "type": "ailleurs",
+    "id": "coree-1948",
+    "texte": "En Asie, qu’était devenue la Corée un an plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "constitution-japon-1947",
+    "texte": "Au Japon, quel choix radical avait fait un autre pays vaincu et occupé ?"
+   },
+   {
     "type": "avant",
     "id": "potsdam-1945",
     "texte": "Quatre ans plus tôt, que décident les vainqueurs pour l’Allemagne ?"
@@ -10556,12 +11599,87 @@
   ]
  },
  {
+  "id": "indonesie-1949",
+  "annee": 1949,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Que font les Pays-Bas en décembre 1949, après quatre ans de guerre contre les indépendantistes indonésiens ?",
+  "choix": [
+   "Ils reconnaissent l’indépendance de l’Indonésie",
+   "Ils vendent l’Indonésie au Japon",
+   "Ils annexent la Malaisie",
+   "Ils nomment Sukarno gouverneur"
+  ],
+  "contexte": "Sukarno avait proclamé la République dès août 1945, mais les Néerlandais voulaient récupérer leur colonie. Ils reprennent les villes sans contrôler les campagnes. La pression internationale les oblige à négocier à La Haye. Ils gardent la Nouvelle-Guinée occidentale jusqu’en 1962.",
+  "carte": {
+   "pays": [
+    "IDN",
+    "NLD"
+   ],
+   "lieux": [
+    [
+     106.85,
+     -6.2,
+     "Jakarta"
+    ],
+    [
+     4.31,
+     52.08,
+     "La Haye"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "indonesie-1945",
+    "texte": "Qui avait défié les Pays-Bas quatre ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "bandung",
+    "texte": "Six ans plus tard, quelle conférence réunit des pays tout juste libres ?"
+   },
+   {
+    "type": "apres",
+    "id": "indonesie-1965",
+    "texte": "Seize ans plus tard, quel drame frappe le pays ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Création des États-Unis d'Indonésie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/28",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Indonesia profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-asia-pacific-15114517",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution nationale indonésienne",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_nationale_indon%C3%A9sienne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "coree-1950",
   "annee": 1950,
   "periode": "1946-1968",
   "theme": "conflits",
   "zone": "asie-est",
   "niveau": 1,
+  "repere": true,
   "question": "Comment commence la guerre de Corée, en juin 1950 ?",
   "choix": [
    "Le Nord communiste envahit le Sud",
@@ -10591,6 +11709,26 @@
     "type": "apres",
     "id": "coree-nord-2006",
     "texte": "La guerre n’a jamais été close : que fait le Nord en 2006 ?"
+   },
+   {
+    "type": "avant",
+    "id": "coree-1948",
+    "texte": "Comment le pays en était-il arrivé là ?"
+   },
+   {
+    "type": "apres",
+    "id": "san-francisco-1951",
+    "texte": "L’année suivante, comment les États-Unis s’assurent-ils un allié au Japon ?"
+   },
+   {
+    "type": "apres",
+    "id": "park-1961",
+    "texte": "Huit ans après cette guerre, qui prend le pouvoir au Sud, et pour quoi faire ?"
+   },
+   {
+    "type": "apres",
+    "id": "sommet-coree-2000",
+    "texte": "Cinquante ans plus tard, quel geste d’apaisement font les deux camps ?"
    }
   ],
   "sources": [
@@ -10860,6 +11998,11 @@
     "type": "ailleurs",
     "id": "otan-1949",
     "texte": "En Europe, que se promettaient déjà les alliés de l’OTAN ?"
+   },
+   {
+    "type": "apres",
+    "id": "san-francisco-1951",
+    "texte": "Une semaine plus tard, quelle paix, redoutée par l’Australie, est signée ?"
    }
   ],
   "sources": [
@@ -10874,6 +12017,78 @@
     "titre": "ANZUS",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/ANZUS",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "san-francisco-1951",
+  "annee": 1951,
+  "periode": "1946-1968",
+  "theme": "diplomatie",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Que retrouve le Japon grâce au traité signé à San Francisco en septembre 1951 ?",
+  "choix": [
+   "Sa souveraineté, après l’occupation américaine",
+   "Ses colonies de Corée et de Taïwan",
+   "Son armée d’avant-guerre",
+   "Le trône de Chine"
+  ],
+  "contexte": "Quarante-huit pays signent la paix avec le Japon, mais pas l’URSS ; la Chine n’est pas invitée. Le Japon renonce à ses anciennes conquêtes. Le même jour, il accepte que des troupes américaines restent sur son sol : elles y sont toujours.",
+  "carte": {
+   "pays": [
+    "JPN",
+    "USA"
+   ],
+   "lieux": [
+    [
+     139.75,
+     35.68,
+     "Tokyo"
+    ],
+    [
+     -122.42,
+     37.77,
+     "San Francisco"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "anzus-1951",
+    "texte": "Une semaine plus tôt, quel accord rassurait l’Australie ?"
+   },
+   {
+    "type": "apres",
+    "id": "tokyo-1964",
+    "texte": "Treize ans plus tard, quel événement montre la renaissance du Japon ?"
+   },
+   {
+    "type": "avant",
+    "id": "coree-1950",
+    "texte": "Quelle guerre voisine pousse Washington à faire vite ?"
+   },
+   {
+    "type": "avant",
+    "id": "constitution-japon-1947",
+    "texte": "Quel texte avait déjà transformé le Japon occupé ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Signature d'un traité de paix avec le Japon à San Francisco",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/35",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Traité de San Francisco",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_San_Francisco",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -11065,6 +12280,11 @@
     "type": "ailleurs",
     "id": "soweto-1976",
     "texte": "En Afrique du Sud, contre quelle langue des élèves manifestent-ils aussi ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "serment-jeunesse-1928",
+    "texte": "En Indonésie, comment des jeunes avaient-ils réglé la question de la langue ?"
    }
   ],
   "sources": [
@@ -11407,6 +12627,11 @@
     "type": "avant",
     "id": "blum-viollette-1936",
     "texte": "Quelle réforme pacifique la France avait-elle laissé échouer ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "geneve-1954",
+    "texte": "En Asie, quelle colonie la France venait-elle de quitter ?"
    }
   ],
   "sources": [
@@ -11433,6 +12658,7 @@
   "theme": "independances",
   "zone": "asie-est",
   "niveau": 1,
+  "repere": true,
   "question": "Quelle défaite française de mai 1954 met fin à la guerre d’Indochine ?",
   "choix": [
    "Diên Biên Phu",
@@ -11463,6 +12689,16 @@
     "type": "apres",
     "id": "tonkin-1964",
     "texte": "Dix ans plus tard, que vote le Congrès américain ?"
+   },
+   {
+    "type": "avant",
+    "id": "vietnam-1945",
+    "texte": "Quand le Vietnam s’était-il déjà déclaré libre ?"
+   },
+   {
+    "type": "apres",
+    "id": "geneve-1954",
+    "texte": "Deux mois plus tard, que prévoit-on pour le Vietnam ?"
    }
   ],
   "sources": [
@@ -11549,12 +12785,89 @@
   ]
  },
  {
+  "id": "geneve-1954",
+  "annee": 1954,
+  "periode": "1946-1968",
+  "theme": "diplomatie",
+  "zone": "asie-est",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que décident les accords de Genève de juillet 1954 pour le Vietnam ?",
+  "choix": [
+   "Un partage provisoire en deux zones",
+   "Son rattachement à la Chine",
+   "Le retour des Japonais",
+   "Son entrée dans l’OTAN"
+  ],
+  "contexte": "Après sa défaite à Diên Biên Phu, la France quitte l’Indochine. Le pays est coupé au 17e parallèle : le Nord à Hô Chi Minh, le Sud à un gouvernement soutenu par les États-Unis. Des élections sont prévues en 1956 pour le réunifier. Elles n’auront jamais lieu.",
+  "carte": {
+   "pays": [
+    "VNM",
+    "FRA",
+    "CHE"
+   ],
+   "lieux": [
+    [
+     105.85,
+     21.03,
+     "Hanoï"
+    ],
+    [
+     106.7,
+     10.78,
+     "Saïgon"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "dien-bien-phu",
+    "texte": "Quelle défaite oblige la France à négocier ?"
+   },
+   {
+    "type": "apres",
+    "id": "tonkin-1964",
+    "texte": "Dix ans plus tard, quel incident fait basculer les États-Unis dans la guerre ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "toussaint-1954",
+    "texte": "Dans quelle autre colonie la France affronte-t-elle une révolte la même année ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Dien Bien Phu and the Fall of French Indochina, 1954",
+    "editeur": "Office of the Historian, États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Viêt Nam : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Vi%C3%AAt_Nam_histoire/187039",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Accords de Genève",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Accords_de_Gen%C3%A8ve",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "bandung",
   "annee": 1955,
   "periode": "1946-1968",
   "theme": "diplomatie",
   "zone": "asie-est",
   "niveau": 2,
+  "repere": true,
   "question": "Dans quel pays se tient la conférence de Bandung, qui réunit 29 gouvernements d’Asie et d’Afrique en 1955 ?",
   "choix": [
    "L’Indonésie",
@@ -11605,6 +12918,11 @@
     "type": "apres",
     "id": "non-alignes-1961",
     "texte": "Quel mouvement prolonge cette conférence six ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "indonesie-1949",
+    "texte": "Comment s’était terminée la guerre du pays hôte contre son colonisateur ?"
    }
   ],
   "sources": [
@@ -13771,6 +15089,80 @@
   ]
  },
  {
+  "id": "sino-sovietique-1960",
+  "annee": 1960,
+  "periode": "1946-1968",
+  "theme": "diplomatie",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Que se passe-t-il au début des années 1960 entre la Chine de Mao et l’Union soviétique de Khrouchtchev ?",
+  "choix": [
+   "Les deux alliés communistes se brouillent",
+   "Ils fusionnent en un seul État",
+   "Ils se partagent le Japon",
+   "Ils quittent ensemble l’ONU"
+  ],
+  "contexte": "Mao reproche à Khrouchtchev de vouloir s’entendre avec les États-Unis. En 1960, Moscou annule son aide technique à la Chine. Les deux partis s’attaquent publiquement en 1963. En 1969, leurs soldats se tirent dessus à la frontière, sur le fleuve Oussouri.",
+  "carte": {
+   "pays": [
+    "CHN",
+    "RUS"
+   ],
+   "lieux": [
+    [
+     116.4,
+     39.9,
+     "Pékin"
+    ],
+    [
+     37.62,
+     55.75,
+     "Moscou"
+    ],
+    [
+     133.84,
+     46.49,
+     "Oussouri"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "chine-1949",
+    "texte": "Quand ces deux pays étaient-ils devenus proches ?"
+   },
+   {
+    "type": "apres",
+    "id": "nixon-chine-1972",
+    "texte": "Douze ans plus tard, quel visiteur profite de cette situation ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Accroissement des tensions entre la Chine et l'Union des républiques socialistes soviétiques",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/724",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Incidents frontaliers entre la Chine et l'URSS",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/511",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Rupture sino-soviétique",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Rupture_sino-sovi%C3%A9tique",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mur-1961",
   "annee": 1961,
   "periode": "1946-1968",
@@ -14396,6 +15788,70 @@
     "titre": "Mouvement des non-alignés",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Mouvement_des_non-align%C3%A9s",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "park-1961",
+  "annee": 1961,
+  "periode": "1946-1968",
+  "theme": "economie",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Que lance en Corée du Sud le général Park Chung-hee, arrivé au pouvoir par un coup d’État en 1961 ?",
+  "choix": [
+   "Une industrialisation rapide, dirigée par l’État",
+   "Une réunification avec le Nord",
+   "Une révolution agricole communiste",
+   "Un retour à la monarchie"
+  ],
+  "contexte": "Le pays était alors très pauvre. Les plans de cinq ans et le soutien à de grands groupes industriels transforment son économie. Mais Park gouverne en dictateur et prend les pleins pouvoirs en 1972. Il est assassiné en 1979 par le chef de ses services secrets.",
+  "debat": "Pour les uns, Park est le père du « miracle » économique sud-coréen. Pour les autres, sa dictature a surtout profité aux grands groupes et étouffé les libertés.",
+  "carte": {
+   "pays": [
+    "KOR"
+   ],
+   "lieux": [
+    [
+     126.98,
+     37.57,
+     "Séoul"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "coree-1950",
+    "texte": "Quelle guerre avait ruiné le pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "gwangju-1980",
+    "texte": "Que se passe-t-il quand un autre général le remplace ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Renversement du gouvernement en Corée du Sud",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/617",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Park Chung-hee",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Park_Chung-hee/137097",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Park Chung-hee",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Park_Chung-hee",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -15263,6 +16719,11 @@
     "type": "apres",
     "id": "tet-1968",
     "texte": "Quatre ans plus tard, quelle offensive surprend l’Amérique ?"
+   },
+   {
+    "type": "avant",
+    "id": "geneve-1954",
+    "texte": "Qu’avait-on décidé pour le Vietnam dix ans plus tôt ?"
    }
   ],
   "sources": [
@@ -15513,6 +16974,80 @@
   ]
  },
  {
+  "id": "tokyo-1964",
+  "annee": 1964,
+  "periode": "1946-1968",
+  "theme": "diplomatie",
+  "zone": "asie-est",
+  "niveau": 1,
+  "repere": true,
+  "question": "Quel grand événement, une première en Asie, le Japon accueille-t-il à Tokyo en octobre 1964 ?",
+  "choix": [
+   "Les Jeux olympiques d’été",
+   "La Coupe du monde de football",
+   "Le premier sommet du G7",
+   "L’Exposition universelle"
+  ],
+  "contexte": "Le Japon veut montrer qu’il s’est relevé de la guerre. Quelques jours plus tôt, il inaugure le Shinkansen, premier train à grande vitesse du monde. La flamme est allumée par Yoshinori Sakai, né dans la région d’Hiroshima le jour de la bombe atomique.",
+  "carte": {
+   "pays": [
+    "JPN"
+   ],
+   "lieux": [
+    [
+     139.75,
+     35.68,
+     "Tokyo"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "san-francisco-1951",
+    "texte": "Quel traité avait préparé ce retour parmi les nations ?"
+   },
+   {
+    "type": "apres",
+    "id": "fukushima-2011",
+    "texte": "Quel drame frappe le Japon bien plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "tlatelolco-1968",
+    "texte": "À Mexico, dans quel contexte une manifestation est-elle écrasée quatre ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "hiroshima",
+    "texte": "Quelle tragédie rappelait le dernier porteur de la flamme ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Inauguration d’un train à grande vitesse au Japon",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1942",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Shinkansen littéralement  train rapide comme la balle",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Shinkansen/144170",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Jeux olympiques d'été de 1964",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1964",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mobutu-1965",
   "annee": 1965,
   "periode": "1946-1968",
@@ -15684,6 +17219,16 @@
     "type": "apres",
     "id": "timor-oriental",
     "texte": "Que devient plus tard le Timor oriental voisin ?"
+   },
+   {
+    "type": "avant",
+    "id": "indonesie-1949",
+    "texte": "Comment sa guerre contre les Pays-Bas s’était-elle terminée ?"
+   },
+   {
+    "type": "apres",
+    "id": "suharto-1998",
+    "texte": "Quel dirigeant sort de ce drame, et comment finit-il ?"
    }
   ],
   "sources": [
@@ -15784,6 +17329,7 @@
   "theme": "regimes",
   "zone": "asie-est",
   "niveau": 2,
+  "repere": true,
   "question": "Comment appelle-t-on les jeunes mobilisés par Mao pendant la Révolution culturelle, à partir de 1966 ?",
   "choix": [
    "Les gardes rouges",
@@ -15824,6 +17370,11 @@
     "type": "ailleurs",
     "id": "grande-terreur-1937",
     "texte": "En URSS, comment Staline avait-il éliminé ses rivaux ?"
+   },
+   {
+    "type": "apres",
+    "id": "reformes-chine-1978",
+    "texte": "Deux ans après la fin de cette période, qui change de route ?"
    }
   ],
   "sources": [
@@ -16709,6 +18260,11 @@
     "type": "avant",
     "id": "tonkin-1964",
     "texte": "Qu’avait voté le Congrès américain en 1964 ?"
+   },
+   {
+    "type": "apres",
+    "id": "paris-1973",
+    "texte": "Cinq ans plus tard, à quoi aboutissent les négociations ?"
    }
   ],
   "sources": [
@@ -16760,6 +18316,11 @@
     "type": "ailleurs",
     "id": "mai-68",
     "texte": "En France, où le mouvement étudiant avait-il commencé ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "tokyo-1964",
+    "texte": "En Asie, qu’avait accueilli Tokyo quatre ans plus tôt ?"
    }
   ],
   "sources": [
@@ -17708,6 +19269,7 @@
   "theme": "diplomatie",
   "zone": "asie-est",
   "niveau": 2,
+  "repere": true,
   "question": "Quel président américain surprend le monde en se rendant en Chine communiste en février 1972 ?",
   "choix": [
    "Richard Nixon",
@@ -17744,6 +19306,11 @@
     "type": "apres",
     "id": "chine-omc-2001",
     "texte": "Trente ans après cette ouverture, où entre la Chine ?"
+   },
+   {
+    "type": "avant",
+    "id": "sino-sovietique-1960",
+    "texte": "Pourquoi la Chine cherchait-elle un nouveau partenaire ?"
    }
   ],
   "sources": [
@@ -18061,6 +19628,76 @@
     "titre": "Roe v. Wade",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Roe_v._Wade",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "paris-1973",
+  "annee": 1973,
+  "periode": "1969-1991",
+  "theme": "diplomatie",
+  "zone": "asie-est",
+  "niveau": 2,
+  "question": "Que prévoient les accords de Paris, signés en janvier 1973 au sujet du Vietnam ?",
+  "choix": [
+   "Le départ des troupes américaines",
+   "Le retour de la France",
+   "La création de deux nouveaux États",
+   "La remise de Saïgon à la Chine"
+  ],
+  "contexte": "Le président Nixon parle de « paix dans l’honneur ». Les négociateurs Henry Kissinger et Lê Duc Tho reçoivent le prix Nobel de la paix, mais Lê Duc Tho le refuse, car les combats continuent entre Vietnamiens. La guerre dure encore deux ans.",
+  "carte": {
+   "pays": [
+    "VNM",
+    "USA",
+    "FRA"
+   ],
+   "lieux": [
+    [
+     2.35,
+     48.86,
+     "Paris"
+    ],
+    [
+     106.7,
+     10.78,
+     "Saïgon"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "tet-1968",
+    "texte": "Quelle offensive avait fait douter l’opinion américaine ?"
+   },
+   {
+    "type": "apres",
+    "id": "saigon-1975",
+    "texte": "Comment la guerre se termine-t-elle deux ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Signature des accords de Paris sur la guerre au Vietnam",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/107",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Le Duc Tho, Facts",
+    "editeur": "NobelPrize.org (en anglais)",
+    "url": "https://www.nobelprize.org/prizes/peace/1973/tho/facts/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Accords de paix de Paris",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Accords_de_paix_de_Paris",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -18674,6 +20311,7 @@
   "theme": "conflits",
   "zone": "asie-est",
   "niveau": 1,
+  "repere": true,
   "question": "Quel événement met fin à la guerre du Vietnam, le 30 avril 1975 ?",
   "choix": [
    "La prise de Saïgon par le Nord",
@@ -18704,6 +20342,16 @@
     "type": "ailleurs",
     "id": "khmers-rouges",
     "texte": "Dans quel pays voisin un régime terrible s’installe-t-il le même mois ?"
+   },
+   {
+    "type": "avant",
+    "id": "paris-1973",
+    "texte": "Quel accord avait laissé le Sud face à son adversaire ?"
+   },
+   {
+    "type": "apres",
+    "id": "doi-moi-1986",
+    "texte": "Onze ans plus tard, quel virage prend le pays ?"
    }
   ],
   "sources": [
@@ -18737,6 +20385,7 @@
   "theme": "conflits",
   "zone": "asie-est",
   "niveau": 1,
+  "repere": true,
   "question": "Dans quel pays les Khmers rouges prennent-ils le pouvoir en avril 1975 ?",
   "choix": [
    "Le Cambodge",
@@ -19766,6 +21415,95 @@
   ]
  },
  {
+  "id": "reformes-chine-1978",
+  "annee": 1978,
+  "periode": "1969-1991",
+  "theme": "economie",
+  "zone": "asie-est",
+  "niveau": 1,
+  "repere": true,
+  "question": "Quel dirigeant ouvre l’économie chinoise au marché et aux entreprises étrangères à partir de 1978 ?",
+  "choix": [
+   "Deng Xiaoping",
+   "Mao Zedong",
+   "Tchang Kaï-chek",
+   "Xi Jinping"
+  ],
+  "contexte": "Deux ans après la mort de Mao, les paysans peuvent de nouveau vendre une partie de leurs récoltes. Des zones sont ouvertes aux capitaux étrangers. La Chine devient en trente ans une des premières économies du monde. Mais le parti unique garde tout le pouvoir politique.",
+  "carte": {
+   "pays": [
+    "CHN"
+   ],
+   "lieux": [
+    [
+     116.4,
+     39.9,
+     "Pékin"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "revolution-culturelle",
+    "texte": "Quelle période de chaos venait de se terminer ?"
+   },
+   {
+    "type": "apres",
+    "id": "shenzhen-1980",
+    "texte": "Où teste-t-on ces idées deux ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "liberalisation-inde-1991",
+    "texte": "Treize ans plus tard, quel tournant prend l’Inde ?"
+   },
+   {
+    "type": "apres",
+    "id": "doi-moi-1986",
+    "texte": "Quel autre pays communiste suit ce chemin huit ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "tiananmen-1989",
+    "texte": "Onze ans plus tard, que réclament les étudiants, au-delà de l’économie ?"
+   },
+   {
+    "type": "apres",
+    "id": "chine-omc-2001",
+    "texte": "Quelle étape confirme cette ouverture vingt-trois ans plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "nep-1921",
+    "texte": "Quel compromis semblable Lénine avait-il tenté ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Deng Xiaoping",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Deng_Xiaoping/116108",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Chine : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Chine_histoire/185621",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Réforme économique chinoise",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9forme_%C3%A9conomique_chinoise",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "iran-1979",
   "annee": 1979,
   "periode": "1969-1991",
@@ -20507,6 +22245,11 @@
     "type": "apres",
     "id": "huit-milliards",
     "texte": "Et dans le monde, combien sommes-nous en 2022 ?"
+   },
+   {
+    "type": "apres",
+    "id": "shenzhen-1980",
+    "texte": "La même année, quelle expérience économique lance la Chine ?"
    }
   ],
   "sources": [
@@ -20658,6 +22401,147 @@
     "titre": "Coup d'État de 1980 en Turquie",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1980_en_Turquie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "shenzhen-1980",
+  "annee": 1980,
+  "periode": "1969-1991",
+  "theme": "economie",
+  "zone": "asie-est",
+  "niveau": 2,
+  "question": "Que devient Shenzhen, une région rurale voisine de Hong Kong, en 1980 ?",
+  "choix": [
+   "Une zone ouverte aux entreprises étrangères",
+   "Une base militaire interdite",
+   "Une colonie britannique",
+   "La capitale de la Chine"
+  ],
+  "contexte": "Cette « zone économique spéciale » sert de laboratoire aux réformes de Deng Xiaoping. Des villages de pêcheurs et de paysans laissent place à une ville de plus de 17 millions d’habitants en 2020. Elle est aujourd’hui un grand centre de l’électronique et des télécoms.",
+  "carte": {
+   "pays": [
+    "CHN"
+   ],
+   "lieux": [
+    [
+     114.06,
+     22.54,
+     "Shenzhen"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "enfant-unique",
+    "texte": "La même année, quelle règle impose-t-on aux familles chinoises ?"
+   },
+   {
+    "type": "apres",
+    "id": "hong-kong-1997",
+    "texte": "Que devient la riche ville voisine dix-sept ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "reformes-chine-1978",
+    "texte": "Quel dirigeant avait décidé cette expérience ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Shenzhen",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/ville/Shenzhen/144132",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Deng Xiaoping",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Deng_Xiaoping/116108",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Shenzhen",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Shenzhen",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "gwangju-1980",
+  "annee": 1980,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Que fait l’armée sud-coréenne à Gwangju, en mai 1980 ?",
+  "choix": [
+   "Elle écrase dans le sang un soulèvement pour la démocratie",
+   "Elle repousse une invasion du Nord",
+   "Elle évacue la ville après un séisme",
+   "Elle rend le pouvoir aux civils"
+  ],
+  "contexte": "Le général Chun Doo-hwan vient d’étendre la loi martiale. Des étudiants et des habitants prennent le contrôle du centre-ville pendant plusieurs jours. La répression fait au moins 200 morts. En 1997, Chun est condamné pour ces faits, puis gracié.",
+  "carte": {
+   "pays": [
+    "KOR"
+   ],
+   "lieux": [
+    [
+     126.85,
+     35.16,
+     "Gwangju"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "park-1961",
+    "texte": "Quel dirigeant venait d’être assassiné ?"
+   },
+   {
+    "type": "apres",
+    "id": "coree-sud-1987",
+    "texte": "Sept ans plus tard, qu’obtiennent les manifestants ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "tiananmen-1989",
+    "texte": "En Chine, quel mouvement l’armée brise-t-elle neuf ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "coree-sud-2024",
+    "texte": "Quand la peur d’un pouvoir militaire revient-elle en Corée du Sud ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "South Korea, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-asia-pacific-15292674",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Chun Doo-hwan ou Chon Tuhwan",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Chun_Doo-hwan/113601",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Soulèvement de Gwangju",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Soul%C3%A8vement_de_Gwangju",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -21769,6 +23653,11 @@
     "type": "apres",
     "id": "urss-1991",
     "texte": "Quel événement précipite la fin de l’URSS ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "doi-moi-1986",
+    "texte": "Au Vietnam, quel choix fait un autre parti communiste ?"
    }
   ],
   "sources": [
@@ -21939,6 +23828,11 @@
     "type": "ailleurs",
     "id": "coree-sud-1987",
     "texte": "En Corée du Sud, qu’obtient la foule un an plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "suharto-1998",
+    "texte": "Douze ans plus tard, quel autre dirigeant de la région tombe ?"
    }
   ],
   "sources": [
@@ -22021,6 +23915,75 @@
     "titre": "Jean-Claude Duvalier",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Jean-Claude_Duvalier",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "doi-moi-1986",
+  "annee": 1986,
+  "periode": "1969-1991",
+  "theme": "economie",
+  "zone": "asie-est",
+  "niveau": 3,
+  "repere": true,
+  "question": "Que décide le Vietnam communiste en décembre 1986 avec le « Doi Moi » (le renouveau) ?",
+  "choix": [
+   "D’autoriser l’économie de marché",
+   "D’abandonner le parti unique",
+   "De s’unir au Cambodge",
+   "De rompre avec la Chine"
+  ],
+  "contexte": "Onze ans après la fin de la guerre, le pays était très pauvre et les prix flambaient. Les entreprises privées et les capitaux étrangers sont acceptés peu à peu. Le Parti communiste reste seul au pouvoir. Les États-Unis lèvent leur embargo en 1994.",
+  "carte": {
+   "pays": [
+    "VNM"
+   ],
+   "lieux": [
+    [
+     105.85,
+     21.03,
+     "Hanoï"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "reformes-chine-1978",
+    "texte": "Quel dirigeant voisin avait donné l’exemple huit ans plus tôt ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "gorbatchev-1985",
+    "texte": "En URSS, qui lance aussi des réformes au même moment ?"
+   },
+   {
+    "type": "avant",
+    "id": "saigon-1975",
+    "texte": "Comment la guerre s’était-elle terminée onze ans plus tôt ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Viêt Nam : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Vi%C3%AAt_Nam_histoire/187039",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Vietnam profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-asia-pacific-16568035",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Đổi mới",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C4%90%E1%BB%95i_m%E1%BB%9Bi",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -22206,6 +24169,11 @@
     "type": "ailleurs",
     "id": "philippines-1986",
     "texte": "Aux Philippines, quel dictateur la foule avait-elle chassé ?"
+   },
+   {
+    "type": "avant",
+    "id": "gwangju-1980",
+    "texte": "Quel drame avait marqué les opposants sept ans plus tôt ?"
    }
   ],
   "sources": [
@@ -22987,6 +24955,7 @@
   "theme": "droits",
   "zone": "asie-est",
   "niveau": 1,
+  "repere": true,
   "question": "Que réclament les étudiants rassemblés place Tian’anmen, à Pékin, au printemps 1989 ?",
   "choix": [
    "Des réformes et plus de démocratie",
@@ -23022,6 +24991,21 @@
     "type": "ailleurs",
     "id": "mur-de-berlin",
     "texte": "La même année, quand le mur de Berlin tombe-t-il ?"
+   },
+   {
+    "type": "avant",
+    "id": "quatre-mai-1919",
+    "texte": "Quelle révolte étudiante de 1919 servait d’exemple à ces jeunes ?"
+   },
+   {
+    "type": "avant",
+    "id": "reformes-chine-1978",
+    "texte": "Quel dirigeant avait changé l’économie sans changer la politique ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "gwangju-1980",
+    "texte": "En Corée du Sud, quelle ville avait connu un drame semblable ?"
    }
   ],
   "sources": [
@@ -23757,6 +25741,11 @@
     "type": "apres",
     "id": "lune-inde-2023",
     "texte": "Quel exploit montre la montée en puissance de l’Inde ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "reformes-chine-1978",
+    "texte": "En Chine, qui avait déjà pris un virage semblable ?"
    }
   ],
   "sources": [
@@ -25803,6 +27792,7 @@
   "theme": "independances",
   "zone": "asie-est",
   "niveau": 1,
+  "repere": true,
   "question": "Quel pays rend Hong Kong à la Chine le 1er juillet 1997 ?",
   "choix": [
    "Le Royaume-Uni",
@@ -25834,6 +27824,11 @@
     "type": "apres",
     "id": "xi-2018",
     "texte": "La Chine se durcit ensuite : que change Xi Jinping ?"
+   },
+   {
+    "type": "avant",
+    "id": "shenzhen-1980",
+    "texte": "Quelle ville nouvelle la Chine avait-elle fait pousser juste à côté ?"
    }
   ],
   "sources": [
@@ -26311,6 +28306,75 @@
   ]
  },
  {
+  "id": "suharto-1998",
+  "annee": 1998,
+  "periode": "1992-2008",
+  "theme": "regimes",
+  "zone": "asie-est",
+  "niveau": 2,
+  "repere": true,
+  "question": "Quel président indonésien doit démissionner en mai 1998, après trente et un ans de pouvoir ?",
+  "choix": [
+   "Suharto",
+   "Sukarno",
+   "Ferdinand Marcos",
+   "Lee Kuan Yew"
+  ],
+  "contexte": "La crise financière asiatique de 1997 ruine beaucoup d’Indonésiens. Des émeutes et des manifestations d’étudiants le poussent dehors. Son régime est accusé de massacres et d’une corruption géante. Le pays devient ensuite une démocratie électorale.",
+  "carte": {
+   "pays": [
+    "IDN"
+   ],
+   "lieux": [
+    [
+     106.85,
+     -6.2,
+     "Jakarta"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "philippines-1986",
+    "texte": "Dans quel pays voisin la rue avait-elle chassé un autre président ?"
+   },
+   {
+    "type": "apres",
+    "id": "timor-oriental",
+    "texte": "Quel territoire occupé retrouve la liberté quatre ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "indonesie-1965",
+    "texte": "Quel massacre avait accompagné sa prise de pouvoir ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Suharto",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Suharto/145451",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Indonesia profile, Timeline",
+    "editeur": "BBC News (en anglais)",
+    "url": "https://www.bbc.co.uk/news/world-asia-pacific-15114517",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Soeharto",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Soeharto",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "poutine-1999",
   "annee": 1999,
   "periode": "1992-2008",
@@ -26515,6 +28579,80 @@
   ]
  },
  {
+  "id": "sommet-coree-2000",
+  "annee": 2000,
+  "periode": "1992-2008",
+  "theme": "diplomatie",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Quel événement, une première depuis la division du pays, se produit en Corée en juin 2000 ?",
+  "choix": [
+   "La rencontre des dirigeants du Nord et du Sud",
+   "La réunification du pays",
+   "Le départ des troupes américaines",
+   "Un premier essai nucléaire du Nord"
+  ],
+  "contexte": "Le président du Sud, Kim Dae-jung, ancien opposant condamné à mort sous la dictature, se rend à Pyongyang chez Kim Jong-il. Des familles séparées depuis la guerre peuvent se revoir quelques heures. Kim Dae-jung reçoit le prix Nobel de la paix la même année.",
+  "carte": {
+   "pays": [
+    "KOR",
+    "PRK"
+   ],
+   "lieux": [
+    [
+     125.75,
+     39.03,
+     "Pyongyang"
+    ],
+    [
+     126.98,
+     37.57,
+     "Séoul"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "coree-1950",
+    "texte": "Quelle guerre avait séparé ces familles ?"
+   },
+   {
+    "type": "apres",
+    "id": "coree-nord-2006",
+    "texte": "Six ans plus tard, qu’est-ce qui refroidit ces espoirs ?"
+   },
+   {
+    "type": "avant",
+    "id": "coree-1948",
+    "texte": "Que s’était-il passé en Corée cinquante-deux ans plus tôt ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Tenue d'une rencontre historique entre les chefs d'État des deux Corées",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/201",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Kim Dae-jung, Facts",
+    "editeur": "NobelPrize.org (en anglais)",
+    "url": "https://www.nobelprize.org/prizes/peace/2000/dae-jung/facts/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Kim Dae-jung",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Kim_Dae-jung",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "chine-omc-2001",
   "annee": 2001,
   "periode": "1992-2008",
@@ -26549,6 +28687,11 @@
     "type": "avant",
     "id": "nixon-chine-1972",
     "texte": "Quand les relations avec l’Amérique avaient-elles repris ?"
+   },
+   {
+    "type": "avant",
+    "id": "reformes-chine-1978",
+    "texte": "Qui avait lancé l’ouverture du pays ?"
    }
   ],
   "sources": [
@@ -26844,6 +28987,11 @@
     "type": "ailleurs",
     "id": "soudan-du-sud",
     "texte": "En Afrique, quel État naît aussi d’un référendum ?"
+   },
+   {
+    "type": "avant",
+    "id": "suharto-1998",
+    "texte": "Quel dirigeant avait envahi ce territoire en 1975 ?"
    }
   ],
   "sources": [
@@ -28091,6 +30239,11 @@
     "type": "avant",
     "id": "coree-1950",
     "texte": "Comment avait commencé la guerre entre les deux Corées ?"
+   },
+   {
+    "type": "avant",
+    "id": "sommet-coree-2000",
+    "texte": "Quel moment d’espoir avait précédé cette tension ?"
    }
   ],
   "sources": [
@@ -29031,6 +31184,11 @@
     "type": "ailleurs",
     "id": "tchernobyl-1986",
     "texte": "En Europe, où avait eu lieu la catastrophe de 1986 ?"
+   },
+   {
+    "type": "avant",
+    "id": "tokyo-1964",
+    "texte": "Quel grand moment avait symbolisé la confiance du pays dans la technique ?"
    }
   ],
   "sources": [
@@ -32456,6 +34614,11 @@
     "type": "avant",
     "id": "coree-sud-1987",
     "texte": "Quelles manifestations avaient changé le pays en 1987 ?"
+   },
+   {
+    "type": "avant",
+    "id": "gwangju-1980",
+    "texte": "Quel souvenir cette décision réveillait-elle ?"
    }
   ],
   "sources": [
