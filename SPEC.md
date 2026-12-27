@@ -44,6 +44,7 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - `texte` : écrit pour ce lien précis, dans chaque sens. Il montre en quoi la question visée éclaire la question affichée (« Avant ces excuses, qu'avait reconnu la justice australienne ? »). Il peut donc dire « cette guerre » ou « dix ans plus tard ».
 - `texte` ne donne pas la réponse de la question visée, même par le sens. Contre-exemple : « Quand la Chine est-elle devenue communiste ? » pour « Que proclame Mao le 1er octobre 1949 ? ». Le relire à côté des 4 choix de la question visée. Le validateur ne repère que les mots communs.
 - Chaque question a au moins un lien : le validateur refuse une question isolée (demande d'Apolline, 27/12/2026).
+- Une piste déjà suivie dans la partie reste proposée, après les autres et marquée « déjà répondue » : elle rouvre la question avec sa réponse. Une question n’est donc jamais sans suite (demande d’Apolline, 27/12/2026).
 - Un lien va dans les deux sens, avec deux textes différents.
 - Les trois premiers liens sont visibles d'emblée (dans chaque type, le plus proche dans le temps passe devant) : y mettre si possible un lien de chaque type. Les suivants sont repliés.
 - Ne relier que des sujets qui s'éclairent vraiment. Si aucune question ne convient, en écrire une.

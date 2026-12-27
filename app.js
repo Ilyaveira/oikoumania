@@ -1,5 +1,5 @@
 'use strict';
-const APP_V='0.18.0';
+const APP_V='0.18.1';
 const DEBUT=1901,FIN=Math.max(2026,new Date().getFullYear());
 const CLE='oikoumania:v1';
 const AXES=[['periodes','periode','Périodes','toutes'],['themes','theme','Thèmes','tous'],['zones','zone','Zones du monde','toutes'],['niveaux','niveau','Niveaux','tous']];
@@ -123,8 +123,8 @@ function suivrePiste(id,fil){
 }
 const TYPES={avant:'Avant',apres:'Après',ailleurs:'Ailleurs dans le monde'};
 // Questions liées : les trois premières, puis les autres à la demande.
-function sectionPistes(liens,suivre){
-  const lignes=liens.map(l=>h('button',{type:'button',class:'piste',onclick:()=>suivre(l.id)},h('small',{},TYPES[l.type]),h('span',{},l.texte)));
+function sectionPistes(liens,suivre,faites=new Set()){
+  const lignes=liens.map(l=>h('button',{type:'button',class:'piste',onclick:()=>suivre(l.id)},h('small',{},TYPES[l.type]+(faites.has(l.id)?', déjà répondue':'')),h('span',{},l.texte)));
   if(!lignes.length)return null;
   const liste=h('div',{class:'pistes'},lignes.slice(0,3));
   if(lignes.length>3){
@@ -136,7 +136,13 @@ function sectionPistes(liens,suivre){
 function blocPistes(q,fil){
   fil.faites.add(q.id);
   // Un intitulé parle de la question affichée : les pistes d'une question précédente ne sont donc pas reprises ici.
-  return sectionPistes((q.liens||[]).filter(l=>!fil.faites.has(l.id)),id=>suivrePiste(id,fil));
+  // Les pistes déjà suivies restent proposées, après les autres : une question garde toujours de quoi continuer.
+  const liens=q.liens||[],faite=l=>fil.faites.has(l.id);
+  return sectionPistes([...liens.filter(l=>!faite(l)),...liens.filter(faite)],id=>{
+    // Question déjà répondue : on la rouvre avec sa réponse, sans la reposer.
+    const rang=fil.faites.has(id)?partie.res.findLastIndex(r=>r.q.id===id):-1;
+    if(rang<0)suivrePiste(id,fil);else revoir(rang);
+  },fil.faites);
 }
 // `rang` : position de la question affichée dans la partie (partie.res.length pour une question sans réponse).
 function barre(rang,etiquette){
