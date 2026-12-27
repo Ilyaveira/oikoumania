@@ -382,6 +382,11 @@
     "texte": "Quelle affaire venait de déchirer le pays et d’affaiblir le camp catholique ?"
    },
    {
+    "type": "ailleurs",
+    "id": "califat-1924",
+    "texte": "Quelle institution religieuse la Turquie supprime-t-elle en 1924 ?"
+   },
+   {
     "type": "apres",
     "id": "voile-2004",
     "texte": "Un siècle plus tard, que change une autre loi pour les élèves ?"
@@ -461,6 +466,11 @@
     "type": "apres",
     "id": "revolution-russe",
     "texte": "Douze ans plus tard, qui prend le pouvoir ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "constitution-iran-1906",
+    "texte": "Un an plus tard, qu’obtient à son tour le peuple d’un pays voisin ?"
    }
   ],
   "sources": [
@@ -599,6 +609,78 @@
   ]
  },
  {
+  "id": "constitution-iran-1906",
+  "annee": 1906,
+  "periode": "1901-1918",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 3,
+  "repere": true,
+  "question": "Qu’obtiennent les Iraniens du chah en 1906, après des mois de protestation ?",
+  "choix": [
+   "Une Constitution et un parlement",
+   "La nationalisation du pétrole",
+   "Le départ des troupes américaines",
+   "La fin de la monarchie"
+  ],
+  "contexte": "Marchands, religieux et intellectuels protestaient contre un pouvoir absolu et contre l’influence étrangère. Le premier parlement s’appelle le Majles. En 1907, Russes et Britanniques se partagent pourtant la Perse en zones d’influence, et en 1908 le nouveau chah fait bombarder le parlement.",
+  "carte": {
+   "pays": [
+    "IRN"
+   ],
+   "lieux": [
+    [
+     51.39,
+     35.69,
+     "Téhéran"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "jeunes-turcs-1908",
+    "texte": "Deux ans plus tard, quel empire voisin connaît une révolution semblable ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "revolution-1905",
+    "texte": "Quelle révolution voisine avait donné l’exemple ?"
+   },
+   {
+    "type": "apres",
+    "id": "pahlavi-1925",
+    "texte": "Vingt ans plus tard, qui prend le trône et gouverne sans partage ?"
+   },
+   {
+    "type": "apres",
+    "id": "mossadegh-1953",
+    "texte": "Quel dirigeant soutenu par ce parlement défie ensuite Londres ?"
+   },
+   {
+    "type": "apres",
+    "id": "iran-1979",
+    "texte": "Quelle autre révolution mêle religieux et marchands soixante-dix ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Iran : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Iran_histoire/187033",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution constitutionnelle persane",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_constitutionnelle_persane",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "congo-1908",
   "annee": 1908,
   "periode": "1901-1918",
@@ -644,6 +726,73 @@
     "titre": "État indépendant du Congo",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_ind%C3%A9pendant_du_Congo",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "jeunes-turcs-1908",
+  "annee": 1908,
+  "periode": "1901-1918",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 2,
+  "repere": true,
+  "question": "Qu’obtiennent les Jeunes-Turcs du sultan ottoman en juillet 1908 ?",
+  "choix": [
+   "Le retour de la Constitution",
+   "L’indépendance de la Turquie",
+   "La fin de l’islam comme religion d’État",
+   "Le droit de vote des femmes"
+  ],
+  "contexte": "Le sultan Abdülhamid II avait suspendu ce texte trente ans plus tôt. Il est déposé l’année suivante, après une tentative de contre-révolution. Le mouvement devient ensuite de plus en plus autoritaire, entre en guerre aux côtés de l’Allemagne et organise le génocide des Arméniens.",
+  "carte": {
+   "pays": [
+    "TUR"
+   ],
+   "lieux": [
+    [
+     28.98,
+     41.01,
+     "Istanbul (Constantinople)"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "constitution-iran-1906",
+    "texte": "Deux ans plus tôt, qu’avait obtenu le peuple dans l’empire voisin ?"
+   },
+   {
+    "type": "apres",
+    "id": "libye-1911",
+    "texte": "Trois ans plus tard, qui attaque cet empire affaibli ?"
+   },
+   {
+    "type": "apres",
+    "id": "genocide-armenien",
+    "texte": "Quel crime ce régime commet-il pendant la Première Guerre mondiale ?"
+   },
+   {
+    "type": "apres",
+    "id": "republique-turque-1923",
+    "texte": "Quinze ans plus tard, par quoi l’empire est-il remplacé ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Jeunes-Turcs",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Jeunes-Turcs/125922",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution des Jeunes-Turcs",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_des_Jeunes-Turcs",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -1030,6 +1179,11 @@
     "type": "apres",
     "id": "libye-2011",
     "texte": "Un siècle plus tard, qui est renversé en Libye ?"
+   },
+   {
+    "type": "avant",
+    "id": "jeunes-turcs-1908",
+    "texte": "Quelle révolution venait de secouer cet empire ?"
    }
   ],
   "sources": [
@@ -1424,6 +1578,7 @@
   "theme": "conflits",
   "zone": "mena",
   "niveau": 1,
+  "repere": true,
   "question": "Quel empire est responsable du génocide des Arméniens, commencé en 1915 ?",
   "choix": [
    "L’Empire ottoman",
@@ -1464,6 +1619,11 @@
     "type": "apres",
     "id": "haut-karabakh-2020",
     "texte": "Quel conflit réveille cette mémoire en 2020 ?"
+   },
+   {
+    "type": "avant",
+    "id": "jeunes-turcs-1908",
+    "texte": "Comment les dirigeants de cet empire étaient-ils arrivés au pouvoir ?"
    }
   ],
   "sources": [
@@ -1583,6 +1743,11 @@
     "type": "apres",
     "id": "anzus-1951",
     "texte": "Quels pays s’allient en 1951, dans le Pacifique ?"
+   },
+   {
+    "type": "apres",
+    "id": "samsun-1919",
+    "texte": "Que fait ensuite un officier turc devenu célèbre pendant cette bataille ?"
    }
   ],
   "sources": [
@@ -1616,6 +1781,7 @@
   "theme": "diplomatie",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "En mai 1916, quels deux pays se partagent en secret les provinces arabes de l’Empire ottoman, par l’accord Sykes-Picot ?",
   "choix": [
    "La France et le Royaume-Uni",
@@ -1801,6 +1967,7 @@
   "theme": "diplomatie",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "En novembre 1917, que promet la déclaration Balfour au nom du gouvernement britannique ?",
   "choix": [
    "Un « foyer national » pour le peuple juif en Palestine",
@@ -2487,6 +2654,11 @@
     "type": "apres",
     "id": "ruhr-1923",
     "texte": "Quatre ans plus tard, pourquoi des soldats français entrent-ils en Allemagne ?"
+   },
+   {
+    "type": "avant",
+    "id": "egypte-1919",
+    "texte": "Quel peuple arabe se soulève parce qu’on lui refuse la parole à cette conférence ?"
    }
   ],
   "sources": [
@@ -2559,6 +2731,146 @@
     "titre": "Révolte spartakiste de Berlin",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_spartakiste_de_Berlin",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "egypte-1919",
+  "annee": 1919,
+  "periode": "1919-1938",
+  "theme": "independances",
+  "zone": "mena",
+  "niveau": 2,
+  "repere": true,
+  "question": "Contre quelle puissance l’Égypte se soulève-t-elle en mars 1919 ?",
+  "choix": [
+   "Le Royaume-Uni",
+   "L’Empire ottoman",
+   "La France",
+   "L’Italie"
+  ],
+  "contexte": "Les Égyptiens voulaient envoyer une délégation, le « Wafd », à la conférence de paix de Paris pour réclamer l’indépendance. Londres refuse et exile son chef, Saad Zaghloul, à Malte. Le pays se révolte, et des femmes manifestent avec Huda Sharawi. Les émeutes font plus de 800 morts égyptiens.",
+  "carte": {
+   "pays": [
+    "EGY",
+    "GBR"
+   ],
+   "lieux": [
+    [
+     31.24,
+     30.04,
+     "Le Caire"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "versailles-1919",
+    "texte": "Que décide la conférence de paix où ces délégués voulaient se faire entendre ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "irlande-1921",
+    "texte": "Quel traité Londres signe-t-elle bientôt avec un autre pays révolté ?"
+   },
+   {
+    "type": "apres",
+    "id": "egypte-1922",
+    "texte": "Que finit par obtenir l’Égypte trois ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "officiers-libres-1952",
+    "texte": "Trente-trois ans plus tard, qui met fin à la monarchie égyptienne ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Sad Zaghlul ou Sad Zarhlul",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Sad_Zaghlul/150503",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution égyptienne de 1919",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_%C3%A9gyptienne_de_1919",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "samsun-1919",
+  "annee": 1919,
+  "periode": "1919-1938",
+  "theme": "conflits",
+  "zone": "mena",
+  "niveau": 3,
+  "question": "Contre quelle armée Mustafa Kemal gagne-t-il la guerre d’indépendance turque, en 1922 ?",
+  "choix": [
+   "L’armée grecque",
+   "L’armée russe",
+   "L’armée bulgare",
+   "L’armée allemande"
+  ],
+  "contexte": "Après 1918, les vainqueurs se partagent l’Empire ottoman. Mustafa Kemal organise la résistance depuis l’Anatolie à partir de mai 1919, contre l’avis du sultan. Ses troupes affrontent aussi les Arméniens et les Français. Ses victoires obligent les Alliés à négocier un nouveau traité.",
+  "carte": {
+   "pays": [
+    "TUR",
+    "GRC"
+   ],
+   "lieux": [
+    [
+     32.86,
+     39.93,
+     "Ankara"
+    ],
+    [
+     36.33,
+     41.29,
+     "Samsun"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "gallipoli-1915",
+    "texte": "Pendant quelle bataille ce général s’était-il fait connaître ?"
+   },
+   {
+    "type": "apres",
+    "id": "san-remo-1920",
+    "texte": "Comment les vainqueurs comptaient-ils partager les restes de l’empire ?"
+   },
+   {
+    "type": "apres",
+    "id": "lausanne-1923",
+    "texte": "Quel traité consacre cette victoire ?"
+   },
+   {
+    "type": "apres",
+    "id": "echange-1923",
+    "texte": "Que deviennent les civils grecs et turcs après cette guerre ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Mustafa Kemal Atatürk nom pris à partir de 1934 par Mustafa Kemal Paşa",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Mustafa_Kemal_Atat%C3%BCrk/134505",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Guerre d'indépendance turque",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_d'ind%C3%A9pendance_turque",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -2765,6 +3077,11 @@
     "type": "avant",
     "id": "sykes-picot",
     "texte": "Qui s’était déjà entendu en secret en 1916 ?"
+   },
+   {
+    "type": "avant",
+    "id": "samsun-1919",
+    "texte": "En Turquie, qui refuse ce partage par les armes ?"
    }
   ],
   "sources": [
@@ -2835,6 +3152,11 @@
     "type": "apres",
     "id": "statut-westminster",
     "texte": "Dix ans plus tard, que reconnaît Londres à ce pays et à d’autres ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "egypte-1919",
+    "texte": "Au même moment, quel pays arabe connaît sa première révolution ?"
    },
    {
     "type": "ailleurs",
@@ -3013,6 +3335,7 @@
   "theme": "independances",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "De quel pays l’Égypte devient-elle indépendante en février 1922, avec une souveraineté encore limitée ?",
   "choix": [
    "Du Royaume-Uni",
@@ -3043,6 +3366,16 @@
     "type": "apres",
     "id": "suez-nasser",
     "texte": "Qui achève cette indépendance en reprenant le canal de Suez ?"
+   },
+   {
+    "type": "avant",
+    "id": "egypte-1919",
+    "texte": "Trois ans plus tôt, quel soulèvement avait préparé cette indépendance ?"
+   },
+   {
+    "type": "apres",
+    "id": "officiers-libres-1952",
+    "texte": "Trente ans plus tard, qui renverse le roi d’Égypte ?"
    }
   ],
   "sources": [
@@ -3155,6 +3488,7 @@
   "theme": "diplomatie",
   "zone": "mena",
   "niveau": 3,
+  "repere": true,
   "question": "Quel traité fixe en 1923 les frontières de la Turquie moderne ?",
   "choix": [
    "Le traité de Lausanne",
@@ -3200,6 +3534,16 @@
     "type": "apres",
     "id": "turquie-alphabet",
     "texte": "Une fois ses frontières fixées, comment la Turquie se transforme-t-elle ?"
+   },
+   {
+    "type": "avant",
+    "id": "samsun-1919",
+    "texte": "Quelle guerre avait obligé les Alliés à renégocier ?"
+   },
+   {
+    "type": "avant",
+    "id": "republique-turque-1923",
+    "texte": "Quel nouveau régime s’installe dans ces frontières ?"
    }
   ],
   "sources": [
@@ -3267,6 +3611,11 @@
     "type": "avant",
     "id": "genocide-armenien",
     "texte": "Quel crime avait déjà visé une minorité d’Anatolie en 1915 ?"
+   },
+   {
+    "type": "avant",
+    "id": "samsun-1919",
+    "texte": "Comment s’était terminée la guerre en Anatolie ?"
    }
   ],
   "sources": [
@@ -3417,6 +3766,250 @@
   ]
  },
  {
+  "id": "republique-turque-1923",
+  "annee": 1923,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 1,
+  "repere": true,
+  "question": "Que proclame Mustafa Kemal le 29 octobre 1923 ?",
+  "choix": [
+   "La République de Turquie",
+   "La restauration du sultanat",
+   "La guerre à la Grèce",
+   "L’union de tous les pays arabes"
+  ],
+  "contexte": "Le sultanat avait été aboli un an plus tôt. Kemal devient président, choisit Ankara pour capitale et bâtit un État laïc, avec un parti unique. L’Assemblée lui donne en 1934 le nom d’Atatürk, « père des Turcs ».",
+  "carte": {
+   "pays": [
+    "TUR"
+   ],
+   "lieux": [
+    [
+     32.86,
+     39.93,
+     "Ankara"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "jeunes-turcs-1908",
+    "texte": "Quelle première révolution avait ébranlé le pouvoir du sultan ?"
+   },
+   {
+    "type": "apres",
+    "id": "lausanne-1923",
+    "texte": "Trois mois plus tôt, quel traité avait fixé les frontières du pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "califat-1924",
+    "texte": "Quelle vieille institution ce régime supprime-t-il ensuite ?"
+   },
+   {
+    "type": "apres",
+    "id": "pahlavi-1925",
+    "texte": "En Iran, qui s’inspire bientôt de ces réformes ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-alphabet",
+    "texte": "Cinq ans plus tard, quelle réforme change la vie de tous les Turcs ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-1960",
+    "texte": "Qui se présente ensuite comme le gardien de cet héritage ?"
+   },
+   {
+    "type": "apres",
+    "id": "akp-2002",
+    "texte": "Qui remet en question l’héritage laïc de ce régime en 2002 ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-ue-2005",
+    "texte": "À quel club européen ce pays frappe-t-il quatre-vingts ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Turquie : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Turquie_histoire/187043",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mustafa Kemal Atatürk nom pris à partir de 1934 par Mustafa Kemal Paşa",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Mustafa_Kemal_Atat%C3%BCrk/134505",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mustafa Kemal Atatürk",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "califat-1924",
+  "annee": 1924,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quelle institution religieuse la Turquie supprime-t-elle le 3 mars 1924 ?",
+  "choix": [
+   "Le califat",
+   "La papauté orthodoxe",
+   "Le pèlerinage à La Mecque",
+   "Le ramadan"
+  ],
+  "contexte": "Le calife était vu comme le chef de la communauté musulmane sunnite. Les sultans ottomans portaient ce titre depuis le XVIe siècle. Le dernier, Abdülmecid, doit s’exiler. Mustafa Kemal veut séparer l’État de la religion et ôter un point d’appui à ses opposants.",
+  "carte": {
+   "pays": [
+    "TUR"
+   ],
+   "lieux": [
+    [
+     32.86,
+     39.93,
+     "Ankara"
+    ],
+    [
+     28.98,
+     41.01,
+     "Istanbul"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "republique-turque-1923",
+    "texte": "Quelques mois plus tôt, quel nouveau régime était né ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-alphabet",
+    "texte": "Quelle autre rupture avec le passé suit en 1928 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "laicite-1905",
+    "texte": "En France, quelle loi avait déjà éloigné la religion du pouvoir ?"
+   },
+   {
+    "type": "apres",
+    "id": "daech-2014",
+    "texte": "Qui prétend rétablir ce titre quatre-vingt-dix ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "califat",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/califat/29951",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Abolition du califat",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Abolition_du_califat",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "pahlavi-1925",
+  "annee": 1925,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 3,
+  "repere": true,
+  "question": "Quelle dynastie Reza Khan fonde-t-il en Iran en 1925 ?",
+  "choix": [
+   "Les Pahlavi",
+   "Les Qadjars",
+   "Les Séfévides",
+   "Les Saoud"
+  ],
+  "contexte": "Cet officier avait mené un coup d’État en 1921. Il modernise l’Iran de force, sur le modèle de Mustafa Kemal : université, code de lois, vêtements occidentaux, interdiction du voile. En 1935, il demande que le pays soit appelé Iran et non plus Perse. Britanniques et Soviétiques l’obligent à abdiquer en 1941.",
+  "carte": {
+   "pays": [
+    "IRN"
+   ],
+   "lieux": [
+    [
+     51.39,
+     35.69,
+     "Téhéran"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "republique-turque-1923",
+    "texte": "Quel pays voisin lui sert de modèle ?"
+   },
+   {
+    "type": "apres",
+    "id": "revolution-blanche-1963",
+    "texte": "Quelles réformes son fils lance-t-il à son tour ?"
+   },
+   {
+    "type": "avant",
+    "id": "constitution-iran-1906",
+    "texte": "Quel espoir de démocratie avait précédé ce règne ?"
+   },
+   {
+    "type": "apres",
+    "id": "iran-1979",
+    "texte": "Comment son fils perd-il le trône ?"
+   },
+   {
+    "type": "apres",
+    "id": "mahsa-amini-2022",
+    "texte": "Près d’un siècle plus tard, quel drame fait descendre des Iraniennes dans la rue ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Reza Chah Pahlavi ou Rida Chah Pahlavi",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Reza_Chah_Pahlavi/140771",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Iran : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Iran_histoire/187033",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Reza Chah",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Reza_Chah",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "rif-1926",
   "annee": 1926,
   "periode": "1919-1938",
@@ -3514,6 +4107,16 @@
     "type": "apres",
     "id": "turquie-2016",
     "texte": "L’armée se dit gardienne de cet héritage : que tente-t-elle en 2016 ?"
+   },
+   {
+    "type": "avant",
+    "id": "republique-turque-1923",
+    "texte": "Quel régime a décidé ce changement ?"
+   },
+   {
+    "type": "avant",
+    "id": "califat-1924",
+    "texte": "Quelle rupture religieuse avait eu lieu quatre ans plus tôt ?"
    }
   ],
   "sources": [
@@ -4471,8 +5074,8 @@
   "liens": [
    {
     "type": "avant",
-    "id": "fevrier-1934",
-    "texte": "Quelle nuit d’émeute avait poussé ces partis à s’unir ?"
+    "id": "blum-viollette-1936",
+    "texte": "Que propose ce gouvernement pour l’Algérie coloniale ?"
    },
    {
     "type": "apres",
@@ -4483,6 +5086,11 @@
     "type": "apres",
     "id": "espagne-1936",
     "texte": "Chez le voisin espagnol, que déclenche un soulèvement militaire la même année ?"
+   },
+   {
+    "type": "avant",
+    "id": "fevrier-1934",
+    "texte": "Quelle nuit d’émeute avait poussé ces partis à s’unir ?"
    },
    {
     "type": "avant",
@@ -4637,6 +5245,68 @@
     "titre": "Guerre d'Espagne",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Guerre_d'Espagne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "blum-viollette-1936",
+  "annee": 1936,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "mena",
+  "niveau": 3,
+  "question": "Que propose le projet Blum-Viollette de 1936 pour l’Algérie, alors colonie française ?",
+  "choix": [
+   "Donner la citoyenneté à une élite musulmane",
+   "L’indépendance immédiate",
+   "Le départ des colons",
+   "L’interdiction de l’islam"
+  ],
+  "contexte": "Environ 20 000 à 25 000 musulmans seulement étaient concernés. Les maires européens d’Algérie s’y opposent en bloc, et le texte n’est jamais voté. Le nationaliste Messali Hadj, lui, y voit un moyen de diviser les Algériens.",
+  "carte": {
+   "pays": [
+    "DZA",
+    "FRA"
+   ],
+   "lieux": [
+    [
+     3.06,
+     36.75,
+     "Alger"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "front-populaire-1936",
+    "texte": "Quelle coalition gouverne alors la France ?"
+   },
+   {
+    "type": "apres",
+    "id": "setif-1945",
+    "texte": "Neuf ans plus tard, que se passe-t-il quand des Algériens réclament la liberté ?"
+   },
+   {
+    "type": "apres",
+    "id": "toussaint-1954",
+    "texte": "Qui choisit finalement les armes, dix-huit ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Algérie : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Alg%C3%A9rie_histoire/185573",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Projet Blum-Viollette",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Projet_Blum-Viollette",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -7009,6 +7679,11 @@
     "type": "apres",
     "id": "toussaint-1954",
     "texte": "Neuf ans plus tard, qui lance l’insurrection en Algérie ?"
+   },
+   {
+    "type": "avant",
+    "id": "blum-viollette-1936",
+    "texte": "Quelle réforme refusée avait déjà déçu les Algériens ?"
    }
   ],
   "sources": [
@@ -8179,6 +8854,7 @@
   "theme": "independances",
   "zone": "mena",
   "niveau": 1,
+  "repere": true,
   "question": "Qui proclame la création de l’État d’Israël, le 14 mai 1948 ?",
   "choix": [
    "David Ben Gourion",
@@ -9279,12 +9955,90 @@
   ]
  },
  {
+  "id": "officiers-libres-1952",
+  "annee": 1952,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 2,
+  "repere": true,
+  "question": "Qui prend le pouvoir en Égypte le 23 juillet 1952 ?",
+  "choix": [
+   "Un groupe de militaires, les Officiers libres",
+   "Les Frères musulmans",
+   "L’armée britannique",
+   "Le parti communiste"
+  ],
+  "contexte": "Le roi Farouk abdique trois jours plus tard et part en Italie. Le groupe compte deux futurs présidents, Gamal Abdel Nasser et Anouar el-Sadate. La République est proclamée en juin 1953, avec le général Néguib pour président. Nasser l’écarte en 1954.",
+  "carte": {
+   "pays": [
+    "EGY"
+   ],
+   "lieux": [
+    [
+     31.24,
+     30.04,
+     "Le Caire"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "egypte-1922",
+    "texte": "Trente ans plus tôt, quelle indépendance incomplète le pays avait-il reçue ?"
+   },
+   {
+    "type": "apres",
+    "id": "suez-nasser",
+    "texte": "Quatre ans plus tard, quel coup d’éclat rend l’un d’eux célèbre dans le monde entier ?"
+   },
+   {
+    "type": "apres",
+    "id": "sadate-1981",
+    "texte": "Lequel de ces officiers est tué en 1981 ?"
+   },
+   {
+    "type": "avant",
+    "id": "egypte-1919",
+    "texte": "Quel grand soulèvement national avait marqué l’Égypte après la Première Guerre mondiale ?"
+   },
+   {
+    "type": "apres",
+    "id": "egypte-2011",
+    "texte": "En 2011, quel président issu de l’armée la rue chasse-t-elle ?"
+   },
+   {
+    "type": "apres",
+    "id": "egypte-2013",
+    "texte": "Soixante ans plus tard, contre qui l’armée intervient-elle de nouveau ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Abdication du roi Farouk I d'Égypte",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/37",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Coup d'État de 1952 en Égypte",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1952_en_%C3%89gypte",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mossadegh-1953",
   "annee": 1953,
   "periode": "1946-1968",
   "theme": "regimes",
   "zone": "mena",
   "niveau": 3,
+  "repere": true,
   "question": "Pourquoi le Premier ministre iranien Mossadegh s’est-il attiré l’hostilité de Londres avant son renversement en 1953 ?",
   "choix": [
    "Il avait nationalisé le pétrole",
@@ -9325,6 +10079,21 @@
     "type": "apres",
     "id": "iran-1979",
     "texte": "Le chah, sauvé en 1953, tombe en 1979 : qui le remplace ?"
+   },
+   {
+    "type": "avant",
+    "id": "constitution-iran-1906",
+    "texte": "Quelle victoire les Iraniens avaient-ils arrachée au chah au début du siècle ?"
+   },
+   {
+    "type": "apres",
+    "id": "revolution-blanche-1963",
+    "texte": "Une fois débarrassé de ce rival, que lance le chah ?"
+   },
+   {
+    "type": "apres",
+    "id": "petrole-algerie-1971",
+    "texte": "Quel pays arabe réussit là où ce dirigeant avait échoué ?"
    }
   ],
   "sources": [
@@ -9526,6 +10295,7 @@
   "theme": "independances",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "Quelle organisation lance l’insurrection algérienne le 1er novembre 1954 ?",
   "choix": [
    "Le Front de libération nationale (FLN)",
@@ -9579,6 +10349,11 @@
     "type": "apres",
     "id": "pieds-noirs-1962",
     "texte": "Que deviennent les Européens d’Algérie à la fin de la guerre ?"
+   },
+   {
+    "type": "avant",
+    "id": "blum-viollette-1936",
+    "texte": "Quelle réforme pacifique la France avait-elle laissé échouer ?"
    }
   ],
   "sources": [
@@ -9969,6 +10744,7 @@
   "theme": "economie",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "Quel dirigeant nationalise la Compagnie du canal de Suez en juillet 1956 ?",
   "choix": [
    "Gamal Abdel Nasser",
@@ -10029,6 +10805,21 @@
     "type": "ailleurs",
     "id": "panama-independance",
     "texte": "En Amérique, quel pays Panama a-t-il quitté avant la construction de son canal ?"
+   },
+   {
+    "type": "avant",
+    "id": "officiers-libres-1952",
+    "texte": "Comment ce dirigeant était-il arrivé au pouvoir ?"
+   },
+   {
+    "type": "apres",
+    "id": "rau-1958",
+    "texte": "Deux ans plus tard, avec qui tente-t-il de créer un seul pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "assouan-1970",
+    "texte": "Quel immense chantier cette décision devait-elle financer ?"
    }
   ],
   "sources": [
@@ -10474,6 +11265,11 @@
     "type": "apres",
     "id": "octobre-1961",
     "texte": "Et à Paris, comment la police réagit-elle en 1961 ?"
+   },
+   {
+    "type": "apres",
+    "id": "boumediene-1965",
+    "texte": "Quel événement interrompt presque le tournage d’un film sur cette bataille ?"
    }
   ],
   "sources": [
@@ -10708,6 +11504,73 @@
     "titre": "Crise de mai 1958",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Crise_de_mai_1958",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "rau-1958",
+  "annee": 1958,
+  "periode": "1946-1968",
+  "theme": "diplomatie",
+  "zone": "mena",
+  "niveau": 3,
+  "question": "Avec quel pays l’Égypte de Nasser fusionne-t-elle en 1958 pour former la République arabe unie ?",
+  "choix": [
+   "La Syrie",
+   "La Libye",
+   "L’Arabie saoudite",
+   "La Jordanie"
+  ],
+  "contexte": "Nasser rêve d’unir tous les Arabes : c’est le « panarabisme ». Les militaires de l’autre pays, inquiets de l’influence communiste, lui proposent l’union. Mais Le Caire décide de presque tout, et un coup d’État y met fin en septembre 1961.",
+  "carte": {
+   "pays": [
+    "EGY",
+    "SYR"
+   ],
+   "lieux": [
+    [
+     31.24,
+     30.04,
+     "Le Caire"
+    ],
+    [
+     36.29,
+     33.51,
+     "Damas"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "suez-nasser",
+    "texte": "Quelle victoire politique avait fait de Nasser un héros arabe ?"
+   },
+   {
+    "type": "apres",
+    "id": "six-jours-1967",
+    "texte": "Quelle défaite brise ensuite le prestige de Nasser ?"
+   },
+   {
+    "type": "apres",
+    "id": "yemen-1990",
+    "texte": "Quels autres pays arabes réussissent à s’unir trente ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Proclamation de la création de la République arabe unie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/59",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "République arabe unie",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_arabe_unie",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -11376,6 +12239,74 @@
   ]
  },
  {
+  "id": "turquie-1960",
+  "annee": 1960,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 3,
+  "question": "Qu’arrive-t-il au Premier ministre turc Adnan Menderes après le coup d’État militaire de mai 1960 ?",
+  "choix": [
+   "Il est jugé, puis pendu",
+   "Il s’exile à Paris",
+   "Il devient président",
+   "Il prend la tête de l’armée"
+  ],
+  "contexte": "Élu en 1950, il avait assoupli la laïcité et devenait de plus en plus autoritaire. L’armée le renverse au nom de l’héritage d’Atatürk. Il est exécuté en septembre 1961. Les militaires font voter une nouvelle Constitution et rendent le pouvoir aux civils la même année.",
+  "carte": {
+   "pays": [
+    "TUR"
+   ],
+   "lieux": [
+    [
+     32.86,
+     39.93,
+     "Ankara"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "republique-turque-1923",
+    "texte": "De quel héritage ces militaires se disaient-ils les gardiens ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-1980",
+    "texte": "Vingt ans plus tard, que vit de nouveau la Turquie ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-2016",
+    "texte": "Un nouveau coup de force réussit-il en 2016 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Coup d'État dirigé par le général Cemal Gürsel en Turquie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/361",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Turquie : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Turquie_histoire/187043",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Coup d'État de 1960 en Turquie",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1960_en_Turquie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mur-1961",
   "annee": 1961,
   "periode": "1946-1968",
@@ -12005,6 +12936,7 @@
   "theme": "independances",
   "zone": "mena",
   "niveau": 1,
+  "repere": true,
   "question": "Quels accords, signés le 18 mars 1962, ouvrent la voie à l’indépendance de l’Algérie ?",
   "choix": [
    "Les accords d’Évian",
@@ -12066,6 +12998,11 @@
     "type": "apres",
     "id": "algerie-1992",
     "texte": "Trente ans après l’indépendance, que décident les autorités algériennes ?"
+   },
+   {
+    "type": "apres",
+    "id": "boumediene-1965",
+    "texte": "Trois ans après l’indépendance, qui prend le pouvoir à Alger ?"
    }
   ],
   "sources": [
@@ -12535,6 +13472,72 @@
   ]
  },
  {
+  "id": "revolution-blanche-1963",
+  "annee": 1963,
+  "periode": "1946-1968",
+  "theme": "economie",
+  "zone": "mena",
+  "niveau": 3,
+  "question": "Qu’appelle-t-on la « révolution blanche », lancée en Iran en 1963 ?",
+  "choix": [
+   "Un programme de réformes décidé par le chah",
+   "Une révolte pacifique contre le chah",
+   "La conquête de l’Arctique",
+   "Une campagne de vaccination"
+  ],
+  "contexte": "Des terres sont redistribuées aux paysans, les femmes obtiennent le droit de vote et l’on lutte contre l’analphabétisme. Les grands propriétaires et le clergé s’y opposent, dont un religieux, Khomeini. La corruption et l’enrichissement d’une minorité nourrissent la colère.",
+  "carte": {
+   "pays": [
+    "IRN"
+   ],
+   "lieux": [
+    [
+     51.39,
+     35.69,
+     "Téhéran"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mossadegh-1953",
+    "texte": "Dix ans plus tôt, quel Premier ministre avait défié le chah ?"
+   },
+   {
+    "type": "apres",
+    "id": "khomeini-france-1978",
+    "texte": "D’où un opposant à ces réformes prépare-t-il son retour, quinze ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "iran-1979",
+    "texte": "Quelle révolution emporte finalement le chah ?"
+   },
+   {
+    "type": "avant",
+    "id": "pahlavi-1925",
+    "texte": "Quel père avait déjà modernisé le pays de force ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Iran : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Iran_histoire/187033",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Révolution blanche",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_blanche",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "king-nobel",
   "annee": 1964,
   "periode": "1946-1968",
@@ -12992,6 +13995,80 @@
   ]
  },
  {
+  "id": "boumediene-1965",
+  "annee": 1965,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 2,
+  "repere": true,
+  "question": "Qui renverse le président algérien Ahmed Ben Bella le 19 juin 1965 ?",
+  "choix": [
+   "Son ministre de la Défense, Houari Boumediene",
+   "Des officiers français",
+   "Le Front islamique du salut",
+   "Le roi du Maroc"
+  ],
+  "contexte": "Ben Bella était le premier président de l’Algérie indépendante. Il reste enfermé une quinzaine d’années. Des Algérois croient d’abord que les chars servent au tournage du film « La Bataille d’Alger ». Le nouveau dirigeant mène une politique socialiste jusqu’à sa mort, en 1978.",
+  "carte": {
+   "pays": [
+    "DZA"
+   ],
+   "lieux": [
+    [
+     3.06,
+     36.75,
+     "Alger"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "evian-1962",
+    "texte": "Trois ans plus tôt, comment le pays était-il devenu indépendant ?"
+   },
+   {
+    "type": "apres",
+    "id": "petrole-algerie-1971",
+    "texte": "Quelle grande décision économique prend-il en 1971 ?"
+   },
+   {
+    "type": "avant",
+    "id": "alger-1957",
+    "texte": "Quelle vraie bataille racontait le film tourné ce jour-là ?"
+   },
+   {
+    "type": "apres",
+    "id": "octobre-1988",
+    "texte": "Vingt-trois ans plus tard, quelle révolte fait évoluer ce régime ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Renversement du président Ahmed Ben Bella en Algérie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/507",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Muhammad Bukharruba dit Houari Boumediene",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Muhammad_Bukharruba_dit_Houari_Boumediene/109736",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Coup d'État de 1965 en Algérie",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1965_en_Alg%C3%A9rie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "revolution-culturelle",
   "annee": 1966,
   "periode": "1946-1968",
@@ -13064,6 +14141,7 @@
   "theme": "conflits",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "Combien de temps dure la guerre que remporte Israël contre l’Égypte, la Jordanie et la Syrie en juin 1967 ?",
   "choix": [
    "Six jours",
@@ -13111,6 +14189,11 @@
     "type": "apres",
     "id": "intifada-1987",
     "texte": "Après vingt ans d’occupation, quel soulèvement éclate ?"
+   },
+   {
+    "type": "avant",
+    "id": "rau-1958",
+    "texte": "Quel grand projet d’unité arabe avait déjà échoué ?"
    }
   ],
   "sources": [
@@ -14029,6 +15112,62 @@
   ]
  },
  {
+  "id": "assouan-1970",
+  "annee": 1970,
+  "periode": "1969-1991",
+  "theme": "sciences",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel pays aide l’Égypte à construire le haut barrage d’Assouan, achevé en 1970 ?",
+  "choix": [
+   "L’Union soviétique",
+   "Les États-Unis",
+   "La France",
+   "La Chine"
+  ],
+  "contexte": "Washington avait retiré son aide en 1956. Le barrage régule les crues du Nil et produit de l’électricité. Son lac, long de 400 km environ, noie les terres des Nubiens, forcés de partir. Il retient aussi le limon qui rendait les champs fertiles.",
+  "carte": {
+   "pays": [
+    "EGY"
+   ],
+   "lieux": [
+    [
+     32.88,
+     23.97,
+     "Assouan"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "suez-nasser",
+    "texte": "Comment Nasser voulait-il d’abord payer ce barrage ?"
+   },
+   {
+    "type": "apres",
+    "id": "sadate-1981",
+    "texte": "Quel successeur de Nasser change ensuite d’alliés ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "haut-barrage d'Assouan",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/haut-barrage_d_Assouan/187095",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Haut barrage d'Assouan",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Haut_barrage_d'Assouan",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "bangladesh-1971",
   "annee": 1971,
   "periode": "1969-1991",
@@ -14382,6 +15521,86 @@
   ]
  },
  {
+  "id": "petrole-algerie-1971",
+  "annee": 1971,
+  "periode": "1969-1991",
+  "theme": "economie",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Que nationalise l’Algérie en février 1971, au grand dam de la France ?",
+  "choix": [
+   "Le pétrole et le gaz",
+   "Les plages",
+   "Les écoles françaises",
+   "Les vignobles"
+  ],
+  "contexte": "Neuf ans après l’indépendance, des compagnies françaises exploitaient encore les gisements du Sahara. Le président Boumediene prend 51 % de leur capital le 24 février. Paris tente de bloquer les ventes, puis les compagnies acceptent des accords. Quand les revenus chutent, en 1985-1986, le pays entre en crise.",
+  "carte": {
+   "pays": [
+    "DZA"
+   ],
+   "lieux": [
+    [
+     6.07,
+     31.68,
+     "Hassi Messaoud"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "boumediene-1965",
+    "texte": "Comment ce président était-il arrivé au pouvoir ?"
+   },
+   {
+    "type": "apres",
+    "id": "embargo-petrolier",
+    "texte": "Deux ans plus tard, comment des pays arabes utilisent-ils cette richesse ?"
+   },
+   {
+    "type": "apres",
+    "id": "octobre-1988",
+    "texte": "Que se passe-t-il quand cette richesse perd sa valeur ?"
+   },
+   {
+    "type": "avant",
+    "id": "mossadegh-1953",
+    "texte": "Vingt ans plus tôt, quel dirigeant iranien avait tenté la même chose ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Journal de l’année 1971, Algérie",
+    "editeur": "Archives Larousse",
+    "url": "https://www.larousse.fr/archives/journaux_annee/1971/102/afrique",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "50 ans après, la nationalisation du pétrole algérien reste au cœur du conflit mémoriel",
+    "editeur": "Connaissance des énergies",
+    "url": "https://www.connaissancedesenergies.org/tribune-actualite-energies/50-ans-apres-la-nationalisation-du-petrole-algerien-reste-au-coeur-du-conflit-memoriel",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Émeutes en Algérie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/914",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Houari Boumédiène",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Houari_Boum%C3%A9di%C3%A8ne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "bloody-sunday-1972",
   "annee": 1972,
   "periode": "1969-1991",
@@ -14660,6 +15879,11 @@
     "type": "avant",
     "id": "suez-nasser",
     "texte": "Quel dirigeant arabe avait déjà bousculé l’Occident en 1956 ?"
+   },
+   {
+    "type": "avant",
+    "id": "petrole-algerie-1971",
+    "texte": "Quel pays d’Afrique du Nord avait déjà repris cette richesse aux Français ?"
    }
   ],
   "sources": [
@@ -14679,6 +15903,7 @@
   "theme": "conflits",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "Le 6 octobre 1973, quels deux pays attaquent Israël par surprise, le jour du Kippour ?",
   "choix": [
    "L’Égypte et la Syrie",
@@ -14844,6 +16069,11 @@
     "type": "apres",
     "id": "ue-2004",
     "texte": "L’île entre divisée dans l’Union : avec combien d’autres ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-1980",
+    "texte": "En Turquie même, que se passe-t-il six ans plus tard ?"
    }
   ],
   "sources": [
@@ -16012,6 +17242,7 @@
   "theme": "diplomatie",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "Quel président américain sert de médiateur aux accords de Camp David entre Israël et l’Égypte, en 1978 ?",
   "choix": [
    "Jimmy Carter",
@@ -16098,6 +17329,11 @@
     "type": "apres",
     "id": "iran-1979",
     "texte": "Il rentre en Iran : quel pouvoir prend-il ?"
+   },
+   {
+    "type": "avant",
+    "id": "revolution-blanche-1963",
+    "texte": "À quoi cet opposant s’était-il attaqué pour la première fois ?"
    }
   ],
   "sources": [
@@ -16182,6 +17418,7 @@
   "theme": "regimes",
   "zone": "mena",
   "niveau": 1,
+  "repere": true,
   "question": "Qui prend la tête de l’Iran après la révolution de 1979 ?",
   "choix": [
    "L’ayatollah Khomeini",
@@ -16247,6 +17484,21 @@
     "type": "apres",
     "id": "khamenei-2026",
     "texte": "Qui dirigeait encore ce régime quand il est frappé en 2026 ?"
+   },
+   {
+    "type": "avant",
+    "id": "constitution-iran-1906",
+    "texte": "Quelle première révolution les Iraniens avaient-ils faite contre un chah ?"
+   },
+   {
+    "type": "avant",
+    "id": "pahlavi-1925",
+    "texte": "Quand cette famille était-elle montée sur le trône ?"
+   },
+   {
+    "type": "avant",
+    "id": "revolution-blanche-1963",
+    "texte": "Quelles réformes le chah avait-il tentées avant sa chute ?"
    }
   ],
   "sources": [
@@ -16660,6 +17912,7 @@
   "theme": "conflits",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "Quel pays envahit l’Iran en septembre 1980, ce qui déclenche une guerre de huit ans ?",
   "choix": [
    "L’Irak",
@@ -16957,6 +18210,80 @@
   ]
  },
  {
+  "id": "turquie-1980",
+  "annee": 1980,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 2,
+  "repere": true,
+  "question": "Qui prend le pouvoir en Turquie le 12 septembre 1980 ?",
+  "choix": [
+   "L’armée",
+   "Un parti islamiste",
+   "Les séparatistes kurdes",
+   "Le parti communiste"
+  ],
+  "contexte": "Le pays connaissait une violence politique quotidienne entre extrême gauche et extrême droite, et une forte crise économique. Le général Kenan Evren dissout les partis, et la répression est massive. Une nouvelle Constitution est adoptée en 1982, et des élections ont lieu en 1983.",
+  "carte": {
+   "pays": [
+    "TUR"
+   ],
+   "lieux": [
+    [
+     32.86,
+     39.93,
+     "Ankara"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "chypre-1974",
+    "texte": "Dans quelle île la Turquie était-elle intervenue six ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "akp-2002",
+    "texte": "Quel parti l’emporte ensuite, malgré la méfiance des généraux ?"
+   },
+   {
+    "type": "avant",
+    "id": "turquie-1960",
+    "texte": "Vingt ans plus tôt, comment avait fini un chef de gouvernement renversé ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-2016",
+    "texte": "Que se passe-t-il quand des militaires recommencent en 2016 ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Renversement du gouvernement de Süleyman Demirel en Turquie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/652",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Turquie : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Turquie_histoire/187043",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Coup d'État de 1980 en Turquie",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1980_en_Turquie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "sadate-1981",
   "annee": 1981,
   "periode": "1969-1991",
@@ -16993,6 +18320,16 @@
     "type": "apres",
     "id": "egypte-2011",
     "texte": "Son successeur reste trente ans : qui est chassé en 2011 ?"
+   },
+   {
+    "type": "avant",
+    "id": "officiers-libres-1952",
+    "texte": "Comment ce président avait-il commencé sa carrière politique, en 1952 ?"
+   },
+   {
+    "type": "avant",
+    "id": "assouan-1970",
+    "texte": "Quel allié l’Égypte avait-elle avant lui ?"
    }
   ],
   "sources": [
@@ -18882,6 +20219,78 @@
   ]
  },
  {
+  "id": "octobre-1988",
+  "annee": 1988,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que change en Algérie la Constitution adoptée après les émeutes d’octobre 1988 ?",
+  "choix": [
+   "Elle ouvre la voie à plusieurs partis politiques",
+   "Elle rétablit la monarchie",
+   "Elle rattache le pays à la France",
+   "Elle donne le pouvoir à l’armée"
+  ],
+  "contexte": "Chômage, inflation et corruption avaient poussé les jeunes dans la rue. L’armée tire : on compte environ 500 morts. Le président Chadli promet alors des réformes. La liberté d’expression et d’association est reconnue en 1989, et des islamistes en profitent pour s’organiser.",
+  "carte": {
+   "pays": [
+    "DZA"
+   ],
+   "lieux": [
+    [
+     3.06,
+     36.75,
+     "Alger"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "petrole-algerie-1971",
+    "texte": "D’où venait l’argent de l’État algérien ?"
+   },
+   {
+    "type": "apres",
+    "id": "algerie-1992",
+    "texte": "Que se passe-t-il quand les islamistes gagnent le premier tour des élections ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "mur-de-berlin",
+    "texte": "En Europe, quand tombe le symbole d’un autre régime à bout de souffle ?"
+   },
+   {
+    "type": "avant",
+    "id": "boumediene-1965",
+    "texte": "D’où venait le régime visé par ces émeutes ?"
+   },
+   {
+    "type": "apres",
+    "id": "hirak-2019",
+    "texte": "Trente ans plus tard, que réclame la rue algérienne ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Émeutes en Algérie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/914",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Événements d'octobre 1988 en Algérie",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89v%C3%A9nements_d'octobre_1988_en_Alg%C3%A9rie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mur-de-berlin",
   "annee": 1989,
   "periode": "1969-1991",
@@ -18944,6 +20353,11 @@
     "type": "ailleurs",
     "id": "yemen-1990",
     "texte": "Quel pays arabe se réunifie lui aussi, six mois plus tard ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "octobre-1988",
+    "texte": "En Algérie, que change au même moment une nouvelle Constitution ?"
    }
   ],
   "sources": [
@@ -19216,6 +20630,11 @@
     "type": "ailleurs",
     "id": "mur-de-berlin",
     "texte": "En Europe, quel événement annonçait la fin de cette division ?"
+   },
+   {
+    "type": "avant",
+    "id": "rau-1958",
+    "texte": "Quelle union entre deux pays arabes avait échoué en 1961 ?"
    }
   ],
   "sources": [
@@ -19595,6 +21014,7 @@
   "theme": "conflits",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "Que décident les autorités algériennes après la victoire des islamistes au premier tour des législatives de décembre 1991 ?",
   "choix": [
    "D’annuler le second tour",
@@ -19625,6 +21045,16 @@
     "type": "apres",
     "id": "hirak-2019",
     "texte": "Que refuse à son tour la foule algérienne, en 2019 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "egypte-2013",
+    "texte": "En Égypte, que devient un président islamiste élu, vingt ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "octobre-1988",
+    "texte": "Quelle ouverture avait rendu ces élections possibles ?"
    }
   ],
   "sources": [
@@ -20099,6 +21529,7 @@
   "theme": "diplomatie",
   "zone": "mena",
   "niveau": 2,
+  "repere": true,
   "question": "Avec les accords d’Oslo de 1993, quelle organisation Israël reconnaît-il comme représentante des Palestiniens ?",
   "choix": [
    "L’OLP",
@@ -22188,12 +23619,86 @@
   ]
  },
  {
+  "id": "akp-2002",
+  "annee": 2002,
+  "periode": "1992-2008",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel homme politique fait gagner son parti, l’AKP, aux élections turques de novembre 2002 ?",
+  "choix": [
+   "Recep Tayyip Erdogan",
+   "Kenan Evren",
+   "Bülent Ecevit",
+   "Orhan Pamuk"
+  ],
+  "contexte": "Ce parti conservateur, fondé en 2001, prend la suite d’un parti islamiste dissous, mais refuse cette étiquette. Une grave crise économique avait discrédité les partis en place. Avec 34 % des voix, il obtient 363 sièges sur 550. Son chef devient Premier ministre en 2003, puis président en 2014.",
+  "carte": {
+   "pays": [
+    "TUR"
+   ],
+   "lieux": [
+    [
+     32.86,
+     39.93,
+     "Ankara"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "turquie-1980",
+    "texte": "Quel coup de force avait marqué la génération précédente ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-ue-2005",
+    "texte": "Quelle négociation ce gouvernement ouvre-t-il avec l’Europe ?"
+   },
+   {
+    "type": "apres",
+    "id": "turquie-2016",
+    "texte": "Quelle menace ce dirigeant affronte-t-il en 2016 ?"
+   },
+   {
+    "type": "avant",
+    "id": "republique-turque-1923",
+    "texte": "De quel régime, vieux de quatre-vingts ans, ce parti hérite-t-il ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Élection en Turquie d'un gouvernement majoritaire du Parti pour la justice et le développement",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1826",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Échec d'une tentative de coup d'État en Turquie",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1383",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Coup d'État de 1980 en Turquie",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1980_en_Turquie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "irak-2003",
   "annee": 2003,
   "periode": "1992-2008",
   "theme": "conflits",
   "zone": "mena",
   "niveau": 1,
+  "repere": true,
   "question": "Quel argument les États-Unis mettent-ils en avant pour envahir l’Irak en mars 2003 ?",
   "choix": [
    "La présence supposée d’armes de destruction massive",
@@ -23064,6 +24569,16 @@
     "type": "avant",
     "id": "turcs-allemagne-1961",
     "texte": "Des liens plus anciens ? L’accord allemand de 1961"
+   },
+   {
+    "type": "avant",
+    "id": "republique-turque-1923",
+    "texte": "D’où vient l’État qui demande à entrer dans l’Union ?"
+   },
+   {
+    "type": "avant",
+    "id": "akp-2002",
+    "texte": "Qui dirige alors la Turquie, et depuis quand ?"
    }
   ],
   "sources": [
@@ -23705,6 +25220,7 @@
   "theme": "regimes",
   "zone": "mena",
   "niveau": 1,
+  "repere": true,
   "question": "Quel pays voit son président, Ben Ali, prendre la fuite le 14 janvier 2011 ?",
   "choix": [
    "La Tunisie",
@@ -23833,6 +25349,7 @@
   "theme": "conflits",
   "zone": "mena",
   "niveau": 1,
+  "repere": true,
   "question": "Quel président syrien réprime les manifestations de 2011, qui tournent à la guerre civile ?",
   "choix": [
    "Bachar el-Assad",
@@ -23914,6 +25431,7 @@
   "theme": "regimes",
   "zone": "mena",
   "niveau": 1,
+  "repere": true,
   "question": "Quel président égyptien, au pouvoir depuis 1981, démissionne en février 2011 sous la pression de la rue ?",
   "choix": [
    "Hosni Moubarak",
@@ -23949,6 +25467,16 @@
     "type": "avant",
     "id": "sadate-1981",
     "texte": "Comment était mort le président précédent ?"
+   },
+   {
+    "type": "avant",
+    "id": "officiers-libres-1952",
+    "texte": "Soixante ans plus tôt, qui avait mis fin à la monarchie ?"
+   },
+   {
+    "type": "apres",
+    "id": "egypte-2013",
+    "texte": "Deux ans plus tard, qui l’armée renverse-t-elle à son tour ?"
    }
   ],
   "sources": [
@@ -24471,6 +25999,68 @@
   ]
  },
  {
+  "id": "egypte-2013",
+  "annee": 2013,
+  "periode": "2009-",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel président égyptien l’armée renverse-t-elle le 3 juillet 2013 ?",
+  "choix": [
+   "Mohamed Morsi",
+   "Hosni Moubarak",
+   "Abdel Fattah al-Sissi",
+   "Anouar el-Sadate"
+  ],
+  "contexte": "Issu des Frères musulmans, il était le premier président élu après la révolution de 2011. Des millions d’Égyptiens avaient manifesté pour demander son départ, un an après son élection. L’armée suspend la Constitution et arrête ses partisans.",
+  "debat": "Coup d’État ou révolution populaire ? Les partisans du président y voient le renversement illégal d’un élu. L’armée et une partie des manifestants disent avoir répondu à une demande massive du peuple.",
+  "carte": {
+   "pays": [
+    "EGY"
+   ],
+   "lieux": [
+    [
+     31.24,
+     30.04,
+     "Le Caire, place Tahrir"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "egypte-2011",
+    "texte": "Quelle révolution avait permis les premières élections libres ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "algerie-1992",
+    "texte": "En Algérie, comment l’armée avait-elle déjà réagi à une victoire islamiste ?"
+   },
+   {
+    "type": "avant",
+    "id": "officiers-libres-1952",
+    "texte": "Soixante ans plus tôt, quel coup de force avait ouvert la voie à la République ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Renversement du président Mohamed Morsi en Égypte",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1195",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Coup d'État de 2013 en Égypte",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_2013_en_%C3%89gypte",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "crimee-2014",
   "annee": 2014,
   "periode": "2009-",
@@ -24597,6 +26187,11 @@
     "type": "apres",
     "id": "bataclan-2015",
     "texte": "Où ce groupe frappe-t-il en Europe ? Les attentats du 13 novembre"
+   },
+   {
+    "type": "avant",
+    "id": "califat-1924",
+    "texte": "Depuis quand ce titre avait-il disparu ?"
    }
   ],
   "sources": [
@@ -25456,6 +27051,21 @@
     "type": "avant",
     "id": "turquie-alphabet",
     "texte": "Quel héritage de Mustafa Kemal divise encore la Turquie ?"
+   },
+   {
+    "type": "avant",
+    "id": "turquie-1960",
+    "texte": "Un demi-siècle plus tôt, quel sort l’armée avait-elle réservé à un Premier ministre ?"
+   },
+   {
+    "type": "avant",
+    "id": "turquie-1980",
+    "texte": "Quel coup de force précédent avait réussi en Turquie ?"
+   },
+   {
+    "type": "avant",
+    "id": "akp-2002",
+    "texte": "Comment le président visé était-il arrivé au pouvoir ?"
    }
   ],
   "sources": [
@@ -25747,6 +27357,11 @@
     "type": "avant",
     "id": "algerie-1992",
     "texte": "Quelle décision avait mené aux années noires ?"
+   },
+   {
+    "type": "avant",
+    "id": "octobre-1988",
+    "texte": "Quelle révolte avait déjà fait plier le pouvoir ?"
    }
   ],
   "sources": [
@@ -26562,6 +28177,11 @@
     "type": "avant",
     "id": "iran-1979",
     "texte": "D’où vient ce régime contesté ?"
+   },
+   {
+    "type": "avant",
+    "id": "pahlavi-1925",
+    "texte": "Dans les années 1930, quelle règle opposée un chah avait-il imposée aux femmes ?"
    }
   ],
   "sources": [
@@ -26778,6 +28398,7 @@
   "theme": "conflits",
   "zone": "mena",
   "niveau": 1,
+  "repere": true,
   "question": "Quelle organisation mène l’attaque du 7 octobre 2023 contre Israël ?",
   "choix": [
    "Le Hamas",
