@@ -39,12 +39,15 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Faits qui peuvent changer (nombre de membres, zone euro…) : écrire la date dans le texte.
 
 ## Questions liées (`liens`)
-- Trois types : `avant` (origines, précédents), `comprendre` (causes, responsabilités, comparaison), `apres` (conséquences, jusqu'à aujourd'hui). Le type se lit par rapport à la question de départ.
-- `texte` : la question que se pose le joueur, compréhensible seule, sans donner la réponse de la question visée. Règle d'Apolline (27/12/2026) : la réponse ne doit pas non plus se deviner par le sens. « Quand la Chine est-elle devenue communiste ? » donnait la réponse à « Que proclame Mao le 1er octobre 1949 ? » ; on écrit « Que s’est-il passé à Pékin le 1er octobre 1949 ? ». Relire chaque texte à côté des 4 choix de la question visée : si l'un d'eux ressort, nommer seulement l'événement, le lieu ou la date. Le validateur ne repère que les mots communs.
-- Les trois premiers liens sont visibles d'emblée : y mettre si possible un lien de chaque type. Les suivants sont repliés.
+- Trois types, un seul par lien (choix d'Apolline, 27/12/2026) : `avant` (en amont : origines, précédents), `apres` (en aval : conséquences, jusqu'à aujourd'hui), `ailleurs` (« Ailleurs dans le monde » : même phénomène dans un autre pays, seulement si le parallèle éclaire). Le type se lit par rapport à la question de départ.
+- Même sujet : une simple ressemblance de thème ne suffit pas. Contre-exemple signalé par Apolline : des excuses aux Aborigènes d'Australie vers les harkis d'Algérie.
+- `texte` : écrit pour ce lien précis, dans chaque sens. Il montre en quoi la question visée éclaire la question affichée (« Avant ces excuses, qu'avait reconnu la justice australienne ? »). Il peut donc dire « cette guerre » ou « dix ans plus tard ».
+- `texte` ne donne pas la réponse de la question visée, même par le sens. Contre-exemple : « Quand la Chine est-elle devenue communiste ? » pour « Que proclame Mao le 1er octobre 1949 ? ». Le relire à côté des 4 choix de la question visée. Le validateur ne repère que les mots communs.
+- Un lien va dans les deux sens, avec deux textes différents.
+- Les trois premiers liens sont visibles d'emblée (dans chaque type, le plus proche dans le temps passe devant) : y mettre si possible un lien de chaque type. Les suivants sont repliés.
 - Ne relier que des sujets qui s'éclairent vraiment. Si aucune question ne convient, en écrire une.
 - Penser aux liens entre zones (colonisation, guerres, migrations), pas seulement à l'intérieur d'une zone.
-- Modèle à suivre : `partition-indes` et ses 8 pistes.
+- Modèle à suivre : `partition-indes` et `pardon-2008`.
 
 ## Mini carte (`carte.js`, `carte.json`)
 - Champ `carte` : `pays` (codes ISO à 3 lettres, colorés) et `lieux` (`[longitude, latitude, nom]`, un point). `texte` remplace la légende si besoin. Pas de carte pour un sujet sans lieu (génome, vaccins à ARN).

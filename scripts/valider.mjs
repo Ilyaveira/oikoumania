@@ -43,7 +43,7 @@ for(const q of Q)if('liens'in q){
   for(const l of q.liens){
     if(!ids.has(l.id))e(`lien vers une question absente (${l.id})`);
     if(l.id===q.id)e('lien vers elle-même');
-    if(!['avant','comprendre','apres'].includes(l.type))e(`type de lien inconnu (${l.type})`);
+    if(!['avant','apres','ailleurs'].includes(l.type))e(`type de lien inconnu (${l.type})`);
     if(!texte(l.texte))e('lien sans texte');
     // Le texte du lien ne doit pas donner la réponse de la question visée : ni en entier, ni par la plupart
     // des mots que la réponse ajoute à l'énoncé. Une réponse donnée par le sens reste à repérer à la relecture.

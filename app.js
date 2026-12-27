@@ -1,5 +1,5 @@
 'use strict';
-const APP_V='0.6.1';
+const APP_V='0.7.0';
 const DEBUT=1901,FIN=Math.max(2026,new Date().getFullYear());
 const CLE='oikoumania:v1';
 const AXES=[['periodes','periode','Périodes','toutes'],['themes','theme','Thèmes','tous'],['zones','zone','Zones du monde','toutes'],['niveaux','niveau','Niveaux','tous']];
@@ -107,7 +107,7 @@ function avancer(){
     reste=partie.pool.length>1?partie.pool.filter(q=>q!==partie.q):partie.pool;
   }
   partie.q=tirer(reste);
-  partie.fil={faites:new Set(),pistes:[]};
+  partie.fil={faites:new Set()};
   partie.posees.add(partie.q.id);
   poser();
 }
@@ -121,11 +121,10 @@ function suivrePiste(id,fil){
   partie.posees.add(id);
   poser();
 }
-const TYPES={avant:'Avant',comprendre:'Comprendre',apres:'Après'};
+const TYPES={avant:'Avant',apres:'Après',ailleurs:'Ailleurs dans le monde'};
 // Questions liées : les trois premières, puis les autres à la demande.
-function sectionPistes(propres,autres,suivre){
-  const ligne=(l,type)=>h('button',{type:'button',class:'piste',onclick:()=>suivre(l.id)},type&&h('small',{},TYPES[l.type]),h('span',{},l.texte));
-  const lignes=[...propres.map(l=>ligne(l,true)),...autres.map(l=>ligne(l,false))];
+function sectionPistes(liens,suivre){
+  const lignes=liens.map(l=>h('button',{type:'button',class:'piste',onclick:()=>suivre(l.id)},h('small',{},TYPES[l.type]),h('span',{},l.texte)));
   if(!lignes.length)return null;
   const liste=h('div',{class:'pistes'},lignes.slice(0,3));
   if(lignes.length>3){
@@ -136,11 +135,8 @@ function sectionPistes(propres,autres,suivre){
 }
 function blocPistes(q,fil){
   fil.faites.add(q.id);
-  const propres=(q.liens||[]).filter(l=>!fil.faites.has(l.id));
-  // Les pistes laissées de côté depuis le début du sujet restent proposées.
-  const autres=fil.pistes.filter(l=>!fil.faites.has(l.id)&&!propres.some(p=>p.id===l.id));
-  fil.pistes=[...propres,...autres];
-  return sectionPistes(propres,autres,id=>suivrePiste(id,fil));
+  // Un intitulé parle de la question affichée : les pistes d'une question précédente ne sont donc pas reprises ici.
+  return sectionPistes((q.liens||[]).filter(l=>!fil.faites.has(l.id)),id=>suivrePiste(id,fil));
 }
 // `rang` : position de la question affichée dans la partie (partie.res.length pour une question sans réponse).
 function barre(rang,etiquette){
