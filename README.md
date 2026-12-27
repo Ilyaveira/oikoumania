@@ -1,0 +1,26 @@
+# Oikoumania
+
+Quiz solo d'histoire et de géopolitique : XXᵉ et XXIᵉ siècles, monde entier.
+
+Le nom vient de l'*oikoumenê*, le « monde habité » des Grecs, et de *mania*.
+
+- Parties de 10 questions à 4 choix, sans chrono
+- Après chaque réponse, un « Pour aller plus loin » donne le contexte, ses sources en lien et, si besoin, ce qui fait débat
+- Filtres par période, thème, zone du monde et niveau
+- Les questions ratées reviennent en priorité
+- Application web installable, jouable hors ligne, sans compte ni publicité ; la progression reste sur l'appareil
+
+## Développement
+
+Aucune compilation ni dépendance. Pour essayer en local : `python3 -m http.server`, puis ouvrir http://localhost:8000.
+
+Vérifier les questions avant chaque commit : `node scripts/valider.mjs`.
+
+À chaque version, incrémenter `V` dans `sw.js` et `APP_V` dans `app.js`.
+
+## Mise en ligne
+
+GitHub Pages, branche `main`, dossier racine : https://ilyaveira.github.io/oikoumania/
+
+Règles de contenu et décisions : [SPEC.md](SPEC.md).
+Police : Bricolage Grotesque, licence SIL OFL (`polices/LICENCE-OFL.txt`).

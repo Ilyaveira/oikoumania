@@ -1,0 +1,1294 @@
+[
+ {
+  "id": "australie-vote-1902",
+  "annee": 1902,
+  "periode": "1901-1918",
+  "theme": "droits",
+  "zone": "oceanie",
+  "niveau": 3,
+  "question": "En 1902, une loi australienne ouvre aux femmes le vote aux élections fédérales. Quel groupe en exclut-elle largement ?",
+  "choix": [
+   "Les Aborigènes",
+   "Les femmes mariées",
+   "Les catholiques d’origine irlandaise",
+   "Les habitants des campagnes"
+  ],
+  "contexte": "La loi donne aussi aux Australiennes le droit de se présenter au Parlement fédéral. Mais elle écarte les personnes originaires d’Australie, d’Asie, d’Afrique et des îles du Pacifique, sauf les Maoris de Nouvelle-Zélande et quelques électeurs déjà inscrits dans un État. Cette exclusion s’inscrit dans la politique dite de l’« Australie blanche ».",
+  "sources": [
+   {
+    "titre": "Commonwealth Franchise Act 1902",
+    "editeur": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Commonwealth_Franchise_Act_1902",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "panama-independance",
+  "annee": 1903,
+  "periode": "1901-1918",
+  "theme": "independances",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "question": "Avant de proclamer son indépendance en 1903, de quel pays Panama était-il une province ?",
+  "choix": [
+   "La Colombie",
+   "Le Costa Rica",
+   "Le Venezuela",
+   "Le Mexique"
+  ],
+  "contexte": "Le Congrès colombien venait de rejeter les conditions financières proposées par Washington pour creuser un canal. Les États-Unis envoient alors des navires de guerre en soutien aux indépendantistes, et Panama proclame son indépendance le 3 novembre 1903. Un traité signé la même année leur accorde une bande de terre d’environ 16 km de large. Le canal est achevé en 1914.",
+  "sources": [
+   {
+    "titre": "Building the Panama Canal, 1903–1914",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1899-1913/panama-canal",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "herero-namas-1904",
+  "annee": 1904,
+  "periode": "1901-1918",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Quelle puissance coloniale est responsable du génocide des Héréros et des Namas, commencé en 1904 dans l’actuelle Namibie ?",
+  "choix": [
+   "L’Allemagne",
+   "La Belgique",
+   "Le Royaume-Uni",
+   "Le Portugal"
+  ],
+  "contexte": "Le territoire s’appelle alors le Sud-Ouest africain allemand. Après un soulèvement, le général Lothar von Trotha fait encercler les Héréros, les repousse vers le désert et signe un ordre d’extermination. Ces massacres sont souvent considérés comme le premier génocide du XXᵉ siècle.",
+  "debat": "L’Allemagne a reconnu le génocide en 2015. L’accord conclu en 2021 avec la Namibie prévoit 1,1 milliard d’euros d’aide au développement, mais Berlin rejette toute responsabilité juridique. La plupart des organisations concernées ont dénoncé cet accord.",
+  "sources": [
+   {
+    "titre": "Génocide des Héréros et des Namas",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/G%C3%A9nocide_des_H%C3%A9r%C3%A9ros_et_des_Namas",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Herero and Nama genocide",
+    "editeur": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "guerre-russo-japonaise",
+  "annee": 1905,
+  "periode": "1901-1918",
+  "theme": "conflits",
+  "zone": "asie-est",
+  "niveau": 2,
+  "question": "Quelle puissance européenne le Japon affronte-t-il, avec succès, en 1904-1905 ?",
+  "choix": [
+   "La Russie",
+   "L’Allemagne",
+   "Le Royaume-Uni",
+   "La France"
+  ],
+  "contexte": "Les deux empires se disputent la Mandchourie et la Corée. Le traité de Portsmouth, négocié aux États-Unis avec l’aide du président Theodore Roosevelt, confirme en 1905 la présence japonaise en Corée et dans le sud de la Mandchourie. Il donne aussi au Japon la moitié sud de l’île de Sakhaline.",
+  "sources": [
+   {
+    "titre": "The Treaty of Portsmouth and the Russo-Japanese War",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "mexique-diaz",
+  "annee": 1911,
+  "periode": "1901-1918",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "La révolution mexicaine éclate en 1910. Quel dirigeant, au pouvoir depuis une trentaine d’années, contraint-elle à l’exil ?",
+  "choix": [
+   "Porfirio Díaz",
+   "Francisco Madero",
+   "Emiliano Zapata",
+   "Benito Juárez"
+  ],
+  "contexte": "En 1910, Díaz veut se représenter et fait emprisonner son adversaire, Francisco Madero. Les autorités annoncent ensuite une victoire écrasante de Díaz. Madero s’enfuit aux États-Unis et la révolution commence. Díaz part en exil en 1911 et meurt à Paris en 1915.",
+  "sources": [
+   {
+    "titre": "Porfirio Díaz",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Porfirio_D%C3%ADaz",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "chine-republique",
+  "annee": 1912,
+  "periode": "1901-1918",
+  "theme": "regimes",
+  "zone": "asie-est",
+  "niveau": 2,
+  "question": "Qui est élu premier président provisoire de la République de Chine, à la chute de l’empire ?",
+  "choix": [
+   "Sun Yat-sen",
+   "Yuan Shikai",
+   "Tchang Kaï-chek",
+   "Mao Zedong"
+  ],
+  "contexte": "La révolte partie de Wuchang à l’automne 1911 emporte la dynastie Qing, et l’empereur abdique en février 1912. Sun Yat-sen avait promis la présidence au général Yuan Shikai s’il acceptait la république : il lui laisse donc rapidement la place.",
+  "sources": [
+   {
+    "titre": "The Chinese Revolution of 1911",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1899-1913/chinese-rev",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "sarajevo-1914",
+  "annee": 1914,
+  "periode": "1901-1918",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Dans quelle ville l’archiduc François-Ferdinand est-il assassiné le 28 juin 1914 ?",
+  "choix": [
+   "Sarajevo",
+   "Belgrade",
+   "Vienne",
+   "Budapest"
+  ],
+  "contexte": "L’héritier de l’Empire austro-hongrois et son épouse sont tués par Gavrilo Princip, membre du groupe Jeune Bosnie. L’Autriche-Hongrie avait annexé la Bosnie-Herzégovine en 1908, malgré les protestations de la Serbie et de la Russie. L’attentat est considéré comme l’élément déclencheur de la Première Guerre mondiale.",
+  "sources": [
+   {
+    "titre": "Attentat de Sarajevo",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Attentat_de_Sarajevo",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "sdn-etats-unis",
+  "annee": 1920,
+  "periode": "1919-1938",
+  "theme": "diplomatie",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "question": "Quel pays n’a jamais rejoint la Société des Nations, alors que son président l’avait proposée ?",
+  "choix": [
+   "Les États-Unis",
+   "Le Royaume-Uni",
+   "La France",
+   "L’Italie"
+  ],
+  "contexte": "Le président Woodrow Wilson présente l’idée en janvier 1918, dans ses « Quatorze points ». Au Sénat, ses adversaires, menés par Henry Cabot Lodge, craignent que l’organisation limite la liberté d’action du pays. Le traité est rejeté en mars 1920, et la SDN fonctionne sans les États-Unis.",
+  "sources": [
+   {
+    "titre": "The League of Nations, 1920",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1914-1920/league",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "turquie-alphabet",
+  "annee": 1928,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel changement la Turquie de Mustafa Kemal décide-t-elle en 1928 ?",
+  "choix": [
+   "L’alphabet latin remplace l’alphabet arabe",
+   "La capitale revient à Istanbul",
+   "Le califat est rétabli",
+   "Le français devient langue officielle"
+  ],
+  "contexte": "La république est proclamée le 29 octobre 1923, avec Mustafa Kemal comme premier président. Son régime, autoritaire et à parti unique, multiplie les réformes : abolition du califat, nouveau code civil, vote des femmes aux élections municipales (1930) puis nationales (1934).",
+  "sources": [
+   {
+    "titre": "Mustafa Kemal Atatürk",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "krach-1929",
+  "annee": 1929,
+  "periode": "1919-1938",
+  "theme": "economie",
+  "zone": "amerique-nord",
+  "niveau": 1,
+  "question": "En quelle année a lieu le krach boursier qui précède la Grande Dépression ?",
+  "choix": [
+   "1929",
+   "1919",
+   "1923",
+   "1936"
+  ],
+  "contexte": "Le 28 octobre 1929, le « lundi noir », l’indice Dow Jones perd près de 13 %, puis encore près de 12 % le lendemain. À la mi-novembre, il a perdu presque la moitié de sa valeur.",
+  "sources": [
+   {
+    "titre": "Stock Market Crash of 1929",
+    "editeur": "Federal Reserve History (en anglais)",
+    "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "marche-du-sel",
+  "annee": 1930,
+  "periode": "1919-1938",
+  "theme": "independances",
+  "zone": "asie-sud",
+  "niveau": 1,
+  "question": "En 1930, Gandhi marche 24 jours jusqu’à la mer pour défier une taxe britannique. Sur quel produit porte-t-elle ?",
+  "choix": [
+   "Le sel",
+   "Le thé",
+   "Le coton",
+   "Le riz"
+  ],
+  "contexte": "Parti avec 78 compagnons, Gandhi parcourt 387 km et viole la loi le 6 avril 1930 en produisant son propre sel sur la plage de Dandi. Plus de 60 000 Indiens sont emprisonnés pendant le mouvement. Les Britanniques ne font pas de concession majeure, mais la cause indépendantiste gagne une audience internationale.",
+  "sources": [
+   {
+    "titre": "Marche du sel",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Marche_du_sel",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "statut-westminster",
+  "annee": 1931,
+  "periode": "1919-1938",
+  "theme": "independances",
+  "zone": "monde",
+  "niveau": 3,
+  "question": "Que reconnaît le Statut de Westminster, adopté à Londres en 1931 ?",
+  "choix": [
+   "La souveraineté des dominions, comme le Canada",
+   "L’indépendance de l’Inde",
+   "La fin des colonies britanniques d’Afrique",
+   "L’autonomie de l’Écosse"
+  ],
+  "contexte": "La loi concerne l’Australie, le Canada, l’Irlande, la Nouvelle-Zélande, Terre-Neuve et l’Afrique du Sud. Londres ne peut plus légiférer pour eux sans leur accord. Tous ne se pressent pas : la Nouvelle-Zélande ne ratifie le texte qu’en 1947.",
+  "sources": [
+   {
+    "titre": "Statut de Westminster de 1931",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Statut_de_Westminster_de_1931",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "ethiopie-1935",
+  "annee": 1935,
+  "periode": "1919-1938",
+  "theme": "conflits",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Quel pays envahit l’Éthiopie en octobre 1935 ?",
+  "choix": [
+   "L’Italie",
+   "Le Royaume-Uni",
+   "La France",
+   "L’Allemagne"
+  ],
+  "contexte": "L’Italie de Mussolini avait déjà un précédent : sa défaite à Adoua, en 1896. En 1935-1936, elle emploie massivement des armes chimiques, pourtant interdites. Les deux pays étaient membres de la Société des Nations, dont l’impuissance ruine le crédit.",
+  "sources": [
+   {
+    "titre": "Seconde guerre italo-éthiopienne",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Seconde_guerre_italo-%C3%A9thiopienne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "decret-9066",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "question": "Aux États-Unis, quelle population est internée dans des camps à la suite du décret 9066 de 1942 ?",
+  "choix": [
+   "Les personnes d’origine japonaise",
+   "Les personnes d’origine allemande",
+   "Les membres du Parti communiste",
+   "Les travailleurs mexicains"
+  ],
+  "contexte": "Le président Roosevelt signe ce décret dix semaines après l’attaque de Pearl Harbor. Environ 122 000 hommes, femmes et enfants sont déplacés de la côte Ouest vers des camps gardés. Près de 70 000 sont citoyens américains, et aucune charge n’est retenue contre eux.",
+  "sources": [
+   {
+    "titre": "Executive Order 9066: Resulting in Japanese-American Incarceration (1942)",
+    "editeur": "Archives nationales des États-Unis (en anglais)",
+    "url": "https://www.archives.gov/milestone-documents/executive-order-9066",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "guadalcanal",
+  "annee": 1942,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "oceanie",
+  "niveau": 3,
+  "question": "Dans quel archipel se trouve Guadalcanal, où les Alliés débarquent en août 1942 ?",
+  "choix": [
+   "Les îles Salomon",
+   "Les Philippines",
+   "Les îles Mariannes",
+   "Hawaï"
+  ],
+  "contexte": "C’est la première offensive majeure des Alliés contre le Japon. Ils veulent protéger les routes maritimes entre les États-Unis, l’Australie et la Nouvelle-Zélande. Après six mois de combats autour d’un aérodrome, les Japonais évacuent leurs dernières forces en février 1943.",
+  "sources": [
+   {
+    "titre": "Bataille de Guadalcanal",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Guadalcanal",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "stalingrad",
+  "annee": 1943,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Quelle bataille se termine le 2 février 1943 par la reddition des forces allemandes encerclées ?",
+  "choix": [
+   "Stalingrad",
+   "Koursk",
+   "Moscou",
+   "Leningrad"
+  ],
+  "contexte": "Commencée en juillet 1942, la bataille passe par des mois de combats de rue avant qu’une contre-offensive soviétique encercle les assaillants en novembre. Morts, blessés et prisonniers confondus, le total des pertes approche les 2 millions de personnes.",
+  "sources": [
+   {
+    "titre": "Bataille de Stalingrad",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Stalingrad",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "World War II in Europe",
+    "editeur": "United States Holocaust Memorial Museum (en anglais)",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-europe",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "famine-bengale",
+  "annee": 1943,
+  "periode": "1939-1945",
+  "theme": "economie",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "Quelle région de l’Inde britannique est frappée en 1943 par une famine qui fait entre deux et quatre millions de morts ?",
+  "choix": [
+   "Le Bengale",
+   "Le Pendjab",
+   "Le Cachemire",
+   "Le Gujarat"
+  ],
+  "contexte": "La guerre fait flamber les prix alors que les salaires des plus pauvres ne suivent pas. L’occupation de la Birmanie par le Japon coupe en outre la région d’une partie de ses importations de riz.",
+  "debat": "Les causes restent discutées. Pour l’économiste Amartya Sen, il n’y avait pas de pénurie globale de riz : des millions de gens étaient devenus trop pauvres pour en acheter. L’autrice Madhusree Mukerjee critique cette thèse et met en cause Winston Churchill et son gouvernement.",
+  "sources": [
+   {
+    "titre": "Famine du Bengale de 1943",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Famine_du_Bengale_de_1943",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "bretton-woods",
+  "annee": 1944,
+  "periode": "1939-1945",
+  "theme": "economie",
+  "zone": "monde",
+  "niveau": 2,
+  "question": "Quelles institutions la conférence de Bretton Woods décide-t-elle de créer en 1944 ?",
+  "choix": [
+   "Le FMI et la future Banque mondiale",
+   "L’OMC et l’OCDE",
+   "L’ONU et l’Unesco",
+   "L’Opep et le G7"
+  ],
+  "contexte": "Les délégués de 44 pays veulent reconstruire un ordre monétaire stable. Deux projets s’affrontent, celui du Britannique John Maynard Keynes et celui de l’Américain Harry Dexter White. Le système repose sur la convertibilité du dollar en or, à laquelle Richard Nixon met fin en 1971.",
+  "sources": [
+   {
+    "titre": "Creation of the Bretton Woods System",
+    "editeur": "Federal Reserve History (en anglais)",
+    "url": "https://www.federalreservehistory.org/essays/bretton-woods-created",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "charte-onu",
+  "annee": 1945,
+  "periode": "1939-1945",
+  "theme": "diplomatie",
+  "zone": "monde",
+  "niveau": 2,
+  "question": "Dans quelle ville se tient, d’avril à juin 1945, la conférence qui met au point la Charte des Nations unies ?",
+  "choix": [
+   "San Francisco",
+   "New York",
+   "Genève",
+   "Yalta"
+  ],
+  "contexte": "Les représentants de 50 pays y achèvent un texte préparé à Dumbarton Oaks en 1944. Le droit de veto des membres permanents du Conseil de sécurité avait été réglé à Yalta. L’ONU naît officiellement le 24 octobre 1945, une fois la Charte ratifiée par 29 pays.",
+  "sources": [
+   {
+    "titre": "The Formation of the United Nations, 1945",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1937-1945/un",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "hiroshima",
+  "annee": 1945,
+  "periode": "1939-1945",
+  "theme": "conflits",
+  "zone": "asie-est",
+  "niveau": 1,
+  "question": "Sur quelle ville la première bombe atomique utilisée dans une guerre est-elle larguée, le 6 août 1945 ?",
+  "choix": [
+   "Hiroshima",
+   "Nagasaki",
+   "Tokyo",
+   "Kyoto"
+  ],
+  "contexte": "Une seconde bombe frappe Nagasaki le 9 août. Les estimations vont de 103 000 à 220 000 morts pour les deux villes, sans compter les effets à long terme. Ces deux bombardements restent la seule utilisation de l’arme nucléaire dans un conflit.",
+  "debat": "La nécessité et les buts de ces bombardements font débat : obtenir la capitulation du Japon, mais aussi montrer la puissance américaine à l’URSS. L’entrée en guerre soviétique contre le Japon, le 8 août, a également pesé dans la capitulation.",
+  "sources": [
+   {
+    "titre": "Bombardements atomiques d’Hiroshima et de Nagasaki",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bombardements_atomiques_d%27Hiroshima_et_de_Nagasaki",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "The Atomic Bombing of Hiroshima",
+    "editeur": "atomicarchive.com (en anglais)",
+    "url": "https://www.atomicarchive.com/history/atomic-bombing/hiroshima/index.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "partition-indes",
+  "annee": 1947,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "asie-sud",
+  "niveau": 1,
+  "question": "En 1947, l’Empire britannique des Indes est partagé en deux États : l’Inde et…",
+  "choix": [
+   "Le Pakistan",
+   "Le Bangladesh",
+   "La Birmanie",
+   "L’Afghanistan"
+  ],
+  "contexte": "Le partage suit la répartition des religions. La frontière est tracée en quelques semaines par un avocat londonien, Cyril Radcliffe, qui coupe en deux le Pendjab et le Bengale. Environ 12,5 millions de personnes changent de pays, et les violences font de quelques centaines de milliers à un million de morts.",
+  "sources": [
+   {
+    "titre": "Partition des Indes",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Partition_des_Indes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "bandung",
+  "annee": 1955,
+  "periode": "1946-1968",
+  "theme": "diplomatie",
+  "zone": "asie-est",
+  "niveau": 2,
+  "question": "Dans quel pays se tient la conférence de Bandung, qui réunit 29 gouvernements d’Asie et d’Afrique en 1955 ?",
+  "choix": [
+   "L’Indonésie",
+   "L’Inde",
+   "L’Égypte",
+   "La Chine"
+  ],
+  "contexte": "Les participants, pour la plupart sortis depuis peu de la domination coloniale, défendent l’autodétermination, la souveraineté et la non-ingérence. La conférence pose les bases du mouvement des non-alignés, qui refuse de choisir un camp dans la guerre froide.",
+  "sources": [
+   {
+    "titre": "Bandung Conference (Asian-African Conference), 1955",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1953-1960/bandung-conf",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "suez-nasser",
+  "annee": 1956,
+  "periode": "1946-1968",
+  "theme": "economie",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel dirigeant nationalise la Compagnie du canal de Suez en juillet 1956 ?",
+  "choix": [
+   "Gamal Abdel Nasser",
+   "Anouar el-Sadate",
+   "Le roi Farouk",
+   "Hosni Moubarak"
+  ],
+  "contexte": "La compagnie était franco-britannique. Après une entente secrète, Israël attaque le Sinaï le 29 octobre, puis Londres et Paris débarquent des troupes sous prétexte de protéger le canal. La pression des États-Unis les oblige à accepter un cessez-le-feu de l’ONU le 6 novembre.",
+  "sources": [
+   {
+    "titre": "The Suez Crisis, 1956",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1953-1960/suez",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "ghana-1957",
+  "annee": 1957,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Quel nom prend la Côte-de-l’Or en devenant indépendante du Royaume-Uni, en 1957 ?",
+  "choix": [
+   "Le Ghana",
+   "La Côte d’Ivoire",
+   "Le Nigeria",
+   "La Sierra Leone"
+  ],
+  "contexte": "Kwame Nkrumah, vainqueur des élections, obtient l’indépendance le 6 mars 1957 et abandonne aussitôt le nom colonial. Il est renversé par un coup d’État militaire en février 1966, pendant un voyage en Chine.",
+  "sources": [
+   {
+    "titre": "Kwame Nkrumah",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Kwame_Nkrumah",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "spoutnik",
+  "annee": 1957,
+  "periode": "1946-1968",
+  "theme": "sciences",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Quel pays met en orbite le premier satellite artificiel, le 4 octobre 1957 ?",
+  "choix": [
+   "L’URSS",
+   "Les États-Unis",
+   "Le Royaume-Uni",
+   "La France"
+  ],
+  "contexte": "Spoutnik 1 pèse 184 livres, soit environ 83 kg. Son lancement est un choc pour les États-Unis, qui augmentent aussitôt leur budget spatial. Leur premier satellite, Explorer, est lancé le 31 janvier 1958.",
+  "sources": [
+   {
+    "titre": "Sputnik, 1957",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1953-1960/sputnik",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "missiles-turquie",
+  "annee": 1962,
+  "periode": "1946-1968",
+  "theme": "conflits",
+  "zone": "amerique-latine",
+  "niveau": 3,
+  "question": "Pendant la crise de Cuba, Washington promet en secret de retirer ses propres missiles d’un pays. Lequel ?",
+  "choix": [
+   "La Turquie",
+   "L’Allemagne de l’Ouest",
+   "Le Japon",
+   "La Corée du Sud"
+  ],
+  "contexte": "Le 14 octobre 1962, un avion espion américain photographie des sites de missiles soviétiques à Cuba. Kennedy impose une « quarantaine » navale. Le 28 octobre, Khrouchtchev annonce le retrait des missiles. L’engagement américain sur la Turquie, donné à l’ambassadeur soviétique, devait rester hors de tout accord public.",
+  "sources": [
+   {
+    "titre": "The Cuban Missile Crisis, October 1962",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "king-nobel",
+  "annee": 1964,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "amerique-nord",
+  "niveau": 1,
+  "question": "Quelle figure de la lutte pour les droits civiques reçoit le prix Nobel de la paix en 1964 ?",
+  "choix": [
+   "Martin Luther King",
+   "Malcolm X",
+   "Rosa Parks",
+   "Jesse Jackson"
+  ],
+  "contexte": "Le comité Nobel récompense son combat non violent pour les droits de la population afro-américaine. Le 2 juillet de la même année, le président Lyndon Johnson signe le Civil Rights Act, qui interdit la discrimination dans les lieux publics et à l’embauche.",
+  "sources": [
+   {
+    "titre": "Martin Luther King Jr. – Facts",
+    "editeur": "NobelPrize.org (en anglais)",
+    "url": "https://www.nobelprize.org/prizes/peace/1964/king/facts/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Civil Rights Act (1964)",
+    "editeur": "Archives nationales des États-Unis (en anglais)",
+    "url": "https://www.archives.gov/milestone-documents/civil-rights-act",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "apollo-11",
+  "annee": 1969,
+  "periode": "1969-1991",
+  "theme": "sciences",
+  "zone": "amerique-nord",
+  "niveau": 1,
+  "question": "Qui est la première personne à marcher sur la Lune, en juillet 1969 ?",
+  "choix": [
+   "Neil Armstrong",
+   "Buzz Aldrin",
+   "Michael Collins",
+   "Youri Gagarine"
+  ],
+  "contexte": "La mission Apollo 11 décolle le 16 juillet 1969 avec Neil Armstrong, Buzz Aldrin et Michael Collins. Elle atteint l’objectif fixé par le président Kennedy le 25 mai 1961 : poser un équipage sur la Lune et le ramener sur Terre.",
+  "sources": [
+   {
+    "titre": "Apollo 11",
+    "editeur": "NASA (en anglais)",
+    "url": "https://www.nasa.gov/mission/apollo-11/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "bangladesh-1971",
+  "annee": 1971,
+  "periode": "1969-1991",
+  "theme": "independances",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "question": "Quel État naît en 1971 de la sécession du Pakistan oriental ?",
+  "choix": [
+   "Le Bangladesh",
+   "Le Népal",
+   "Le Sri Lanka",
+   "La Birmanie"
+  ],
+  "contexte": "Les deux parties du Pakistan étaient séparées par le territoire indien et très différentes par la langue et la culture. Un parti favorable à l’autonomie de l’Est gagne les élections de 1970, mais l’armée l’empêche de gouverner et réprime les protestations. L’Inde soutient les indépendantistes, et le Pakistan est battu en décembre 1971.",
+  "sources": [
+   {
+    "titre": "The South Asia Crisis and the Founding of Bangladesh, 1971",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1969-1976/south-asia",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "chili-allende",
+  "annee": 1973,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "question": "Quel président chilien est renversé par un coup d’État militaire le 11 septembre 1973 ?",
+  "choix": [
+   "Salvador Allende",
+   "Eduardo Frei",
+   "Jorge Alessandri",
+   "Augusto Pinochet"
+  ],
+  "contexte": "Élu en 1970 à la tête d’une coalition de gauche, Allende meurt pendant l’assaut du palais présidentiel ; la thèse du suicide est aujourd’hui largement admise. Le général Pinochet prend le pouvoir et dissout le Congrès. Avant l’élection de 1970, les États-Unis avaient dépensé des fonds secrets pour empêcher la victoire d’Allende.",
+  "sources": [
+   {
+    "titre": "The Allende Years and the Pinochet Coup, 1969–1973",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1969-1976/allende",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "embargo-petrolier",
+  "annee": 1973,
+  "periode": "1969-1991",
+  "theme": "economie",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Quel événement déclenche l’embargo pétrolier de 1973 ?",
+  "choix": [
+   "La guerre israélo-arabe d’octobre 1973",
+   "La révolution iranienne",
+   "La nationalisation du canal de Suez",
+   "La guerre entre l’Iran et l’Irak"
+  ],
+  "contexte": "Les membres arabes de l’Opep visent les États-Unis, qui réapprovisionnent l’armée israélienne, puis d’autres pays comme les Pays-Bas, le Portugal et l’Afrique du Sud. Le prix du baril double, puis quadruple. L’embargo est levé en mars 1974.",
+  "sources": [
+   {
+    "titre": "Oil Embargo, 1973–1974",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1969-1976/oil-embargo",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "iran-1979",
+  "annee": 1979,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 1,
+  "question": "Qui prend la tête de l’Iran après la révolution de 1979 ?",
+  "choix": [
+   "L’ayatollah Khomeini",
+   "L’ayatollah Khamenei",
+   "Mohammad Mossadegh",
+   "Mohammad Reza Pahlavi"
+  ],
+  "contexte": "La révolution réunit des opposants très divers : libéraux, étudiants, marxistes, marchands du bazar et clergé. Ils dénoncent l’autoritarisme du chah, la corruption et l’inflation. La république islamique est approuvée par référendum au printemps 1979.",
+  "sources": [
+   {
+    "titre": "Révolution iranienne",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_iranienne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "rainbow-warrior",
+  "annee": 1985,
+  "periode": "1969-1991",
+  "theme": "diplomatie",
+  "zone": "oceanie",
+  "niveau": 2,
+  "question": "En juillet 1985, les services secrets de quel pays sabotent le Rainbow Warrior, navire de Greenpeace amarré en Nouvelle-Zélande ?",
+  "choix": [
+   "La France",
+   "Les États-Unis",
+   "Le Royaume-Uni",
+   "L’URSS"
+  ],
+  "contexte": "L’opération, menée par la DGSE, coûte la vie au photographe Fernando Pereira. Elle provoque une grave crise avec la Nouvelle-Zélande, dont la souveraineté a été violée. Selon le directeur de la DGSE de l’époque, Pierre Lacoste, le président Mitterrand avait donné son autorisation.",
+  "sources": [
+   {
+    "titre": "Affaire du Rainbow Warrior",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Affaire_du_Rainbow_Warrior",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "mur-de-berlin",
+  "annee": 1989,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "En quelle année le mur de Berlin tombe-t-il ?",
+  "choix": [
+   "1989",
+   "1985",
+   "1987",
+   "1991"
+  ],
+  "contexte": "Le 9 novembre, lors d’une conférence de presse en direct, le porte-parole est-allemand Günter Schabowski annonce que les habitants pourront voyager librement. Mal préparé, il répond que la mesure s’applique « immédiatement ». Des milliers de Berlinois de l’Est se pressent alors aux points de passage.",
+  "sources": [
+   {
+    "titre": "Fall of Communism in Eastern Europe, 1989",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mur de Berlin",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mur_de_Berlin",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "mandela-de-klerk",
+  "annee": 1993,
+  "periode": "1992-2008",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Avec qui Nelson Mandela partage-t-il le prix Nobel de la paix en 1993 ?",
+  "choix": [
+   "Frederik de Klerk",
+   "Desmond Tutu",
+   "Pieter Botha",
+   "Thabo Mbeki"
+  ],
+  "contexte": "Le président de Klerk avait annoncé en février 1990 la légalisation de l’ANC et la libération des prisonniers politiques. Le prix salue la fin pacifique de l’apartheid. En avril 1994, Mandela devient le premier président noir d’Afrique du Sud.",
+  "sources": [
+   {
+    "titre": "Nelson Mandela – Facts",
+    "editeur": "NobelPrize.org (en anglais)",
+    "url": "https://www.nobelprize.org/prizes/peace/1993/mandela/facts/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "The End of Apartheid",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1989-1992/apartheid",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "oslo-olp",
+  "annee": 1993,
+  "periode": "1992-2008",
+  "theme": "diplomatie",
+  "zone": "mena",
+  "niveau": 2,
+  "question": "Avec les accords d’Oslo de 1993, quelle organisation Israël reconnaît-il comme représentante des Palestiniens ?",
+  "choix": [
+   "L’OLP",
+   "Le Hamas",
+   "La Ligue arabe",
+   "Le Hezbollah"
+  ],
+  "contexte": "En retour, l’OLP renonce au terrorisme et reconnaît le droit d’Israël à exister en paix. Une Autorité palestinienne doit administrer la Cisjordanie et Gaza pendant cinq ans. Les questions des frontières, des réfugiés et de Jérusalem sont renvoyées à des négociations ultérieures, qui n’ont pas abouti dans les années suivantes.",
+  "sources": [
+   {
+    "titre": "The Oslo Accords and the Arab-Israeli Peace Process",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1993-2000/oslo",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "rwanda-1994",
+  "annee": 1994,
+  "periode": "1992-2008",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 1,
+  "question": "Dans quel pays un génocide vise-t-il les Tutsi, d’avril à juillet 1994 ?",
+  "choix": [
+   "Le Rwanda",
+   "Le Burundi",
+   "L’Ouganda",
+   "La République démocratique du Congo"
+  ],
+  "contexte": "Le 6 avril 1994, l’avion du président Habyarimana est abattu au-dessus de Kigali. En une centaine de jours, des extrémistes hutu tuent entre 800 000 et un million de personnes, surtout des Tutsi, ainsi que des Hutu modérés. L’ONU crée un tribunal international pour juger des responsables.",
+  "sources": [
+   {
+    "titre": "The Genocide",
+    "editeur": "Tribunal pénal international pour le Rwanda, ONU (en anglais)",
+    "url": "https://unictr.irmct.org/en/genocide",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Génocide des Tutsis au Rwanda",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/G%C3%A9nocide_des_Tutsi_au_Rwanda",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "kyoto-1997",
+  "annee": 1997,
+  "periode": "1992-2008",
+  "theme": "sciences",
+  "zone": "monde",
+  "niveau": 2,
+  "question": "Quel protocole, signé en 1997, fixe des objectifs de réduction des gaz à effet de serre ?",
+  "choix": [
+   "Le protocole de Kyoto",
+   "Le protocole de Montréal",
+   "Le protocole de Genève",
+   "Le protocole de Carthagène"
+  ],
+  "contexte": "Il est adopté le 11 décembre 1997 à la troisième conférence des Nations unies sur le climat (COP 3). Pour s’appliquer, il devait réunir au moins 55 pays, représentant au moins 55 % des émissions de CO₂ des pays développés concernés. La ratification russe permet son entrée en vigueur le 16 février 2005.",
+  "sources": [
+   {
+    "titre": "Protocole de Kyoto",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Protocole_de_Kyoto",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "euro-2002",
+  "annee": 2002,
+  "periode": "1992-2008",
+  "theme": "economie",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "À quelle date les pièces et les billets en euros sont-ils mis en circulation ?",
+  "choix": [
+   "Le 1er janvier 2002",
+   "Le 1er janvier 1999",
+   "Le 1er janvier 2000",
+   "Le 1er janvier 2004"
+  ],
+  "contexte": "L’euro existait déjà depuis le 1er janvier 1999, mais seulement pour la comptabilité et les paiements électroniques. En décembre 2026, il a cours légal dans 21 des 27 pays de l’Union européenne.",
+  "sources": [
+   {
+    "titre": "Notre monnaie",
+    "editeur": "Banque centrale européenne",
+    "url": "https://www.ecb.europa.eu/euro/intro/html/index.fr.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "timor-oriental",
+  "annee": 2002,
+  "periode": "1992-2008",
+  "theme": "independances",
+  "zone": "asie-est",
+  "niveau": 3,
+  "question": "Quel pays avait annexé le Timor oriental avant son indépendance de 2002 ?",
+  "choix": [
+   "L’Indonésie",
+   "L’Australie",
+   "La Malaisie",
+   "Les Philippines"
+  ],
+  "contexte": "Ancienne colonie portugaise, le territoire est envahi par l’Indonésie en décembre 1975, puis annexé en 1976, ce que l’ONU n’a jamais reconnu. En 1999, 78,5 % des votants choisissent la séparation. Des massacres suivent le scrutin, et l’indépendance est effective le 20 mai 2002.",
+  "sources": [
+   {
+    "titre": "Timor oriental",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Timor_oriental",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "lehman-brothers",
+  "annee": 2008,
+  "periode": "1992-2008",
+  "theme": "economie",
+  "zone": "amerique-nord",
+  "niveau": 2,
+  "question": "Quelle banque d’affaires américaine fait faillite en septembre 2008 ?",
+  "choix": [
+   "Lehman Brothers",
+   "Goldman Sachs",
+   "Bear Stearns",
+   "JPMorgan Chase"
+  ],
+  "contexte": "La crise vient des prêts immobiliers : les prix des logements avaient plus que doublé entre 1998 et 2006, et la dette immobilière des ménages était passée de 61 % à 97 % du PIB. Quelques mois plus tôt, Bear Stearns avait été rachetée par JPMorgan Chase avec l’aide de la banque centrale. Le lendemain de la faillite de Lehman, celle-ci soutient l’assureur AIG.",
+  "sources": [
+   {
+    "titre": "The Great Recession and Its Aftermath",
+    "editeur": "Federal Reserve History (en anglais)",
+    "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "tunisie-2011",
+  "annee": 2011,
+  "periode": "2009-",
+  "theme": "regimes",
+  "zone": "mena",
+  "niveau": 1,
+  "question": "Quel pays voit son président, Ben Ali, prendre la fuite le 14 janvier 2011 ?",
+  "choix": [
+   "La Tunisie",
+   "L’Égypte",
+   "La Libye",
+   "La Syrie"
+  ],
+  "contexte": "Les manifestations commencent à Sidi Bouzid après l’immolation par le feu de Mohamed Bouazizi, un jeune vendeur ambulant dont la marchandise avait été confisquée. Elles visent le chômage, la corruption et la répression. En 2015, un quartet d’organisations tunisiennes reçoit le Nobel de la paix pour son rôle dans la construction de la démocratie.",
+  "sources": [
+   {
+    "titre": "Révolution tunisienne",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_tunisienne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "The Nobel Peace Prize 2015",
+    "editeur": "NobelPrize.org (en anglais)",
+    "url": "https://www.nobelprize.org/prizes/peace/2015/summary/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "soudan-du-sud",
+  "annee": 2011,
+  "periode": "2009-",
+  "theme": "independances",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Quel État africain devient indépendant le 9 juillet 2011 ?",
+  "choix": [
+   "Le Soudan du Sud",
+   "L’Érythrée",
+   "La Namibie",
+   "Le Somaliland"
+  ],
+  "contexte": "Après deux longues guerres civiles, le Sud vote à 98,83 % pour la séparation d’avec le Soudan en janvier 2011. Une nouvelle guerre civile éclate dès 2013 entre les partisans du président Salva Kiir et ceux du vice-président Riek Machar.",
+  "sources": [
+   {
+    "titre": "Soudan du Sud",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Soudan_du_Sud",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "crimee-2014",
+  "annee": 2014,
+  "periode": "2009-",
+  "theme": "independances",
+  "zone": "europe",
+  "niveau": 1,
+  "question": "Quel territoire ukrainien la Russie annexe-t-elle en mars 2014 ?",
+  "choix": [
+   "La Crimée",
+   "La Transnistrie",
+   "L’Abkhazie",
+   "L’Ossétie du Sud"
+  ],
+  "contexte": "Des troupes russes prennent le contrôle de la péninsule en février et mars 2014. Un référendum y est organisé le 16 mars, et Moscou annonce le rattachement deux jours plus tard. La Crimée avait été transférée de la Russie à l’Ukraine en 1954, à l’époque soviétique.",
+  "debat": "La Russie s’appuie sur le référendum pour considérer la Crimée comme russe. L’Assemblée générale de l’ONU a jugé ce vote sans validité le 27 mars 2014, par 100 voix contre 11 et 58 abstentions, et soutient l’intégrité territoriale de l’Ukraine. Cette résolution n’est pas contraignante.",
+  "sources": [
+   {
+    "titre": "Crise de Crimée",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Crise_de_Crim%C3%A9e",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Résolution 68/262 de l’Assemblée générale des Nations unies",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9solution_68/262_de_l%27Assembl%C3%A9e_g%C3%A9n%C3%A9rale_des_Nations_unies",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "accord-de-paris",
+  "annee": 2015,
+  "periode": "2009-",
+  "theme": "sciences",
+  "zone": "monde",
+  "niveau": 2,
+  "question": "L’accord de Paris de 2015 veut contenir le réchauffement nettement en dessous de quel seuil, par rapport à l’ère préindustrielle ?",
+  "choix": [
+   "2 °C",
+   "1 °C",
+   "3 °C",
+   "4 °C"
+  ],
+  "contexte": "L’accord, adopté le 12 décembre 2015 à la COP 21, vise de préférence 1,5 °C. Il est entré en vigueur le 4 novembre 2016. Chaque pays y fixe sa propre contribution, et les engagements pris jusqu’ici ne suffisent pas pour atteindre ces objectifs.",
+  "sources": [
+   {
+    "titre": "Accord de Paris sur le climat",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "brexit-2016",
+  "annee": 2016,
+  "periode": "2009-",
+  "theme": "diplomatie",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "En juin 2016, quelle part des votants britanniques choisit de quitter l’Union européenne ?",
+  "choix": [
+   "Environ 52 %",
+   "Environ 58 %",
+   "Environ 64 %",
+   "Environ 70 %"
+  ],
+  "contexte": "Le résultat exact est de 51,89 %. C’est la première fois que la population d’un État membre se prononce pour la sortie de l’Union. Le Parti conservateur au pouvoir était divisé : plusieurs ministres défendaient le maintien, tandis que Boris Johnson soutenait le départ.",
+  "sources": [
+   {
+    "titre": "Référendum sur l’appartenance du Royaume-Uni à l’Union européenne",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27appartenance_du_Royaume-Uni_%C3%A0_l%27Union_europ%C3%A9enne",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "colombie-farc",
+  "annee": 2016,
+  "periode": "2009-",
+  "theme": "conflits",
+  "zone": "amerique-latine",
+  "niveau": 2,
+  "question": "Avec quelle guérilla le gouvernement colombien signe-t-il un accord de paix en 2016 ?",
+  "choix": [
+   "Les FARC",
+   "Le Sentier lumineux",
+   "Les sandinistes",
+   "Les zapatistes"
+  ],
+  "contexte": "Les négociations avaient commencé en 2012, après un conflit de plus de cinquante ans. Un premier accord est rejeté de justesse par référendum, puis une version révisée est signée le 24 novembre 2016. Le président Juan Manuel Santos reçoit le Nobel de la paix cette année-là.",
+  "sources": [
+   {
+    "titre": "Juan Manuel Santos – Facts",
+    "editeur": "NobelPrize.org (en anglais)",
+    "url": "https://www.nobelprize.org/prizes/peace/2016/santos/facts/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "kaboul-2021",
+  "annee": 2021,
+  "periode": "2009-",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 1,
+  "question": "Qui reprend le pouvoir à Kaboul le 15 août 2021 ?",
+  "choix": [
+   "Les talibans",
+   "Al-Qaïda",
+   "L’Alliance du Nord",
+   "L’État islamique"
+  ],
+  "contexte": "L’offensive commence en mai, en même temps que le départ de la plupart des troupes américaines. Le président Ashraf Ghani quitte le pays, et une foule d’Afghans tente de fuir par l’aéroport. Les talibans avaient été chassés du pouvoir vingt ans plus tôt.",
+  "sources": [
+   {
+    "titre": "Chute de Kaboul",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Chute_de_Kaboul_(2021)",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "otan-suede",
+  "annee": 2024,
+  "periode": "2009-",
+  "theme": "diplomatie",
+  "zone": "europe",
+  "niveau": 2,
+  "question": "Quel pays devient le 32e membre de l’Otan en mars 2024 ?",
+  "choix": [
+   "La Suède",
+   "La Finlande",
+   "L’Ukraine",
+   "La Géorgie"
+  ],
+  "contexte": "La Suède et la Finlande déposent ensemble leur candidature en mai 2022, après l’invasion de l’Ukraine par la Russie. La Finlande entre dans l’Alliance le 4 avril 2023, la Suède le 7 mars 2024. L’organisation comptait 12 membres à sa création, en 1949.",
+  "sources": [
+   {
+    "titre": "Élargissement et article 10",
+    "editeur": "Otan",
+    "url": "https://www.nato.int/fr/what-we-do/partnerships-and-cooperation/enlargement-and-article-10",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ }
+]

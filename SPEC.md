@@ -1,0 +1,39 @@
+# Oikoumania : règles et décisions
+
+## Décisions d'Apolline
+- Nom : Oikoumania. Mode solo. Langue : français.
+- C'est avant tout un jeu de quiz ; chaque question est suivie d'un petit « Pour aller plus loin » qui donne du contexte.
+
+## Cadrage proposé (à confirmer par Apolline)
+- Partie de 10 questions à 4 choix, sans chrono.
+- Environ 50 questions pour le prototype, puis environ 300 si le format convient.
+
+## Classement
+Chaque question a **une seule** période, un seul thème, une seule zone et un seul niveau (`taxonomie.json`).
+
+- **Période** : l'année de l'événement demandé (`annee`). Pour un conflit ou une crise longue, l'année citée dans la question.
+- **Thème** : ce que la question demande de savoir, pas tout le sujet. Si deux thèmes conviennent, prendre le premier de cette liste :
+  1. `sciences` : sciences, espace, climat et environnement
+  2. `economie` : monnaie, commerce, énergie, ressources, famines
+  3. `droits` : droits civiques, discriminations, crimes de masse
+  4. `independances` : naissance d'États, annexions, tracé des frontières
+  5. `conflits` : guerres, batailles, crises militaires, accords de paix
+  6. `diplomatie` : organisations internationales, alliances, relations entre États
+  7. `regimes` : révolutions, coups d'État, dirigeants, réformes politiques
+- **Zone** : le lieu de l'événement ; `monde` si la question porte sur plusieurs zones. La Russie et l'URSS vont dans `europe`, la Turquie et l'Iran dans `mena`, l'Afghanistan dans `asie-sud`.
+- **Niveau** : joueur de référence né dans les années 90 en France, culture moyenne (le même que pour Listo). Facile : il connaît la réponse. Normale : il peut la retrouver ou l'éliminer. Dure : sujet pointu pour lui.
+
+## Contenu
+- Aucun fait de mémoire : chaque affirmation de la question et du contexte vient d'une source citée.
+- `verification` : `page` si la page a été consultée, `extrait` si seul l'extrait d'un moteur de recherche l'a été (affiché « page non relue » dans le jeu).
+- Préférer une source institutionnelle ou universitaire ; Wikipédia est acceptée en complément ou à défaut. Une source officielle d'un État reflète son point de vue : croiser sur les sujets sensibles.
+- Fourchettes : donner les deux bornes quand les bilans varient.
+- `debat` : à remplir quand les faits, les causes ou le statut juridique sont contestés. Attribuer chaque position, sans trancher à la place du lecteur, mais sans mettre un fait établi au rang d'opinion.
+- Vocabulaire simple et neutre ; contexte de 2 à 4 phrases.
+- Mauvaises réponses : plausibles, sans ambiguïté possible avec la bonne.
+- Faits qui peuvent changer (nombre de membres, zone euro…) : écrire la date dans le texte.
+
+## Format d'une question (`questions.json`)
+`id`, `annee`, `periode`, `theme`, `zone`, `niveau` (1 à 3), `question`, `choix` (4, **la bonne réponse en premier**, l'ordre est mélangé dans le jeu), `contexte`, `debat` (facultatif), `sources` (`titre`, `editeur`, `url`, `verification`, `consulte`).
+
+`node scripts/valider.mjs` contrôle ce format. Le fichier garde un retrait de 1 espace et les accents en clair.

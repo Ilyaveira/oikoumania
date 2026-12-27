@@ -1,0 +1,96 @@
+@font-face{font-family:Bricolage;src:url(polices/bricolage-grotesque.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{
+  --nuit:#0e3440;--nuit-doux:#a9c8cc;--or:#f4b23c;
+  --fond:#eaf1f1;--carte:#fff;--encre:#10272f;--doux:#4d666d;--ligne:#cbdadb;
+  --juste:#17694a;--juste-fond:#dcf1e6;--faux:#a93327;--faux-fond:#fae3df;
+  --debat:#fff3d9;--lien:#0b5f75;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){:root{
+  --nuit:#09242d;--fond:#0c1c22;--carte:#142c35;--encre:#e6f0f0;--doux:#a0b7bb;--ligne:#2c4a54;
+  --juste:#6fd3a4;--juste-fond:#123c2d;--faux:#ff9c8e;--faux-fond:#45211d;--debat:#3b3217;--lien:#8fd0de;
+}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;background:var(--fond);color:var(--encre);font:17px/1.5 Bricolage,system-ui,sans-serif}
+#app{max-width:600px;margin:0 auto;min-height:100vh;padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+h1,h2,h3,p,ul,ol{margin:0}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible,a:focus-visible,summary:focus-visible,h1:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+h1:focus,h2:focus{outline:none}
+a{color:var(--lien)}
+
+/* Bandeau : la frise 1901-2026 est l'élément commun à tous les écrans */
+.bandeau{background:var(--nuit);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 20px 18px}
+.accueil{padding-top:calc(34px + env(safe-area-inset-top))}
+.accueil h1{font-size:clamp(38px,11.5vw,60px);line-height:1;font-weight:750;letter-spacing:-.035em}
+.accueil p{color:var(--nuit-doux);margin-top:10px;max-width:32ch}
+.barre{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px}
+.barre button{background:none;border:0;padding:8px 0;color:var(--nuit-doux);min-height:44px}
+.frise{position:relative;height:46px;margin:12px 6px 0}
+.frise .axe{position:absolute;left:0;right:0;top:14px;height:2px;background:var(--nuit-doux);opacity:.55}
+.frise .cran{position:absolute;top:9px;width:2px;height:12px;background:var(--nuit-doux)}
+.frise .cran span{position:absolute;top:15px;left:0;transform:translateX(-50%);font-size:12px;color:var(--nuit-doux);font-variant-numeric:tabular-nums}
+.frise .point{position:absolute;top:7px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--or);border:3px solid var(--nuit)}
+.frise .point.rate{background:var(--nuit);border-color:#ff9c8e}
+.frise .point.neuf{animation:pose .4s ease-out}
+@keyframes pose{from{transform:translateY(-16px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+.corps{padding:20px;display:grid;gap:16px}
+.principal{width:100%;min-height:56px;border:0;border-radius:12px;background:var(--or);color:#10272f;font-size:19px;font-weight:700;padding:12px 18px}
+.principal:disabled{background:var(--ligne);color:var(--doux);cursor:default}
+.second{width:100%;min-height:50px;border:1.5px solid var(--ligne);border-radius:12px;background:var(--carte);font-weight:600;padding:10px 16px}
+.discret{background:none;border:0;color:var(--doux);text-decoration:underline;min-height:44px;justify-self:center}
+.aide{color:var(--doux);font-size:15px}
+.etat{display:flex;gap:28px}
+.etat strong{display:block;font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
+.etat span{font-size:14px;color:var(--doux)}
+
+/* Filtres */
+details.filtre{background:var(--carte);border:1px solid var(--ligne);border-radius:12px}
+details.filtre+details.filtre{margin-top:8px}
+details.filtre summary{list-style:none;cursor:pointer;padding:13px 16px;display:flex;justify-content:space-between;gap:12px;font-weight:650}
+summary::-webkit-details-marker{display:none}
+details.filtre summary span{font-weight:400;color:var(--doux);text-align:right}
+.puces{display:flex;flex-wrap:wrap;gap:8px;padding:2px 14px 16px}
+.puce{border:1.5px solid var(--ligne);background:none;border-radius:8px;padding:7px 12px;min-height:44px;font-size:15px;text-align:left}
+.puce[aria-pressed=true]{background:var(--nuit);border-color:var(--nuit);color:#fff}
+@media (prefers-color-scheme:dark){.puce[aria-pressed=true]{background:var(--nuit-doux);border-color:var(--nuit-doux);color:#09242d}}
+
+/* Question */
+.repere{color:var(--doux);font-size:15px}
+.enonce{font-size:23px;line-height:1.28;font-weight:680;letter-spacing:-.01em;text-wrap:pretty}
+.choix{display:grid;gap:10px}
+.choix button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:56px;text-align:left;background:var(--carte);border:1.5px solid var(--ligne);border-radius:12px;padding:12px 16px;font-weight:550}
+.choix button:disabled{cursor:default;color:inherit}
+.choix button.bonne{background:var(--juste-fond);border-color:var(--juste)}
+.choix button.mauvaise{background:var(--faux-fond);border-color:var(--faux)}
+.choix button.autre{opacity:.6}
+.choix em{font-style:normal;font-size:14px;font-weight:700;white-space:nowrap}
+.bonne em{color:var(--juste)}.mauvaise em{color:var(--faux)}
+
+/* Pour aller plus loin */
+.loin{background:var(--carte);border-radius:12px;padding:18px;display:grid;gap:12px;border:1px solid var(--ligne)}
+.loin h2{font-size:19px;line-height:1.3}
+.loin h3{font-size:15px}
+.debat{background:var(--debat);border-radius:8px;padding:12px 14px;font-size:16px}
+.sources{padding-left:18px;font-size:15px;color:var(--doux)}
+.sources li+li{margin-top:6px}
+
+/* Bilan */
+.score{font-size:64px;line-height:1;font-weight:750;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.score small{font-size:28px;color:var(--nuit-doux);font-weight:500}
+.recap{display:grid;gap:8px}
+.recap details{background:var(--carte);border:1px solid var(--ligne);border-radius:12px}
+.recap summary{list-style:none;cursor:pointer;padding:13px 16px;display:grid;grid-template-columns:46px 1fr;gap:10px;line-height:1.35}
+.recap summary b{font-variant-numeric:tabular-nums}
+.recap summary small{display:block;font-size:14px;font-weight:650;margin-top:3px}
+.recap .ok small{color:var(--juste)}.recap .ko small{color:var(--faux)}
+.recap .loin{border:0;padding-top:4px}
+.jauges{display:grid;gap:14px}
+.jauge div{display:flex;justify-content:space-between;gap:12px;font-size:16px}
+.jauge div span{color:var(--doux);font-size:15px;white-space:nowrap}
+.jauge progress{display:block;width:100%;height:8px;margin-top:5px;appearance:none;border:0;border-radius:4px;overflow:hidden;background:var(--ligne)}
+.jauge progress::-webkit-progress-bar{background:var(--ligne)}
+.jauge progress::-webkit-progress-value{background:var(--or)}
+.jauge progress::-moz-progress-bar{background:var(--or)}

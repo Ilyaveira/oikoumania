@@ -1,0 +1,36 @@
+{
+ "periodes": [
+  { "id": "1901-1918", "nom": "1901-1918" },
+  { "id": "1919-1938", "nom": "1919-1938" },
+  { "id": "1939-1945", "nom": "1939-1945" },
+  { "id": "1946-1968", "nom": "1946-1968" },
+  { "id": "1969-1991", "nom": "1969-1991" },
+  { "id": "1992-2008", "nom": "1992-2008" },
+  { "id": "2009-", "nom": "Depuis 2009" }
+ ],
+ "themes": [
+  { "id": "conflits", "nom": "Conflits et paix" },
+  { "id": "independances", "nom": "Indépendances et frontières" },
+  { "id": "regimes", "nom": "Régimes et révolutions" },
+  { "id": "droits", "nom": "Droits et sociétés" },
+  { "id": "diplomatie", "nom": "Diplomatie et organisations" },
+  { "id": "economie", "nom": "Économie et ressources" },
+  { "id": "sciences", "nom": "Sciences, espace et environnement" }
+ ],
+ "zones": [
+  { "id": "europe", "nom": "Europe et Russie" },
+  { "id": "mena", "nom": "Moyen-Orient et Afrique du Nord" },
+  { "id": "afrique", "nom": "Afrique subsaharienne" },
+  { "id": "asie-sud", "nom": "Asie centrale et du Sud" },
+  { "id": "asie-est", "nom": "Asie de l’Est et du Sud-Est" },
+  { "id": "amerique-nord", "nom": "Amérique du Nord" },
+  { "id": "amerique-latine", "nom": "Amérique latine et Caraïbes" },
+  { "id": "oceanie", "nom": "Océanie" },
+  { "id": "monde", "nom": "Monde" }
+ ],
+ "niveaux": [
+  { "id": 1, "nom": "Facile" },
+  { "id": 2, "nom": "Normale" },
+  { "id": 3, "nom": "Dure" }
+ ]
+}
