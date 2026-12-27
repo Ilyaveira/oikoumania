@@ -32,6 +32,7 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - `verification` : `page` si la page a été consultée, `extrait` si seul l'extrait d'un moteur de recherche l'a été (affiché « page non relue » dans le jeu).
 - Préférer une source institutionnelle ou universitaire ; Wikipédia est acceptée en complément, jamais seule. Une source officielle d'un État reflète son point de vue : croiser sur les sujets sensibles.
 - Énoncé compréhensible seul (demande d'Apolline, 27/12/2026) : on peut arriver sur une question par le tirage, l'arbre ou un lien. Nommer le pays, l'événement et l'époque (« le partage de l'Empire britannique des Indes », pas « la partition »).
+- Toujours nommer la guerre ou le conflit dont on parle (demande d’Apolline, 27/12/2026) : « la Seconde Guerre mondiale », jamais « la guerre » ou « cette guerre » seuls. Vaut pour l’énoncé, le contexte, le débat et l’intitulé des liens. Seule exception : le nom vient d’être donné dans la même phrase ou la précédente, ou le nommer donnerait la réponse.
 - Fourchettes : donner les deux bornes quand les bilans varient.
 - `debat` : à remplir quand les faits, les causes ou le statut juridique sont contestés. Attribuer chaque position, sans trancher à la place du lecteur, mais sans mettre un fait établi au rang d'opinion.
 - Vocabulaire simple et neutre ; contexte de 2 à 4 phrases.
