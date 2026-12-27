@@ -70,6 +70,7 @@
   "theme": "conflits",
   "zone": "afrique",
   "niveau": 3,
+  "repere": true,
   "question": "Qui les Britanniques combattent-ils en Afrique du Sud jusqu’en mai 1902 ?",
   "choix": [
    "Les Boers",
@@ -93,6 +94,11 @@
     "type": "apres",
     "id": "apartheid-1948",
     "texte": "Que devient le pays quand les nationalistes afrikaners gouvernent ?"
+   },
+   {
+    "type": "apres",
+    "id": "union-sud-africaine-1910",
+    "texte": "Que deviennent ces ennemis huit ans après la paix ?"
    }
   ],
   "sources": [
@@ -875,6 +881,78 @@
   ]
  },
  {
+  "id": "union-sud-africaine-1910",
+  "annee": 1910,
+  "periode": "1901-1918",
+  "theme": "independances",
+  "zone": "afrique",
+  "niveau": 3,
+  "repere": true,
+  "question": "Que créent les Britanniques le 31 mai 1910 en réunissant quatre colonies d’Afrique australe ?",
+  "choix": [
+   "L’Union sud-africaine",
+   "La Rhodésie",
+   "Le Commonwealth",
+   "La république boer du Transvaal"
+  ],
+  "contexte": "Le Cap, le Natal, le Transvaal et l’Orange deviennent les provinces d’un même pays, qui se gouverne en grande partie seul. Son premier chef de gouvernement, Louis Botha, avait combattu les Britanniques. Seuls les Européens élisent les députés : la majorité noire est exclue.",
+  "carte": {
+   "pays": [
+    "ZAF"
+   ],
+   "lieux": [
+    [
+     28.19,
+     -25.75,
+     "Pretoria"
+    ],
+    [
+     18.42,
+     -33.92,
+     "Le Cap"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "boers-1902",
+    "texte": "Quelle guerre avait déchiré ces colonies huit ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "anc-1912",
+    "texte": "Comment réagissent des Noirs exclus de ce nouveau pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "land-act-1913",
+    "texte": "Trois ans plus tard, quelle loi prive les Noirs d’un bien essentiel ?"
+   },
+   {
+    "type": "apres",
+    "id": "statut-westminster",
+    "texte": "Quand ce pays devient-il vraiment l’égal de Londres ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Afrique du Sud : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Afrique_du_Sud_histoire/186974",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Union d'Afrique du Sud",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Union_d'Afrique_du_Sud",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mexique-diaz",
   "annee": 1911,
   "periode": "1901-1918",
@@ -1314,6 +1392,7 @@
   "theme": "droits",
   "zone": "afrique",
   "niveau": 3,
+  "repere": true,
   "question": "Contre quoi luttent les fondateurs du mouvement sud-africain ANC, créé en 1912 ?",
   "choix": [
    "Les discriminations contre les Noirs",
@@ -1349,6 +1428,16 @@
     "type": "apres",
     "id": "mandela-1994",
     "texte": "En quoi l’élection remportée par l’ANC en 1994 est-elle historique ?"
+   },
+   {
+    "type": "avant",
+    "id": "union-sud-africaine-1910",
+    "texte": "Quel État venait de naître sans leur donner la parole ?"
+   },
+   {
+    "type": "apres",
+    "id": "land-act-1913",
+    "texte": "L’année suivante, quelle loi confirme les craintes de ses fondateurs ?"
    }
   ],
   "sources": [
@@ -1415,6 +1504,11 @@
     "type": "apres",
     "id": "maroc-tunisie-1956",
     "texte": "Quand cette tutelle prend-elle fin, et pour quels pays ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "nigeria-1914",
+    "texte": "En Afrique de l’Ouest, comment les Britanniques agrandissent-ils leurs colonies au même moment ?"
    }
   ],
   "sources": [
@@ -1436,6 +1530,74 @@
     "titre": "Traité de Fès",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_F%C3%A8s",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "land-act-1913",
+  "annee": 1913,
+  "periode": "1901-1918",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Qu’interdit aux Noirs la loi sud-africaine de 1913 appelée « Natives Land Act » ?",
+  "choix": [
+   "D’acheter ou de louer des terres hors des réserves",
+   "D’apprendre à lire",
+   "De pratiquer leur religion",
+   "De quitter le pays"
+  ],
+  "contexte": "Environ 7 % des terres leur sont réservées, alors qu’ils forment la grande majorité de la population. Trois ans plus tôt, le pays était né sans donner de vote à la plupart d’entre eux. Ces réserves deviendront les « bantoustans » de l’apartheid.",
+  "carte": {
+   "pays": [
+    "ZAF"
+   ],
+   "lieux": [
+    [
+     28.19,
+     -25.75,
+     "Pretoria"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "anc-1912",
+    "texte": "Quelle organisation tente de s’y opposer ?"
+   },
+   {
+    "type": "apres",
+    "id": "apartheid-1948",
+    "texte": "Trente-cinq ans plus tard, quel mot désigne tout le système ?"
+   },
+   {
+    "type": "avant",
+    "id": "union-sud-africaine-1910",
+    "texte": "Quel nouveau Parlement a voté cette loi ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Afrique du Sud : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Afrique_du_Sud_histoire/186974",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "The Natives Land Act of 1913",
+    "editeur": "South African History Online (en anglais)",
+    "url": "https://sahistory.org.za/article/natives-land-act-1913",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Natives Land Act",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Natives_Land_Act",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -1566,6 +1728,80 @@
     "titre": "Patrouille internationale des glaces",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Patrouille_internationale_des_glaces",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "nigeria-1914",
+  "annee": 1914,
+  "periode": "1901-1918",
+  "theme": "independances",
+  "zone": "afrique",
+  "niveau": 3,
+  "repere": true,
+  "question": "Que fait le gouverneur britannique Frederick Lugard en 1914 pour créer la colonie du Nigeria ?",
+  "choix": [
+   "Il fusionne deux protectorats, celui du Nord et celui du Sud",
+   "Il achète le territoire à l’Allemagne",
+   "Il expulse les Français de Lagos",
+   "Il partage la région entre dix rois"
+  ],
+  "contexte": "Le Sud, plus riche, devait aider à payer l’équipement du Nord. Des peuples très différents, comme les Haoussas, les Yorubas et les Ibos, se retrouvent dans un même territoire. Les Britanniques gouvernent par l’intermédiaire de chefs locaux : c’est l’« administration indirecte ».",
+  "carte": {
+   "pays": [
+    "NGA"
+   ],
+   "lieux": [
+    [
+     3.39,
+     6.45,
+     "Lagos"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "aba-1929",
+    "texte": "Quinze ans plus tard, qui se révolte contre les chefs nommés par les Britanniques ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "protectorat-maroc-1912",
+    "texte": "Au Maroc, comment la France gouverne-t-elle aussi en gardant le souverain en place ?"
+   },
+   {
+    "type": "apres",
+    "id": "nigeria-1960",
+    "texte": "Quand cette colonie devient-elle un pays indépendant ?"
+   },
+   {
+    "type": "apres",
+    "id": "biafra-1967",
+    "texte": "Quel peuple tente de quitter cet ensemble cinquante ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Nigeria : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Nigeria_histoire/187409",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Aba Women’s Riots, November-December 1929",
+    "editeur": "BlackPast (en anglais)",
+    "url": "https://www.blackpast.org/global-african-history/aba-womens-riots-november-december-1929/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Colonie et protectorat du Nigeria",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Colonie_et_protectorat_du_Nigeria",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -4376,6 +4612,65 @@
   ]
  },
  {
+  "id": "aba-1929",
+  "annee": 1929,
+  "periode": "1919-1938",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 3,
+  "question": "Contre quoi des milliers de femmes ibos se révoltent-elles au Nigeria, en novembre et décembre 1929 ?",
+  "choix": [
+   "Un projet d’impôt sur les femmes",
+   "L’enrôlement de leurs maris dans l’armée",
+   "L’interdiction du mariage traditionnel",
+   "La fermeture des écoles de filles"
+  ],
+  "contexte": "Elles dénoncent aussi les chefs nommés par les autorités britanniques. Selon une coutume, elles chantent et dansent pour les tourner en ridicule, et certains démissionnent. La police et l’armée tirent et tuent plus de 50 femmes. L’impôt est abandonné et le pouvoir des chefs réduit.",
+  "carte": {
+   "pays": [
+    "NGA"
+   ],
+   "lieux": [
+    [
+     7.37,
+     5.11,
+     "Aba"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "nigeria-1914",
+    "texte": "D’où venait le système de gouvernement contesté par ces femmes ?"
+   },
+   {
+    "type": "apres",
+    "id": "mau-mau",
+    "texte": "Dans quelle autre colonie britannique une révolte éclate-t-elle ensuite ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "marche-du-sel",
+    "texte": "En Inde, quel autre impôt britannique est défié quelques mois plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "nigeria-1960",
+    "texte": "Trente ans après cette révolte, quel statut obtient la colonie ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Aba Women’s Riots, November-December 1929",
+    "editeur": "BlackPast (en anglais)",
+    "url": "https://www.blackpast.org/global-african-history/aba-womens-riots-november-december-1929/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "marche-du-sel",
   "annee": 1930,
   "periode": "1919-1938",
@@ -4417,6 +4712,11 @@
     "type": "apres",
     "id": "retrait-britannique-1947",
     "texte": "Comment les Britanniques finissent-ils par quitter les Indes ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "aba-1929",
+    "texte": "En Afrique, quelle révolte de femmes venait d’ébranler les Britanniques ?"
    }
   ],
   "sources": [
@@ -4431,6 +4731,68 @@
     "titre": "Marche du sel",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Marche_du_sel",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "haile-selassie-1930",
+  "annee": 1930,
+  "periode": "1919-1938",
+  "theme": "regimes",
+  "zone": "afrique",
+  "niveau": 2,
+  "repere": true,
+  "question": "Quel titre reçoit le prince éthiopien Ras Tafari, devenu Haïlé Sélassié, en novembre 1930 ?",
+  "choix": [
+   "Empereur d’Éthiopie",
+   "Roi d’Égypte",
+   "Pape de l’Église éthiopienne",
+   "Président de la République"
+  ],
+  "contexte": "Il avait fait entrer son pays à la Société des Nations en 1923. Il avait aussi décidé d’abolir l’esclavage. Des croyants voient en lui un messie : leur nom, « rastafaris », vient de Ras Tafari. Il règne jusqu’en 1974, sauf pendant l’occupation italienne.",
+  "carte": {
+   "pays": [
+    "ETH"
+   ],
+   "lieux": [
+    [
+     38.75,
+     9.03,
+     "Addis-Abeba"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "ethiopie-1935",
+    "texte": "Cinq ans plus tard, qui envahit son pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "oua-1963",
+    "texte": "Quelle organisation africaine s’installe dans sa capitale ?"
+   },
+   {
+    "type": "apres",
+    "id": "ethiopie-1974",
+    "texte": "Comment finit son long règne ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Hailé Sélassié Ier",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Hail%C3%A9_S%C3%A9lassi%C3%A9_I_er/122961",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Haïlé Sélassié Ier",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ha%C3%AFl%C3%A9_S%C3%A9lassi%C3%A9_Ier",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -4476,6 +4838,11 @@
     "type": "avant",
     "id": "irlande-1921",
     "texte": "Quel pays venait de sortir en partie de l’Empire, par la guerre ?"
+   },
+   {
+    "type": "avant",
+    "id": "union-sud-africaine-1910",
+    "texte": "Quand ce pays d’Afrique était-il devenu un dominion ?"
    }
   ],
   "sources": [
@@ -4985,6 +5352,7 @@
   "theme": "conflits",
   "zone": "afrique",
   "niveau": 2,
+  "repere": true,
   "question": "Quel pays envahit l’Éthiopie en octobre 1935 ?",
   "choix": [
    "L’Italie",
@@ -5024,6 +5392,11 @@
     "type": "apres",
     "id": "erythree-1993",
     "texte": "Quelle voisine, d’où partait l’invasion, se sépare de l’Éthiopie ?"
+   },
+   {
+    "type": "avant",
+    "id": "haile-selassie-1930",
+    "texte": "Qui dirigeait le pays attaqué ?"
    }
   ],
   "sources": [
@@ -7977,6 +8350,11 @@
     "type": "apres",
     "id": "cpi-1998",
     "texte": "Que crée-t-on à Rome, cinquante ans plus tard, en suivant cet exemple ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "verite-1996",
+    "texte": "En Afrique du Sud, quelle autre façon de traiter les crimes choisit-on cinquante ans plus tard ?"
    }
   ],
   "sources": [
@@ -9016,6 +9394,7 @@
   "theme": "droits",
   "zone": "afrique",
   "niveau": 1,
+  "repere": true,
   "question": "Que signifie le mot « apartheid », politique officielle en Afrique du Sud à partir de 1948 ?",
   "choix": [
    "Séparation",
@@ -9049,6 +9428,16 @@
     "type": "apres",
     "id": "mandela-de-klerk",
     "texte": "Avec qui Mandela négocie-t-il la fin de ce système ?"
+   },
+   {
+    "type": "avant",
+    "id": "land-act-1913",
+    "texte": "Quelle loi, bien plus ancienne, avait préparé ce système ?"
+   },
+   {
+    "type": "apres",
+    "id": "charte-liberte-1955",
+    "texte": "Que répondent les opposants sept ans plus tard ?"
    }
   ],
   "sources": [
@@ -9917,6 +10306,7 @@
   "theme": "independances",
   "zone": "afrique",
   "niveau": 3,
+  "repere": true,
   "question": "Dans quelle colonie britannique éclate la révolte des Mau-Mau, en 1952 ?",
   "choix": [
    "Le Kenya",
@@ -9935,6 +10325,16 @@
     "type": "apres",
     "id": "ghana-1957",
     "texte": "Quelle colonie britannique d’Afrique devient indépendante cinq ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "aba-1929",
+    "texte": "Quelle révolte avait déjà secoué une colonie britannique d’Afrique ?"
+   },
+   {
+    "type": "apres",
+    "id": "kenya-1963",
+    "texte": "Onze ans plus tard, quel ancien prisonnier dirige le pays ?"
    }
   ],
   "sources": [
@@ -10738,6 +11138,74 @@
   ]
  },
  {
+  "id": "charte-liberte-1955",
+  "annee": 1955,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 3,
+  "question": "Que proclame la « Charte de la liberté », adoptée près de Johannesburg en juin 1955 ?",
+  "choix": [
+   "L’Afrique du Sud appartient à tous ses habitants, noirs et blancs",
+   "Les Noirs doivent avoir leur propre pays",
+   "Les colons doivent rentrer en Europe",
+   "Le pays doit rejoindre l’URSS"
+  ],
+  "contexte": "Des milliers de délégués, réunis en « congrès du peuple » à Kliptown, votent ce texte. Il demande l’égalité, le partage de la terre et des richesses et un gouvernement élu par tous. L’ANC l’adopte ensuite. Un courant qui le trouve trop ouvert aux Blancs quitte le mouvement en 1959.",
+  "carte": {
+   "pays": [
+    "ZAF"
+   ],
+   "lieux": [
+    [
+     27.89,
+     -26.28,
+     "Kliptown"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "apartheid-1948",
+    "texte": "Contre quelle politique ce texte est-il écrit ?"
+   },
+   {
+    "type": "apres",
+    "id": "sharpeville-1960",
+    "texte": "Cinq ans plus tard, comment la police traite-t-elle des manifestants pacifiques ?"
+   },
+   {
+    "type": "apres",
+    "id": "mandela-1994",
+    "texte": "Quand ce rêve devient-il réalité dans les urnes ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The Freedom Charter",
+    "editeur": "South African History Online (en anglais)",
+    "url": "https://www.sahistory.org.za/article/freedom-charter",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "ANC sigle de African National Congress",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/ANC/105336",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Charte de la liberté",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Charte_de_la_libert%C3%A9",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "suez-nasser",
   "annee": 1956,
   "periode": "1946-1968",
@@ -11048,6 +11516,7 @@
   "theme": "independances",
   "zone": "afrique",
   "niveau": 2,
+  "repere": true,
   "question": "Quel nom prend la Côte-de-l’Or en devenant indépendante du Royaume-Uni, en 1957 ?",
   "choix": [
    "Le Ghana",
@@ -11081,6 +11550,11 @@
     "type": "apres",
     "id": "afrique-1960",
     "texte": "Trois ans plus tard, que se passe-t-il dans toute l’Afrique ?"
+   },
+   {
+    "type": "apres",
+    "id": "nigeria-1960",
+    "texte": "Quel grand voisin suit cet exemple trois ans plus tard ?"
    }
   ],
   "sources": [
@@ -11402,6 +11876,11 @@
     "type": "ailleurs",
     "id": "quinquennal-1928",
     "texte": "De quel modèle soviétique Mao s’inspire-t-il d’abord ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "ujamaa-1967",
+    "texte": "En Afrique, quel président tente aussi de regrouper les paysans ?"
    }
   ],
   "sources": [
@@ -11695,6 +12174,11 @@
     "type": "apres",
     "id": "cuba-usa-2014",
     "texte": "Quand Washington renoue-t-il avec un vieil ennemi ?"
+   },
+   {
+    "type": "apres",
+    "id": "cuito-1988",
+    "texte": "Jusqu’où ce régime envoie-t-il ses soldats trente ans plus tard ?"
    }
   ],
   "sources": [
@@ -11845,6 +12329,7 @@
   "theme": "independances",
   "zone": "afrique",
   "niveau": 1,
+  "repere": true,
   "question": "Pourquoi appelle-t-on 1960 « l’année de l’Afrique » ?",
   "choix": [
    "Dix-sept pays du continent deviennent indépendants",
@@ -11899,6 +12384,11 @@
     "type": "apres",
     "id": "biafra-1967",
     "texte": "Les frontières coloniales sont contestées : d’où veut partir le Biafra ?"
+   },
+   {
+    "type": "apres",
+    "id": "nigeria-1960",
+    "texte": "Quel géant fait partie des pays indépendants de cette année-là ?"
    }
   ],
   "sources": [
@@ -11983,6 +12473,16 @@
     "type": "apres",
     "id": "soweto-1976",
     "texte": "Seize ans plus tard, contre quoi les élèves de Soweto se lèvent-ils ?"
+   },
+   {
+    "type": "avant",
+    "id": "charte-liberte-1955",
+    "texte": "Quel texte résumait les espoirs de ces manifestants ?"
+   },
+   {
+    "type": "apres",
+    "id": "rivonia-1964",
+    "texte": "Après ce massacre, que risque un dirigeant de l’ANC ?"
    }
   ],
   "sources": [
@@ -12307,6 +12807,90 @@
   ]
  },
  {
+  "id": "nigeria-1960",
+  "annee": 1960,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "afrique",
+  "niveau": 1,
+  "repere": true,
+  "question": "Quel pays, le plus peuplé d’Afrique, devient indépendant du Royaume-Uni le 1er octobre 1960 ?",
+  "choix": [
+   "Le Nigeria",
+   "L’Égypte",
+   "L’Éthiopie",
+   "L’Afrique du Sud"
+  ],
+  "contexte": "Il compte alors environ 34 millions d’habitants. C’est une fédération de trois régions, où dominent trois peuples : les Haoussas au nord, les Yorubas à l’ouest et les Ibos à l’est. Abubakar Tafawa Balewa est son premier chef de gouvernement. Il est tué lors d’un coup d’État en 1966.",
+  "carte": {
+   "pays": [
+    "NGA"
+   ],
+   "lieux": [
+    [
+     3.39,
+     6.45,
+     "Lagos"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "afrique-1960",
+    "texte": "Pourquoi cette année est-elle restée célèbre sur tout le continent ?"
+   },
+   {
+    "type": "apres",
+    "id": "nigeria-1966",
+    "texte": "Que devient son premier chef de gouvernement six ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "ghana-1957",
+    "texte": "Quelle colonie britannique voisine avait ouvert la voie trois ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "aba-1929",
+    "texte": "Quelle révolte avait déjà défié les Britanniques trente ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "nigeria-1999",
+    "texte": "Quarante ans plus tard, que retrouve enfin ce pays ?"
+   },
+   {
+    "type": "avant",
+    "id": "nigeria-1914",
+    "texte": "Comment ce pays aux nombreux peuples avait-il été formé ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Proclamation de l'indépendance du Nigeria",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/310",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Nigeria : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Nigeria_histoire/187409",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Colonie et protectorat du Nigeria",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Colonie_et_protectorat_du_Nigeria",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mur-1961",
   "annee": 1961,
   "periode": "1946-1968",
@@ -12390,6 +12974,7 @@
   "theme": "independances",
   "zone": "afrique",
   "niveau": 2,
+  "repere": true,
   "question": "Quel dirigeant du Congo, tout juste indépendant de la Belgique, est assassiné en janvier 1961 ?",
   "choix": [
    "Patrice Lumumba",
@@ -13314,6 +13899,7 @@
   "theme": "diplomatie",
   "zone": "afrique",
   "niveau": 3,
+  "repere": true,
   "question": "Dans quelle ville est créée l’Organisation de l’unité africaine, en mai 1963 ?",
   "choix": [
    "Addis-Abeba",
@@ -13344,6 +13930,21 @@
     "type": "avant",
     "id": "bandung",
     "texte": "Quelle rencontre avait déjà réuni l’Asie et l’Afrique ?"
+   },
+   {
+    "type": "avant",
+    "id": "kenya-1963",
+    "texte": "Quel pays rejoint les États indépendants quelques mois plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "haile-selassie-1930",
+    "texte": "Quel souverain avait donné à cette ville un rôle particulier en Afrique ?"
+   },
+   {
+    "type": "apres",
+    "id": "union-africaine-2002",
+    "texte": "Que devient cette organisation quarante ans plus tard ?"
    }
   ],
   "sources": [
@@ -13532,6 +14133,80 @@
     "titre": "Révolution blanche",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_blanche",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "kenya-1963",
+  "annee": 1963,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "afrique",
+  "niveau": 2,
+  "repere": true,
+  "question": "Qui dirige le Kenya au moment de son indépendance, en décembre 1963 ?",
+  "choix": [
+   "Jomo Kenyatta",
+   "Daniel arap Moi",
+   "Julius Nyerere",
+   "Wangari Maathai"
+  ],
+  "contexte": "Les Britanniques l’avaient emprisonné en 1952, en l’accusant à tort de diriger la révolte des Mau-Mau. Libéré en 1961, il devient Premier ministre, puis président en 1964. Il choisit l’économie de marché et reste au pouvoir jusqu’à sa mort, en 1978. Son fils Uhuru sera président de 2013 à 2022.",
+  "carte": {
+   "pays": [
+    "KEN"
+   ],
+   "lieux": [
+    [
+     36.82,
+     -1.29,
+     "Nairobi"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mau-mau",
+    "texte": "Quelle révolte avait précédé cette indépendance ?"
+   },
+   {
+    "type": "apres",
+    "id": "oua-1963",
+    "texte": "La même année, dans quelle ville les États africains s’étaient-ils unis ?"
+   },
+   {
+    "type": "apres",
+    "id": "ujamaa-1967",
+    "texte": "Quel chemin opposé choisit la Tanzanie voisine ?"
+   },
+   {
+    "type": "apres",
+    "id": "kenya-2007",
+    "texte": "Quelles tensions restent vives dans le pays quarante-quatre ans plus tard ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Proclamation de l'indépendance du Kenya",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/304",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Kamau Johnstone wa Ngengi dit Jomo Kenyatta",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Kamau_Johnstone_wa_Ngengi_dit_Jomo_Kenyatta/127293",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Jomo Kenyatta",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Jomo_Kenyatta",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -13809,6 +14484,80 @@
   ]
  },
  {
+  "id": "rivonia-1964",
+  "annee": 1964,
+  "periode": "1946-1968",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 2,
+  "repere": true,
+  "question": "À quelle peine Nelson Mandela est-il condamné en juin 1964, au procès de Rivonia ?",
+  "choix": [
+   "La prison à vie",
+   "La mort",
+   "L’exil en Zambie",
+   "Cinq ans de prison"
+  ],
+  "contexte": "Il est accusé de sabotage avec d’autres dirigeants de l’ANC, passé à la lutte armée après l’interdiction du mouvement. Il risque la mort et déclare qu’il est prêt à mourir pour une société libre et démocratique. Il est envoyé sur l’île de Robben Island. Il restera au total plus de 27 ans en prison.",
+  "carte": {
+   "pays": [
+    "ZAF"
+   ],
+   "lieux": [
+    [
+     28.19,
+     -25.75,
+     "Pretoria"
+    ],
+    [
+     18.37,
+     -33.81,
+     "Robben Island"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "sharpeville-1960",
+    "texte": "Quel massacre avait poussé l’ANC vers la lutte armée ?"
+   },
+   {
+    "type": "apres",
+    "id": "soweto-1976",
+    "texte": "Pendant qu’il est en prison, quelle jeunesse prend le relais ?"
+   },
+   {
+    "type": "apres",
+    "id": "mandela-liberation-1990",
+    "texte": "Quand et par qui sera-t-il libéré ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Trials and prisons chronology",
+    "editeur": "Fondation Nelson Mandela (en anglais)",
+    "url": "https://www.nelsonmandela.org/trials-and-prison-chronology",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "ANC sigle de African National Congress",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/ANC/105336",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Procès de Rivonia",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Rivonia",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mobutu-1965",
   "annee": 1965,
   "periode": "1946-1968",
@@ -13855,6 +14604,11 @@
     "type": "apres",
     "id": "m23-2025",
     "texte": "L’est du pays est-il en paix aujourd’hui ?"
+   },
+   {
+    "type": "apres",
+    "id": "nigeria-1966",
+    "texte": "Quel autre grand pays africain connaît un coup d’État deux mois plus tard ?"
    }
   ],
   "sources": [
@@ -14135,6 +14889,84 @@
   ]
  },
  {
+  "id": "nigeria-1966",
+  "annee": 1966,
+  "periode": "1946-1968",
+  "theme": "regimes",
+  "zone": "afrique",
+  "niveau": 3,
+  "question": "Qui est assassiné au Nigeria pendant le coup d’État militaire de janvier 1966 ?",
+  "choix": [
+   "Le Premier ministre Abubakar Tafawa Balewa",
+   "L’écrivain Wole Soyinka",
+   "Le gouverneur britannique",
+   "Le chef de l’armée"
+  ],
+  "contexte": "De jeunes officiers, mécontents du pouvoir civil, tuent aussi plusieurs autres dirigeants. Les officiers rebelles sont surtout des Ibos, et le général qui prend ensuite le pouvoir l’est aussi. Beaucoup de Nigérians du Nord y voient un complot. La même année, des Ibos du Nord sont massacrés.",
+  "carte": {
+   "pays": [
+    "NGA"
+   ],
+   "lieux": [
+    [
+     3.39,
+     6.45,
+     "Lagos"
+    ],
+    [
+     7.44,
+     10.52,
+     "Kaduna"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mobutu-1965",
+    "texte": "Au Congo, quel militaire venait de prendre le pouvoir ?"
+   },
+   {
+    "type": "apres",
+    "id": "biafra-1967",
+    "texte": "Quelle guerre suit ces massacres un an plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "nigeria-1960",
+    "texte": "Combien d’années l’indépendance avait-elle précédé ce coup de force ?"
+   },
+   {
+    "type": "apres",
+    "id": "nigeria-1999",
+    "texte": "Combien de temps les militaires vont-ils peser sur le pays ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Accession du général Johnson T.U. Aguiyi-Ironsi à la présidence du Nigeria",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/697",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Nigeria : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Nigeria_histoire/187409",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Coup d'État de 1966 au Nigeria",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1966_au_Nigeria",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "six-jours-1967",
   "annee": 1967,
   "periode": "1946-1968",
@@ -14276,6 +15108,7 @@
   "theme": "conflits",
   "zone": "afrique",
   "niveau": 2,
+  "repere": true,
   "question": "De quel pays le Biafra tente-t-il de se séparer, de 1967 à 1970 ?",
   "choix": [
    "Du Nigeria",
@@ -14306,6 +15139,16 @@
     "type": "apres",
     "id": "msf-1971",
     "texte": "Des médecins révoltés par cette guerre créent une organisation : laquelle ?"
+   },
+   {
+    "type": "avant",
+    "id": "nigeria-1914",
+    "texte": "Qui avait réuni ces régions dans un même pays, et pourquoi ?"
+   },
+   {
+    "type": "avant",
+    "id": "nigeria-1966",
+    "texte": "Quel coup de force avait déchiré le pays l’année précédente ?"
    }
   ],
   "sources": [
@@ -14575,6 +15418,72 @@
     "titre": "Loi Neuwirth",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Loi_Neuwirth",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "ujamaa-1967",
+  "annee": 1967,
+  "periode": "1946-1968",
+  "theme": "economie",
+  "zone": "afrique",
+  "niveau": 3,
+  "question": "Que veut dire « ujamaa », le nom du projet socialiste lancé en Tanzanie par Julius Nyerere en 1967 ?",
+  "choix": [
+   "La famille ou la fraternité, en swahili",
+   "La révolution, en arabe",
+   "La récolte, en zoulou",
+   "La liberté, en portugais"
+  ],
+  "contexte": "Avec la déclaration d’Arusha, Nyerere nationalise l’économie, développe l’école et regroupe les paysans dans des villages communautaires. Il veut un socialisme africain, proche de celui de la Chine mais indépendant. Il quitte volontairement le pouvoir en 1985.",
+  "carte": {
+   "pays": [
+    "TZA"
+   ],
+   "lieux": [
+    [
+     36.68,
+     -3.37,
+     "Arusha"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "kenya-1963",
+    "texte": "Chez son voisin kényan, qui avait choisi l’économie de marché ?"
+   },
+   {
+    "type": "apres",
+    "id": "amin-dada-1979",
+    "texte": "Quel dictateur voisin ce président fait-il chasser en 1979 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "grand-bond",
+    "texte": "En Chine, quel regroupement des paysans avait tourné au désastre ?"
+   },
+   {
+    "type": "apres",
+    "id": "sankara-1983",
+    "texte": "Quel autre dirigeant africain cherche ensuite une voie révolutionnaire ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Julius Kambarage Nyerere",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Julius_Kambarage_Nyerere/135801",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Ujamaa",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ujamaa",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -15148,6 +16057,11 @@
     "type": "apres",
     "id": "sadate-1981",
     "texte": "Quel successeur de Nasser change ensuite d’alliés ?"
+   },
+   {
+    "type": "apres",
+    "id": "barrage-nil-2011",
+    "texte": "Quel nouveau barrage inquiète ce pays quarante ans plus tard ?"
    }
   ],
   "sources": [
@@ -16168,6 +17082,7 @@
   "theme": "regimes",
   "zone": "afrique",
   "niveau": 3,
+  "repere": true,
   "question": "Quel empereur est renversé en Éthiopie en septembre 1974 ?",
   "choix": [
    "Hailé Sélassié",
@@ -16203,6 +17118,16 @@
     "type": "apres",
     "id": "erythree-1993",
     "texte": "Quelle région arrache son indépendance après des années de guerre ?"
+   },
+   {
+    "type": "avant",
+    "id": "haile-selassie-1930",
+    "texte": "Quand ce souverain était-il monté sur le trône ?"
+   },
+   {
+    "type": "apres",
+    "id": "ethiopie-1991",
+    "texte": "Dix-sept ans plus tard, comment finit ce régime militaire ?"
    }
   ],
   "sources": [
@@ -16580,6 +17505,11 @@
     "type": "avant",
     "id": "cuba-1959",
     "texte": "D’où venait le régime cubain engagé en Angola ?"
+   },
+   {
+    "type": "apres",
+    "id": "cuito-1988",
+    "texte": "Treize ans plus tard, quelle armée étrangère se bat toujours dans ce pays ?"
    }
   ],
   "sources": [
@@ -17004,6 +17934,7 @@
   "theme": "droits",
   "zone": "afrique",
   "niveau": 2,
+  "repere": true,
   "question": "Contre quelle langue imposée à l’école les élèves de Soweto manifestent-ils en juin 1976 ?",
   "choix": [
    "L’afrikaans",
@@ -17034,6 +17965,16 @@
     "type": "apres",
     "id": "mandela-de-klerk",
     "texte": "Qui négocie finalement la fin de l’apartheid ?"
+   },
+   {
+    "type": "avant",
+    "id": "rivonia-1964",
+    "texte": "Où se trouve alors le plus célèbre opposant au régime ?"
+   },
+   {
+    "type": "apres",
+    "id": "biko-1977",
+    "texte": "Que devient l’un des inspirateurs de cette jeunesse un an plus tard ?"
    }
   ],
   "sources": [
@@ -17230,6 +18171,62 @@
     "titre": "Traités Torrijos-Carter",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_Torrijos-Carter",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "biko-1977",
+  "annee": 1977,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Comment meurt le militant noir sud-africain Steve Biko, en septembre 1977 ?",
+  "choix": [
+   "En détention, battu par la police",
+   "Dans un accident d’avion",
+   "En exil à Londres",
+   "Pendant une grève de la faim"
+  ],
+  "contexte": "Il avait 30 ans et dirigeait le mouvement de la « Conscience noire ». Environ 20 000 personnes assistent à son enterrement. Le ministre de la Justice déclare que cette mort le « laisse froid ». L’ONU impose peu après un embargo sur les armes à destination de l’Afrique du Sud.",
+  "carte": {
+   "pays": [
+    "ZAF"
+   ],
+   "lieux": [
+    [
+     28.19,
+     -25.75,
+     "Pretoria"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "soweto-1976",
+    "texte": "Quelle révolte de lycéens ses idées avaient-elles nourrie ?"
+   },
+   {
+    "type": "apres",
+    "id": "verite-1996",
+    "texte": "Vingt ans plus tard, où ses policiers avouent-ils ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Stephen Bantu Biko",
+    "editeur": "South African History Online (en anglais)",
+    "url": "https://www.sahistory.org.za/people/stephen-bantu-biko",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Steve Biko",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Steve_Biko",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -17668,6 +18665,11 @@
     "type": "ailleurs",
     "id": "mobutu-1965",
     "texte": "Au Congo, comment un autre dictateur avait-il rebaptisé son pays ?"
+   },
+   {
+    "type": "avant",
+    "id": "ujamaa-1967",
+    "texte": "Quel projet portait le président qui l’a fait chasser ?"
    }
   ],
   "sources": [
@@ -18811,6 +19813,11 @@
     "type": "apres",
     "id": "niger-2023",
     "texte": "Le Sahel connaît encore des coups d’État : qui tombe au Niger ?"
+   },
+   {
+    "type": "avant",
+    "id": "ujamaa-1967",
+    "texte": "Quel président africain avait déjà cherché un socialisme à lui ?"
    }
   ],
   "sources": [
@@ -19040,6 +20047,11 @@
     "type": "avant",
     "id": "msf-1971",
     "texte": "Quelle organisation humanitaire était née treize ans plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "ethiopie-1991",
+    "texte": "Quel dictateur dirigeait le pays pendant cette catastrophe ?"
    }
   ],
   "sources": [
@@ -19168,6 +20180,11 @@
     "type": "ailleurs",
     "id": "rana-plaza-2013",
     "texte": "Au Bangladesh, que fabriquait-on dans l’immeuble effondré ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "saro-wiwa-1995",
+    "texte": "Au Nigeria, quelles entreprises un écrivain accuse-t-il dix ans plus tard ?"
    }
   ],
   "sources": [
@@ -20291,6 +21308,71 @@
   ]
  },
  {
+  "id": "cuito-1988",
+  "annee": 1988,
+  "periode": "1969-1991",
+  "theme": "conflits",
+  "zone": "afrique",
+  "niveau": 3,
+  "question": "Les soldats de quel pays aident l’armée angolaise contre l’Afrique du Sud à Cuito Cuanavale, en 1987-1988 ?",
+  "choix": [
+   "Cuba",
+   "La Chine",
+   "La France",
+   "Le Portugal"
+  ],
+  "contexte": "L’Angola est alors un champ de bataille de la guerre froide : l’URSS soutient le gouvernement, les États-Unis et l’Afrique du Sud soutiennent les rebelles de l’UNITA. Aucun camp ne l’emporte vraiment. Un accord signé en décembre 1988 prévoit le départ des troupes étrangères et l’indépendance de la Namibie.",
+  "debat": "Qui a gagné ? Cuba et l’ANC y voient une victoire qui a affaibli l’apartheid. D’anciens militaires sud-africains le contestent. D’autres récits parlent d’une bataille sans vainqueur.",
+  "carte": {
+   "pays": [
+    "AGO",
+    "ZAF",
+    "NAM",
+    "CUB"
+   ],
+   "lieux": [
+    [
+     19.17,
+     -15.16,
+     "Cuito Cuanavale"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "angola-1975",
+    "texte": "Comment cette guerre avait-elle commencé après l’indépendance ?"
+   },
+   {
+    "type": "apres",
+    "id": "namibie-1990",
+    "texte": "Quel nouveau pays naît de l’accord de paix ?"
+   },
+   {
+    "type": "avant",
+    "id": "cuba-1959",
+    "texte": "D’où venait la politique de cette armée si lointaine ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Battle of Cuito Cuanavale 1988",
+    "editeur": "South African History Online (en anglais)",
+    "url": "https://www.sahistory.org.za/article/battle-cuito-cuanavale-1988",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Bataille de Cuito Cuanavale",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cuito_Cuanavale",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "mur-de-berlin",
   "annee": 1989,
   "periode": "1969-1991",
@@ -20358,6 +21440,11 @@
     "type": "ailleurs",
     "id": "octobre-1988",
     "texte": "En Algérie, que change au même moment une nouvelle Constitution ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "mandela-liberation-1990",
+    "texte": "En Afrique du Sud, quel événement marque aussi la fin d’une époque, trois mois plus tard ?"
    }
   ],
   "sources": [
@@ -20814,6 +21901,11 @@
     "type": "avant",
     "id": "herero-namas-1904",
     "texte": "Quel génocide avait frappé ce pays au début du siècle ?"
+   },
+   {
+    "type": "avant",
+    "id": "cuito-1988",
+    "texte": "Quelle bataille avait conduit à cette indépendance ?"
    }
   ],
   "sources": [
@@ -20828,6 +21920,87 @@
     "titre": "Namibie",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Namibie",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "mandela-liberation-1990",
+  "annee": 1990,
+  "periode": "1969-1991",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 1,
+  "repere": true,
+  "question": "Qui sort de prison le 11 février 1990, en Afrique du Sud, après 27 ans de détention ?",
+  "choix": [
+   "Nelson Mandela",
+   "Desmond Tutu",
+   "Steve Biko",
+   "Frederik de Klerk"
+  ],
+  "contexte": "Le président Frederik de Klerk vient d’autoriser de nouveau l’ANC, interdit depuis trente ans. Les pressions internationales et la fin de la guerre froide ont pesé dans ce choix. La scène est retransmise dans le monde entier. Les dernières lois de l’apartheid sont abolies en 1991.",
+  "carte": {
+   "pays": [
+    "ZAF"
+   ],
+   "lieux": [
+    [
+     18.42,
+     -33.92,
+     "Le Cap"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "rivonia-1964",
+    "texte": "Pour quelle raison était-il en prison ?"
+   },
+   {
+    "type": "apres",
+    "id": "mandela-de-klerk",
+    "texte": "Trois ans plus tard, quel prix récompense cette négociation ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "mur-de-berlin",
+    "texte": "En Europe, quel autre symbole venait de tomber ?"
+   },
+   {
+    "type": "apres",
+    "id": "mandela-1994",
+    "texte": "Quatre ans plus tard, quelle élection tourne la page ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Libération de Nelson Mandela en Afrique du Sud",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1212",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Abolition des dernières lois ségrégationnistes en Afrique du Sud",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/172",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "ANC sigle de African National Congress",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/ANC/105336",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Nelson Mandela",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Nelson_Mandela",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -21008,6 +22181,80 @@
   ]
  },
  {
+  "id": "ethiopie-1991",
+  "annee": 1991,
+  "periode": "1969-1991",
+  "theme": "regimes",
+  "zone": "afrique",
+  "niveau": 3,
+  "repere": true,
+  "question": "Quel dictateur éthiopien s’enfuit au Zimbabwe en mai 1991 ?",
+  "choix": [
+   "Mengistu Haile Mariam",
+   "Idi Amin Dada",
+   "Haïlé Sélassié",
+   "Siad Barre"
+  ],
+  "contexte": "Cet officier marxiste, soutenu par l’URSS, gouvernait depuis 1977. Ses opposants avaient été massacrés pendant la « Terreur rouge » de 1977-1978. Affaibli par la famine et la guerre, il est vaincu par des rebelles du Tigré et d’Érythrée. L’Éthiopie le condamne pour génocide en 2006, mais le Zimbabwe refuse de le livrer.",
+  "carte": {
+   "pays": [
+    "ETH",
+    "ZWE",
+    "ERI"
+   ],
+   "lieux": [
+    [
+     38.75,
+     9.03,
+     "Addis-Abeba"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "famine-ethiopie",
+    "texte": "Quelle catastrophe son régime avait-il cachée au monde ?"
+   },
+   {
+    "type": "apres",
+    "id": "erythree-1993",
+    "texte": "Deux ans plus tard, quel pays naît de cette défaite ?"
+   },
+   {
+    "type": "avant",
+    "id": "ethiopie-1974",
+    "texte": "Quelle révolution avait amené les militaires au pouvoir ?"
+   },
+   {
+    "type": "apres",
+    "id": "barrage-nil-2011",
+    "texte": "Vingt ans après cette chute, quel projet géant lance l’Éthiopie ?"
+   },
+   {
+    "type": "apres",
+    "id": "tigre-2020",
+    "texte": "Trente ans plus tard, où la guerre reprend-elle ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Mengistu Hailé Mariam",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Mengistu_Hail%C3%A9_Mariam/132730",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Mengistu Haile Mariam",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mengistu_Haile_Mariam",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "algerie-1992",
   "annee": 1992,
   "periode": "1992-2008",
@@ -21147,6 +22394,11 @@
     "type": "apres",
     "id": "tunnel-1994",
     "texte": "Quel ouvrage relie bientôt deux de ses membres ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "union-africaine-2002",
+    "texte": "En Afrique, quelle organisation prend un nom semblable dix ans plus tard ?"
    }
   ],
   "sources": [
@@ -21198,6 +22450,11 @@
     "type": "apres",
     "id": "rwanda-1994",
     "texte": "Après cet échec, où le monde n’ose-t-il plus intervenir ?"
+   },
+   {
+    "type": "apres",
+    "id": "nairobi-1998",
+    "texte": "Quelques années plus tard, qui frappe les Américains dans les pays voisins ?"
    }
   ],
   "sources": [
@@ -21503,6 +22760,11 @@
     "type": "avant",
     "id": "apartheid-1948",
     "texte": "Que désignait le système que les deux hommes ont démantelé ?"
+   },
+   {
+    "type": "avant",
+    "id": "mandela-liberation-1990",
+    "texte": "Quel événement avait ouvert les négociations ?"
    }
   ],
   "sources": [
@@ -21696,6 +22958,11 @@
     "type": "apres",
     "id": "tigre-2020",
     "texte": "Ce pays entre en guerre aux côtés de quel Premier ministre ?"
+   },
+   {
+    "type": "avant",
+    "id": "ethiopie-1991",
+    "texte": "Quelle chute avait ouvert la voie à cette indépendance ?"
    }
   ],
   "sources": [
@@ -21834,6 +23101,7 @@
   "theme": "droits",
   "zone": "afrique",
   "niveau": 1,
+  "repere": true,
   "question": "Dans quel pays un génocide vise-t-il les Tutsi, d’avril à juillet 1994 ?",
   "choix": [
    "Le Rwanda",
@@ -21879,6 +23147,16 @@
     "type": "apres",
     "id": "m23-2025",
     "texte": "La guerre a débordé au Congo : quelle ville tombe en 2025 ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "verite-1996",
+    "texte": "En Afrique du Sud, comment tente-t-on au même moment de faire la paix avec le passé ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "kenya-2007",
+    "texte": "Au Kenya, qu’est-ce qui réveille la peur d’un drame semblable ?"
    }
   ],
   "sources": [
@@ -21978,6 +23256,7 @@
   "theme": "droits",
   "zone": "afrique",
   "niveau": 1,
+  "repere": true,
   "question": "Pourquoi l’élection d’avril 1994 est-elle historique en Afrique du Sud ?",
   "choix": [
    "Tous les habitants peuvent voter, quelle que soit leur couleur",
@@ -22006,6 +23285,31 @@
     "type": "avant",
     "id": "anc-1912",
     "texte": "D’où vient l’ANC, le parti de Mandela ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "nigeria-1999",
+    "texte": "Au Nigeria, quelle page politique se tourne cinq ans plus tard ?"
+   },
+   {
+    "type": "avant",
+    "id": "charte-liberte-1955",
+    "texte": "Quel texte avait annoncé ce programme quarante ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "mandela-liberation-1990",
+    "texte": "Quel jour célèbre avait rendu cette élection possible ?"
+   },
+   {
+    "type": "apres",
+    "id": "rugby-1995",
+    "texte": "Un an plus tard, comment le nouveau président se sert-il du sport pour unir le pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "verite-1996",
+    "texte": "Deux ans plus tard, comment le pays juge-t-il les crimes du passé ?"
    }
   ],
   "sources": [
@@ -22521,6 +23825,130 @@
   ]
  },
  {
+  "id": "saro-wiwa-1995",
+  "annee": 1995,
+  "periode": "1992-2008",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Que dénonçait l’écrivain nigérian Ken Saro-Wiwa, pendu par le régime militaire en novembre 1995 ?",
+  "choix": [
+   "La pollution du delta du Niger par le pétrole",
+   "La guerre du Biafra",
+   "Le trafic d’ivoire",
+   "La censure des films"
+  ],
+  "contexte": "Il défendait les Ogonis, un peuple du sud du pays, et accusait des compagnies comme Shell. Huit autres militants sont exécutés avec lui. Le Commonwealth suspend aussitôt le Nigeria. En 2009, Shell verse 15,5 millions de dollars pour mettre fin à un procès intenté par les familles des victimes.",
+  "carte": {
+   "pays": [
+    "NGA"
+   ],
+   "lieux": [
+    [
+     7.01,
+     4.78,
+     "Port Harcourt"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "apres",
+    "id": "nigeria-1999",
+    "texte": "Quatre ans plus tard, qu’arrive-t-il à ce régime militaire ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "bhopal-1984",
+    "texte": "En Inde, quelle usine avait déjà mis en cause une grande entreprise étrangère ?"
+   },
+   {
+    "type": "apres",
+    "id": "maathai-2004",
+    "texte": "Au Kenya, quelle militante reçoit bientôt un prix Nobel ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Nigeria : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Nigeria_histoire/187409",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Ken Saro-Wiwa / Movement for the Survival of the Ogoni People",
+    "editeur": "Right Livelihood (en anglais)",
+    "url": "https://rightlivelihood.org/the-change-makers/find-a-laureate/ken-saro-wiwa/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Ken Saro-Wiwa",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ken_Saro-Wiwa",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "rugby-1995",
+  "annee": 1995,
+  "periode": "1992-2008",
+  "theme": "regimes",
+  "zone": "afrique",
+  "niveau": 1,
+  "question": "Quel maillot Nelson Mandela porte-t-il le 24 juin 1995 pour remettre la Coupe du monde de rugby ?",
+  "choix": [
+   "Celui des Springboks, l’équipe sud-africaine",
+   "Celui des All Blacks",
+   "Celui de l’ANC",
+   "Celui des Lions britanniques"
+  ],
+  "contexte": "Cette équipe presque entièrement blanche était un symbole de l’apartheid. Le président, élu un an plus tôt, veut en faire celle de tout le pays. Elle bat la Nouvelle-Zélande 15 à 12 après prolongation. Clint Eastwood en a tiré le film « Invictus ».",
+  "carte": {
+   "pays": [
+    "ZAF"
+   ],
+   "lieux": [
+    [
+     28.06,
+     -26.2,
+     "Johannesburg"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "mandela-1994",
+    "texte": "Un an plus tôt, quelle élection avait changé le pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "verite-1996",
+    "texte": "L’année suivante, comment le pays affronte-t-il son passé ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Conquête de la Coupe du monde de rugby par l'Afrique du Sud",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/1253",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Coupe du monde de rugby à XV 1995",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV_1995",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "talibans-1996",
   "annee": 1996,
   "periode": "1992-2008",
@@ -22642,6 +24070,86 @@
     "titre": "Guerre civile guatémaltèque",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Guerre_civile_guat%C3%A9malt%C3%A8que",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "verite-1996",
+  "annee": 1996,
+  "periode": "1992-2008",
+  "theme": "droits",
+  "zone": "afrique",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que peuvent obtenir les auteurs de crimes de l’apartheid s’ils avouent tout devant la commission Vérité et Réconciliation ?",
+  "choix": [
+   "L’amnistie",
+   "Une pension",
+   "Un poste dans la police",
+   "L’exil en Europe"
+  ],
+  "contexte": "La commission commence ses auditions en 1996, sous la présidence de l’archevêque Desmond Tutu. Plus de 20 000 victimes témoignent. Elle examine aussi les violences commises par les mouvements de libération. Seules 879 amnisties sont accordées, sur 7 112 demandes.",
+  "debat": "Pour ses défenseurs, elle a évité la vengeance et fait connaître la vérité. D’autres lui reprochent d’avoir laissé des criminels sans procès, alors que certains anciens dirigeants n’exprimaient aucun remords.",
+  "carte": {
+   "pays": [
+    "ZAF"
+   ],
+   "lieux": [
+    [
+     18.42,
+     -33.92,
+     "Le Cap"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "rugby-1995",
+    "texte": "Quel moment de fête avait déjà rapproché Noirs et Blancs ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "rwanda-1994",
+    "texte": "Quel autre pays africain doit juger un crime de masse au même moment ?"
+   },
+   {
+    "type": "avant",
+    "id": "mandela-1994",
+    "texte": "Quel changement politique avait rendu ce travail possible ?"
+   },
+   {
+    "type": "avant",
+    "id": "biko-1977",
+    "texte": "Quelle mort célèbre cette commission doit-elle éclaircir ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "nuremberg-1945",
+    "texte": "Après 1945, quel choix opposé les Alliés avaient-ils fait envers les criminels nazis ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Commission Vérité et Réconciliation 19952001 en anglais Truth and Reconciliation Commission",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Commission_V%C3%A9rit%C3%A9_et_R%C3%A9conciliation/185922",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Truth and Reconciliation Commission",
+    "editeur": "Ministère sud-africain de la Justice (en anglais)",
+    "url": "https://www.justice.gov.za/trc/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Commission de la vérité et de la réconciliation (Afrique du Sud)",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Commission_de_la_v%C3%A9rit%C3%A9_et_de_la_r%C3%A9conciliation_(Afrique_du_Sud)",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -23150,6 +24658,73 @@
   ]
  },
  {
+  "id": "nairobi-1998",
+  "annee": 1998,
+  "periode": "1992-2008",
+  "theme": "conflits",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Quelle organisation attaque les ambassades américaines de Nairobi et Dar es Salaam, le 7 août 1998 ?",
+  "choix": [
+   "Al-Qaïda",
+   "Boko Haram",
+   "L’État islamique",
+   "Les Chebabs somaliens"
+  ],
+  "contexte": "Deux camions piégés explosent presque en même temps au Kenya et en Tanzanie. On compte plus de 200 morts, surtout des Kényans, et des milliers de blessés. Oussama Ben Laden devient alors l’un des hommes les plus recherchés par les États-Unis.",
+  "carte": {
+   "pays": [
+    "KEN",
+    "TZA"
+   ],
+   "lieux": [
+    [
+     36.82,
+     -1.29,
+     "Nairobi"
+    ],
+    [
+     39.28,
+     -6.8,
+     "Dar es Salaam"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "somalie-1992",
+    "texte": "Pourquoi l’armée américaine était-elle déjà intervenue dans la région ?"
+   },
+   {
+    "type": "apres",
+    "id": "onze-septembre",
+    "texte": "Trois ans plus tard, où cette organisation frappe-t-elle les États-Unis ?"
+   },
+   {
+    "type": "apres",
+    "id": "ben-laden-2011",
+    "texte": "Où son chef est-il finalement retrouvé ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "The August 7, 1998, East Africa Embassy Bombings",
+    "editeur": "Musée national de la diplomatie américaine (en anglais)",
+    "url": "https://diplomacy.state.gov/the-august-7-1998-east-africa-embassy-bombings/",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Attentats des ambassades américaines en Afrique du 7 août 1998",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Attentats_des_ambassades_am%C3%A9ricaines_en_Afrique_du_7_ao%C3%BBt_1998",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "poutine-1999",
   "annee": 1999,
   "periode": "1992-2008",
@@ -23220,6 +24795,85 @@
     "titre": "Vladimir Poutine",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Vladimir_Poutine",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "nigeria-1999",
+  "annee": 1999,
+  "periode": "1992-2008",
+  "theme": "regimes",
+  "zone": "afrique",
+  "niveau": 2,
+  "repere": true,
+  "question": "Que marque l’arrivée d’Olusegun Obasanjo à la présidence du Nigeria, en mai 1999 ?",
+  "choix": [
+   "Le retour d’un pouvoir civil après des années de dictature",
+   "Le début d’un régime militaire",
+   "La fin de la guerre du Biafra",
+   "L’indépendance du pays"
+  ],
+  "contexte": "Cet ancien général avait déjà dirigé le pays de 1976 à 1979, avant de rendre le pouvoir aux civils. Le dictateur Sani Abacha l’avait ensuite fait emprisonner en 1995. Abacha meurt en 1998 et son successeur organise des élections, qu’Obasanjo gagne avec près de 63 % des voix.",
+  "carte": {
+   "pays": [
+    "NGA"
+   ],
+   "lieux": [
+    [
+     7.49,
+     9.06,
+     "Abuja"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "saro-wiwa-1995",
+    "texte": "Quel crime de la dictature avait choqué le monde ?"
+   },
+   {
+    "type": "apres",
+    "id": "chibok-2014",
+    "texte": "Quelle menace grandit ensuite dans le nord-est du pays ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "mandela-1994",
+    "texte": "En Afrique du Sud, quelle élection venait de tout changer ?"
+   },
+   {
+    "type": "avant",
+    "id": "nigeria-1966",
+    "texte": "Quand les militaires étaient-ils entrés en politique pour la première fois ?"
+   },
+   {
+    "type": "avant",
+    "id": "nigeria-1960",
+    "texte": "Quand cet État avait-il eu son premier gouvernement civil ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Assermentation d'Olusegun Obasanjo à la présidence du Nigeria",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/700",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Nigeria : histoire",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Nigeria_histoire/187409",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Olusegun Obasanjo",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Olusegun_Obasanjo",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -23436,6 +25090,11 @@
     "type": "apres",
     "id": "kaboul-2021",
     "texte": "Vingt ans de guerre en Afghanistan pour quel résultat ?"
+   },
+   {
+    "type": "avant",
+    "id": "nairobi-1998",
+    "texte": "Où cette organisation avait-elle déjà frappé les Américains trois ans plus tôt ?"
    }
   ],
   "sources": [
@@ -23692,6 +25351,80 @@
   ]
  },
  {
+  "id": "union-africaine-2002",
+  "annee": 2002,
+  "periode": "1992-2008",
+  "theme": "diplomatie",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Quelle organisation remplace l’Organisation de l’unité africaine en juillet 2002 ?",
+  "choix": [
+   "L’Union africaine",
+   "La Ligue arabe",
+   "Le Commonwealth",
+   "La Communauté française"
+  ],
+  "contexte": "Elle est lancée à Durban, en Afrique du Sud, et garde son siège à Addis-Abeba. Le Libyen Mouammar Kadhafi avait relancé l’idée d’une Afrique plus unie. Elle compte 55 États membres en 2026 et s’occupe notamment de paix, de commerce et de développement.",
+  "carte": {
+   "pays": [
+    "ZAF",
+    "ETH"
+   ],
+   "lieux": [
+    [
+     31.02,
+     -29.86,
+     "Durban"
+    ],
+    [
+     38.75,
+     9.03,
+     "Addis-Abeba"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "oua-1963",
+    "texte": "Où et quand cette unité avait-elle commencé ?"
+   },
+   {
+    "type": "apres",
+    "id": "darfour-2003",
+    "texte": "Quelle guerre met vite à l’épreuve ses premiers soldats de la paix ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "maastricht-1992",
+    "texte": "En Europe, que crée un traité signé dix ans plus tôt ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "About the African Union",
+    "editeur": "Union africaine (en anglais)",
+    "url": "https://au.int/en/overview",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "UA sigle de Union africaine de 1963 à 2002 Organisation de l'unité africaine",
+    "editeur": "Encyclopédie Larousse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/UA/147777",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Union africaine",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Union_africaine",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "irak-2003",
   "annee": 2003,
   "periode": "1992-2008",
@@ -23871,6 +25604,11 @@
     "type": "apres",
     "id": "soudan-2023",
     "texte": "Vingt ans plus tard, qui se fait la guerre au Soudan ?"
+   },
+   {
+    "type": "avant",
+    "id": "union-africaine-2002",
+    "texte": "Quelle jeune organisation africaine tente d’abord de protéger les civils ?"
    }
   ],
   "sources": [
@@ -24086,6 +25824,16 @@
     "type": "ailleurs",
     "id": "sirleaf-2006",
     "texte": "Quel pays africain élit une future prix Nobel de la paix ?"
+   },
+   {
+    "type": "avant",
+    "id": "saro-wiwa-1995",
+    "texte": "Au Nigeria, quel défenseur de l’environnement avait payé son combat de sa vie ?"
+   },
+   {
+    "type": "apres",
+    "id": "kenya-2007",
+    "texte": "Quelle crise frappe son pays trois ans plus tard ?"
    }
   ],
   "sources": [
@@ -24835,6 +26583,79 @@
   ]
  },
  {
+  "id": "kenya-2007",
+  "annee": 2007,
+  "periode": "1992-2008",
+  "theme": "conflits",
+  "zone": "afrique",
+  "niveau": 3,
+  "question": "Qu’est-ce qui déclenche les violences qui font plus de 1 000 morts au Kenya, fin 2007 et début 2008 ?",
+  "choix": [
+   "Une élection présidentielle contestée",
+   "Une hausse du prix du pain",
+   "Une attaque venue de Somalie",
+   "La mort du président"
+  ],
+  "contexte": "Le président Mwai Kibaki est déclaré vainqueur de peu, et son rival Raila Odinga dénonce des fraudes. Les violences opposent des groupes ethniques, sur fond de vieux conflits de terres. Jusqu’à 500 000 personnes fuient. L’ancien chef de l’ONU Kofi Annan obtient un partage du pouvoir en février 2008.",
+  "carte": {
+   "pays": [
+    "KEN"
+   ],
+   "lieux": [
+    [
+     36.82,
+     -1.29,
+     "Nairobi"
+    ],
+    [
+     35.27,
+     0.52,
+     "Eldoret"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "maathai-2004",
+    "texte": "Trois ans plus tôt, quelle Kényane recevait le Nobel de la paix ?"
+   },
+   {
+    "type": "ailleurs",
+    "id": "rwanda-1994",
+    "texte": "Quel pays de la région avait connu le pire, treize ans plus tôt ?"
+   },
+   {
+    "type": "avant",
+    "id": "kenya-1963",
+    "texte": "Quel dirigeant avait façonné le pays à l’indépendance ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Signature d'un accord de paix au Kenya",
+    "editeur": "Perspective Monde, Université de Sherbrooke",
+    "url": "https://perspective.usherbrooke.ca/bilan/servlet/BMEve/954",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Ballots to Bullets, Organized Political Violence and Kenya’s Crisis of Governance",
+    "editeur": "Human Rights Watch (en anglais)",
+    "url": "https://www.hrw.org/report/2008/03/16/ballots-bullets/organized-political-violence-and-kenyas-crisis-governance",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Élections générales kényanes de 2007",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_k%C3%A9nyanes_de_2007",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "lehman-brothers",
   "annee": 2008,
   "periode": "1992-2008",
@@ -25287,6 +27108,7 @@
   "theme": "independances",
   "zone": "afrique",
   "niveau": 2,
+  "repere": true,
   "question": "Quel État africain devient indépendant le 9 juillet 2011 ?",
   "choix": [
    "Le Soudan du Sud",
@@ -25679,6 +27501,11 @@
     "type": "avant",
     "id": "onze-septembre",
     "texte": "Quels attentats lui reprochait-on ?"
+   },
+   {
+    "type": "avant",
+    "id": "nairobi-1998",
+    "texte": "Quel attentat l’avait rendu célèbre dans le monde ?"
    }
   ],
   "sources": [
@@ -25758,6 +27585,69 @@
     "titre": "Attentats d'Oslo et d'Utøya",
     "editeur": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Attentats_d'Oslo_et_d'Ut%C3%B8ya",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "barrage-nil-2011",
+  "annee": 2011,
+  "periode": "2009-",
+  "theme": "economie",
+  "zone": "afrique",
+  "niveau": 2,
+  "question": "Quel pays s’inquiète le plus du grand barrage de la Renaissance, construit par l’Éthiopie sur le Nil Bleu ?",
+  "choix": [
+   "L’Égypte",
+   "Le Kenya",
+   "La Libye",
+   "L’Afrique du Sud"
+  ],
+  "contexte": "Le projet est annoncé en mars 2011. Le pays situé en aval dépend du Nil pour environ 90 % de son eau douce et craint d’en manquer. L’Éthiopie, elle, veut produire de l’électricité pour se développer. Le barrage, le plus puissant d’Afrique, est inauguré en septembre 2025, sans accord entre les pays.",
+  "carte": {
+   "pays": [
+    "ETH",
+    "EGY",
+    "SDN"
+   ],
+   "lieux": [
+    [
+     35.09,
+     11.21,
+     "Barrage de la Renaissance"
+    ],
+    [
+     31.24,
+     30.04,
+     "Le Caire"
+    ]
+   ]
+  },
+  "liens": [
+   {
+    "type": "avant",
+    "id": "ethiopie-1991",
+    "texte": "Quel régime avait ruiné le pays qui lance ce chantier ?"
+   },
+   {
+    "type": "avant",
+    "id": "assouan-1970",
+    "texte": "Quel autre barrage géant avait déjà changé la vie du fleuve ?"
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Ethiopia inaugurates Africa’s largest hydroelectric dam",
+    "editeur": "Vatican News (en anglais)",
+    "url": "https://www.vaticannews.va/en/world/news/2025-09/ethiopia-inaugurates-africa-s-largest-hydroelectric-dam.html",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Grand barrage de la Renaissance",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Grand_barrage_de_la_Renaissance",
     "verification": "page",
     "consulte": "2026-12-27"
    }
@@ -26350,6 +28240,11 @@
     "type": "ailleurs",
     "id": "malala-2014",
     "texte": "Au Pakistan, pour quelle cause se bat Malala ?"
+   },
+   {
+    "type": "avant",
+    "id": "nigeria-1999",
+    "texte": "Quel régime politique avait retrouvé le pays quinze ans plus tôt ?"
    }
   ],
   "sources": [
@@ -27586,6 +29481,11 @@
     "type": "avant",
     "id": "famine-ethiopie",
     "texte": "Quel drame avait déjà touché cette région ?"
+   },
+   {
+    "type": "avant",
+    "id": "ethiopie-1991",
+    "texte": "Contre qui les rebelles de cette région s’étaient-ils déjà battus ?"
    }
   ],
   "sources": [
