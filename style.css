@@ -119,10 +119,16 @@ details.filtre summary span{font-weight:400;color:var(--doux);text-align:right}
 .ciel.recul .zone{fill:#b9d3d8;stroke:#09242d;stroke-width:calc(4px*var(--recul));paint-order:stroke}
 .ciel.recul .an{font-size:max(30px,calc(11px*var(--recul)))}
 .ciel.recul .coeur-an{font-size:18px}
-.ciel .branche{stroke:#24505d;stroke-width:3}
-.ciel .lien{fill:none;stroke:#3f7785;stroke-width:2.5}
-.ciel .demi{stroke:#8d7a48}
-.ciel .vif{stroke:#f4b23c;stroke-width:4.5}
+.ciel .secteur{fill:#0b2932}
+.ciel .secteur.s1{fill:#0e303a}
+.ciel .secteur.s2{fill:#0c2c36}
+.ciel .branche{fill:none;stroke:#4d8794;stroke-width:4}
+.ciel .greffe{stroke:#23505d;stroke-width:3}
+.ciel .demi{stroke:#a58d4f}
+.ciel .vif{stroke:#f4b23c;stroke-width:6}
+.ciel .lien{fill:none;stroke:#fff;stroke-width:3.5}
+.ciel.choix-fait .branche{opacity:.3}
+.ciel.choix-fait .noeud:not(.choisi,.voisin){opacity:.35}
 .ciel .coeur{fill:#0e3440;stroke:#a9c8cc;stroke-width:3}
 .ciel .coeur-an{stroke:none;fill:#e6f0f0}
 .noeud{outline:none}

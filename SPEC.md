@@ -56,8 +56,10 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Écart assumé avec Natural Earth : la Crimée est dessinée avec l'Ukraine, comme dans la résolution 68/262 de l'Assemblée générale de l'ONU. Le Sahara occidental, la Palestine, le Kosovo, Taïwan, le Somaliland et Chypre du Nord ont leur propre tracé, sans que le jeu prenne position sur leur statut.
 
 ## L'arbre (`arbre.js`)
-- Distance au centre = époque ; secteur = zone du monde ; traits fins = branche de la zone ; courbes = `liens`. Plus une question a de liens, plus elle est grosse.
-- Une question liée à la zone voisine se place dans la moitié du secteur qui touche cette zone : les histoires communes, comme celle de l'Europe et de l'Afrique du Nord, se rejoignent à la frontière.
+- Demande d'Apolline (27/12/2026) : un arbre lisible, pas un enchevêtrement. On ne montre donc pas tous les liens en même temps.
+- Distance au centre = époque ; secteur = zone du monde. Plus une question a de liens, plus elle est grosse.
+- Au repos, une seule branche par question. Trait net : question liée, plus ancienne, de la même zone. Trait discret : aucune question liée plus ancienne dans la zone, elle pousse sur une question voisine.
+- Quand on touche une question, tous ses `liens` apparaissent en blanc, y compris vers les autres zones, et le reste s'efface.
 - États : à découvrir, à portée (liée à une question réussie), réussie, à revoir. Un trait s'allume quand ses deux bouts sont réussis.
 - La fiche d'une question réussie montre le contexte et les questions liées, comme juste après une réponse.
 - Aucune question n'est verrouillée. L'année et l'énoncé d'une question jamais vue ne sont pas montrés : l'année peut être la réponse.
