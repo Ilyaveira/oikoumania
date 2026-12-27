@@ -26,5 +26,19 @@ for(const q of Q){
     if(!/^\d{4}-\d{2}-\d{2}$/.test(s.consulte??''))e('date consulte AAAA-MM-JJ attendue');
   }
 }
+for(const q of Q)if('liens'in q){
+  const e=m=>err.push(`${q.id} : ${m}`);
+  if(!Array.isArray(q.liens)||!q.liens.length){e('liens vide');continue}
+  if(new Set(q.liens.map(l=>l.id)).size!==q.liens.length)e('deux liens vers la même question');
+  for(const l of q.liens){
+    if(!ids.has(l.id))e(`lien vers une question absente (${l.id})`);
+    if(l.id===q.id)e('lien vers elle-même');
+    if(!['avant','comprendre','apres'].includes(l.type))e(`type de lien inconnu (${l.type})`);
+    if(!texte(l.texte))e('lien sans texte');
+    // Le texte du lien ne doit pas donner la réponse de la question visée.
+    const cible=Q.find(x=>x.id===l.id)?.choix[0].replace(/^(Le|La|Les|L’)\s?/,'');
+    if(cible&&l.texte?.toLowerCase().includes(cible.toLowerCase()))e(`le lien vers ${l.id} donne la réponse`);
+  }
+}
 if(err.length){console.error(`${err.length} erreur(s) :\n- ${err.join('\n- ')}`);process.exit(1)}
-console.log(`${Q.length} questions valides.`);
+console.log(`${Q.length} questions valides, dont ${Q.filter(q=>!q.liens).length} sans question liée.`);

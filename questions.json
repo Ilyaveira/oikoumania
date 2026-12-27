@@ -47,6 +47,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "comprendre",
+    "id": "suez-nasser",
+    "texte": "Quel autre canal provoque une crise internationale ?"
+   }
   ]
  },
  {
@@ -80,6 +87,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "rwanda-1994",
+    "texte": "Quel génocide frappe l’Afrique à la fin du siècle ?"
+   }
   ]
  },
  {
@@ -104,6 +118,120 @@
     "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "chine-republique",
+    "texte": "Que devient la Chine, affaiblie par ce conflit ?"
+   }
+  ]
+ },
+ {
+  "id": "bengale-1905",
+  "annee": 1905,
+  "periode": "1901-1918",
+  "theme": "independances",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "En 1905, quelle grande province de l’Inde britannique le vice-roi Curzon coupe-t-il en deux ?",
+  "choix": [
+   "Le Bengale",
+   "Le Pendjab",
+   "Le Gujarat",
+   "Le Cachemire"
+  ],
+  "contexte": "Curzon invoque l’efficacité administrative : avec 78,5 millions d’habitants, c’est la province la plus peuplée. Mais la nouvelle frontière sépare un Est surtout musulman d’un Ouest surtout hindou. Face aux protestations et aux émeutes, Londres réunifie la province en 1911. L’épisode pousse aussi des musulmans à s’organiser politiquement : la Ligue musulmane est fondée en 1906.",
+  "debat": "Les autorités présentent une mesure administrative. Beaucoup d’Indiens y voient alors une politique de « diviser pour régner ».",
+  "sources": [
+   {
+    "titre": "Partition of Bengal (1905)",
+    "editeur": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Partition des Indes",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Partition_des_Indes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "electorats-1909",
+    "texte": "Qu’obtiennent ensuite les responsables musulmans ?"
+   },
+   {
+    "type": "apres",
+    "id": "partition-indes",
+    "texte": "Comment les Indes sont-elles partagées en 1947 ?"
+   },
+   {
+    "type": "apres",
+    "id": "famine-bengale",
+    "texte": "Quel drame frappe une région des Indes pendant la guerre ?"
+   }
+  ]
+ },
+ {
+  "id": "electorats-1909",
+  "annee": 1909,
+  "periode": "1901-1918",
+  "theme": "regimes",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "Que prévoit la réforme britannique de 1909 pour les musulmans des Indes ?",
+  "choix": [
+   "Des électorats séparés de ceux des autres Indiens",
+   "Un État indépendant",
+   "L’interdiction de voter",
+   "Une armée distincte"
+  ],
+  "contexte": "Les électeurs musulmans choisissent désormais leurs propres représentants dans les conseils créés par les Britanniques. La religion devient ainsi une catégorie électorale. L’idée d’un État séparé n’émerge que plus tard, dans les années 1930.",
+  "debat": "Le Congrès national indien y voit une politique britannique de « diviser pour régner ». Mais la mesure répond aussi à une demande de responsables musulmans, présentée au vice-roi en 1906, par crainte d’être dominés par la majorité hindoue.",
+  "sources": [
+   {
+    "titre": "Indian Councils Act 1909",
+    "editeur": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1909",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Partition of India",
+    "editeur": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Partition_of_India",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Partition des Indes",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Partition_des_Indes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "bengale-1905",
+    "texte": "Quelle décision de 1905 avait attisé les tensions ?"
+   },
+   {
+    "type": "apres",
+    "id": "marche-du-sel",
+    "texte": "Comment Gandhi défie-t-il les Britanniques ?"
+   },
+   {
+    "type": "apres",
+    "id": "calcutta-1946",
+    "texte": "Quand la tension devient-elle meurtrière ?"
    }
   ]
  },
@@ -155,6 +283,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "guerre-russo-japonaise",
+    "texte": "Quelle guerre avait affaibli la dynastie Qing ?"
+   }
   ]
  },
  {
@@ -180,6 +315,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "sdn-etats-unis",
+    "texte": "Quelle organisation naît après la guerre pour préserver la paix ?"
+   }
   ]
  },
  {
@@ -204,6 +346,18 @@
     "url": "https://history.state.gov/milestones/1914-1920/league",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "ethiopie-1935",
+    "texte": "Quelle invasion révèle l’impuissance de la SDN ?"
+   },
+   {
+    "type": "apres",
+    "id": "charte-onu",
+    "texte": "Comment naît l’organisation qui lui succède ?"
    }
   ]
  },
@@ -255,6 +409,18 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "bretton-woods",
+    "texte": "Comment réorganise-t-on l’économie mondiale en 1944 ?"
+   },
+   {
+    "type": "apres",
+    "id": "lehman-brothers",
+    "texte": "Quelle faillite marque la crise de 2008 ?"
+   }
   ]
  },
  {
@@ -279,6 +445,18 @@
     "url": "https://fr.wikipedia.org/wiki/Marche_du_sel",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "partition-indes",
+    "texte": "Comment l’indépendance se fait-elle ?"
+   },
+   {
+    "type": "apres",
+    "id": "retrait-britannique-1947",
+    "texte": "Dans quelles conditions les Britanniques partent-ils ?"
    }
   ]
  },
@@ -330,6 +508,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "sdn-etats-unis",
+    "texte": "Qui manquait à la SDN pour faire respecter la paix ?"
+   }
   ]
  },
  {
@@ -355,6 +540,18 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "comprendre",
+    "id": "guadalcanal",
+    "texte": "Où se battent alors Américains et Japonais ?"
+   },
+   {
+    "type": "apres",
+    "id": "king-nobel",
+    "texte": "Qui incarne plus tard la lutte pour les droits civiques ?"
+   }
   ]
  },
  {
@@ -379,6 +576,13 @@
     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Guadalcanal",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "hiroshima",
+    "texte": "Comment se termine la guerre contre le Japon ?"
    }
   ]
  },
@@ -438,6 +642,18 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "calcutta-1946",
+    "texte": "Quelles violences suivent, trois ans plus tard ?"
+   },
+   {
+    "type": "apres",
+    "id": "partition-indes",
+    "texte": "Que deviennent les Indes après la guerre ?"
+   }
   ]
  },
  {
@@ -463,6 +679,18 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "krach-1929",
+    "texte": "Quelle crise avait précédé la guerre ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "charte-onu",
+    "texte": "Où prépare-t-on la future ONU ?"
+   }
   ]
  },
  {
@@ -487,6 +715,18 @@
     "url": "https://history.state.gov/milestones/1937-1945/un",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "sdn-etats-unis",
+    "texte": "Pourquoi la SDN était-elle affaiblie dès le départ ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "bretton-woods",
+    "texte": "Et pour l’économie, quelles institutions crée-t-on ?"
    }
   ]
  },
@@ -521,6 +761,68 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "guadalcanal",
+    "texte": "Où avait commencé l’offensive alliée contre le Japon ?"
+   },
+   {
+    "type": "apres",
+    "id": "missiles-turquie",
+    "texte": "Quand frôle-t-on une guerre nucléaire ?"
+   }
+  ]
+ },
+ {
+  "id": "calcutta-1946",
+  "annee": 1946,
+  "periode": "1946-1968",
+  "theme": "conflits",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "En août 1946, un an avant la partition, dans quelle ville des émeutes entre hindous et musulmans font-elles des milliers de morts ?",
+  "choix": [
+   "Calcutta",
+   "Bombay",
+   "Delhi",
+   "Madras"
+  ],
+  "contexte": "La Ligue musulmane appelle le 16 août à une « journée d’action directe » pour obtenir un État séparé. En trois jours, les violences tuent au moins 4 000 personnes, et jusqu’à 10 000 selon d’autres estimations. Elles gagnent ensuite d’autres régions, comme le Bihar et le Pendjab.",
+  "debat": "Les responsabilités sont disputées. Les Britanniques et le Congrès accusent la Ligue musulmane et son chef, Jinnah, d’avoir attisé la colère. D’autres récits renvoient les deux communautés dos à dos.",
+  "sources": [
+   {
+    "titre": "Direct Action Day",
+    "editeur": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Direct_Action_Day",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Partition des Indes",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Partition_des_Indes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "partition-indes",
+    "texte": "Sur quoi débouchent ces violences ?"
+   },
+   {
+    "type": "apres",
+    "id": "retrait-britannique-1947",
+    "texte": "Comment réagissent les Britanniques ?"
+   },
+   {
+    "type": "avant",
+    "id": "electorats-1909",
+    "texte": "D’où vient la séparation politique entre communautés ?"
+   }
   ]
  },
  {
@@ -545,6 +847,198 @@
     "url": "https://fr.wikipedia.org/wiki/Partition_des_Indes",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "calcutta-1946",
+    "texte": "Y avait-il déjà des violences avant le partage ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "retrait-britannique-1947",
+    "texte": "Les Britanniques sont-ils partis trop vite ?"
+   },
+   {
+    "type": "apres",
+    "id": "cachemire-1947",
+    "texte": "Quel conflit naît dès 1947 ?"
+   },
+   {
+    "type": "avant",
+    "id": "bengale-1905",
+    "texte": "Un premier partage avait-il déjà été tenté ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "electorats-1909",
+    "texte": "Londres a-t-elle entretenu les divisions religieuses ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "ligne-radcliffe",
+    "texte": "Comment les habitants ont-ils découvert la frontière ?"
+   },
+   {
+    "type": "apres",
+    "id": "bangladesh-1971",
+    "texte": "Que devient ensuite le Pakistan oriental ?"
+   },
+   {
+    "type": "apres",
+    "id": "inde-pakistan-2025",
+    "texte": "L’Inde et le Pakistan s’affrontent-ils encore ?"
+   }
+  ]
+ },
+ {
+  "id": "retrait-britannique-1947",
+  "annee": 1947,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "question": "Londres avait prévu de quitter les Indes au plus tard en juin 1948. Que fait le vice-roi Mountbatten en 1947 ?",
+  "choix": [
+   "Il avance le départ de dix mois",
+   "Il le repousse d’un an",
+   "Il le soumet à un référendum",
+   "Il l’annule"
+  ],
+  "contexte": "Mountbatten avait pour consigne de préserver si possible une Inde unie. Il juge la partition inévitable au vu des tensions, et annonce le 3 juin 1947 une indépendance pour la mi-août. Il reste donc moins de trois mois pour partager le territoire, l’armée et l’administration.",
+  "debat": "Pour l’historien Stanley Wolpert, la précipitation britannique explique l’ampleur des massacres. D’autres soulignent que l’ordre public s’effondrait déjà, que le Royaume-Uni n’avait plus les moyens de rester et que les dirigeants du Congrès et de la Ligue musulmane ont accepté le plan.",
+  "sources": [
+   {
+    "titre": "Partition of India",
+    "editeur": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Partition_of_India",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Partition des Indes",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Partition_des_Indes",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "ligne-radcliffe",
+    "texte": "Comment la frontière est-elle tracée ?"
+   },
+   {
+    "type": "apres",
+    "id": "cachemire-1947",
+    "texte": "Quelle région reste disputée après ce départ ?"
+   },
+   {
+    "type": "avant",
+    "id": "calcutta-1946",
+    "texte": "Quelles violences avaient précédé ?"
+   }
+  ]
+ },
+ {
+  "id": "ligne-radcliffe",
+  "annee": 1947,
+  "periode": "1946-1968",
+  "theme": "independances",
+  "zone": "asie-sud",
+  "niveau": 3,
+  "question": "Quand le tracé de la frontière entre l’Inde et le Pakistan est-il rendu public ?",
+  "choix": [
+   "Deux jours après l’indépendance",
+   "Un an avant l’indépendance",
+   "Le jour de l’indépendance",
+   "Six mois après l’indépendance"
+  ],
+  "contexte": "La ligne est publiée le 17 août 1947, alors qu’elle était prête avant l’indépendance. Son auteur, Cyril Radcliffe, n’était jamais venu en Inde et n’a eu que cinq semaines pour partager le Pendjab et le Bengale.",
+  "debat": "Des responsables pakistanais et certains chercheurs accusent Mountbatten d’avoir influencé le tracé pour donner à l’Inde un accès au Cachemire. L’historienne Shereen Ilahi conteste cet argument : selon elle, cette route traversait un district à majorité hindoue.",
+  "sources": [
+   {
+    "titre": "Radcliffe Line",
+    "editeur": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Radcliffe_Line",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "comprendre",
+    "id": "retrait-britannique-1947",
+    "texte": "Pourquoi un tel empressement ?"
+   },
+   {
+    "type": "apres",
+    "id": "cachemire-1947",
+    "texte": "Quelle région se disputent les deux pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "bangladesh-1971",
+    "texte": "Que devient la frontière de l’Est ?"
+   }
+  ]
+ },
+ {
+  "id": "cachemire-1947",
+  "annee": 1947,
+  "periode": "1946-1968",
+  "theme": "conflits",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "question": "Quelle région l’Inde et le Pakistan se disputent-ils depuis 1947 ?",
+  "choix": [
+   "Le Cachemire",
+   "L’Assam",
+   "Goa",
+   "Le Sikkim"
+  ],
+  "contexte": "En 1947, cet État à majorité musulmane est dirigé par un maharaja hindou. Attaqué par des combattants venus du Pakistan, il demande l’aide de l’Inde et accepte de la rejoindre. La première guerre indo-pakistanaise se termine en 1949 par un cessez-le-feu qui coupe la région en deux. Le référendum prévu n’a jamais eu lieu. Deux autres affrontements y éclatent en 1965 et en 1999.",
+  "debat": "L’Inde s’appuie sur l’acte d’adhésion signé par le maharaja en octobre 1947. Le Pakistan estime que cette région à majorité musulmane devait lui revenir. La Chine en contrôle aussi une partie, revendiquée par l’Inde.",
+  "sources": [
+   {
+    "titre": "Première guerre indo-pakistanaise",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_Guerre_indo-pakistanaise",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Conflit du Cachemire",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Conflit_du_Cachemire",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "The India-Pakistan War of 1965",
+    "editeur": "Office of the Historian, département d’État des États-Unis (en anglais)",
+    "url": "https://history.state.gov/milestones/1961-1968/india-pakistan-war",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "ligne-radcliffe",
+    "texte": "Comment la frontière avait-elle été tracée ?"
+   },
+   {
+    "type": "apres",
+    "id": "essais-nucleaires-1998",
+    "texte": "Quand le conflit prend-il une dimension nucléaire ?"
+   },
+   {
+    "type": "apres",
+    "id": "inde-pakistan-2025",
+    "texte": "Où en est-on aujourd’hui ?"
    }
   ]
  },
@@ -571,6 +1065,18 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "suez-nasser",
+    "texte": "Quel dirigeant défie Londres et Paris l’année suivante ?"
+   },
+   {
+    "type": "apres",
+    "id": "ghana-1957",
+    "texte": "Quelle colonie africaine devient indépendante en 1957 ?"
+   }
   ]
  },
  {
@@ -595,6 +1101,18 @@
     "url": "https://history.state.gov/milestones/1953-1960/suez",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "bandung",
+    "texte": "Où les pays décolonisés s’étaient-ils réunis un an plus tôt ?"
+   },
+   {
+    "type": "apres",
+    "id": "embargo-petrolier",
+    "texte": "Quelle crise secoue la région en 1973 ?"
    }
   ]
  },
@@ -621,6 +1139,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "bandung",
+    "texte": "Où l’Asie et l’Afrique s’étaient-elles réunies ?"
+   }
   ]
  },
  {
@@ -646,6 +1171,18 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "apollo-11",
+    "texte": "Jusqu’où va la course à l’espace ?"
+   },
+   {
+    "type": "apres",
+    "id": "missiles-turquie",
+    "texte": "Quelle crise oppose ensuite les deux superpuissances ?"
+   }
   ]
  },
  {
@@ -670,6 +1207,18 @@
     "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "hiroshima",
+    "texte": "Quand l’arme nucléaire a-t-elle été utilisée ?"
+   },
+   {
+    "type": "avant",
+    "id": "spoutnik",
+    "texte": "Quel exploit avait inquiété les Américains en 1957 ?"
    }
   ]
  },
@@ -703,6 +1252,18 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "decret-9066",
+    "texte": "Quelle autre population américaine avait été privée de ses droits ?"
+   },
+   {
+    "type": "apres",
+    "id": "mandela-de-klerk",
+    "texte": "Qui reçoit le Nobel pour la fin de l’apartheid ?"
+   }
   ]
  },
  {
@@ -728,6 +1289,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "spoutnik",
+    "texte": "Qui avait pris l’avantage au début de la course ?"
+   }
   ]
  },
  {
@@ -752,6 +1320,18 @@
     "url": "https://history.state.gov/milestones/1969-1976/south-asia",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "partition-indes",
+    "texte": "Pourquoi ce pays était-il en deux morceaux ?"
+   },
+   {
+    "type": "apres",
+    "id": "essais-nucleaires-1998",
+    "texte": "Comment évolue la rivalité entre l’Inde et le Pakistan ?"
    }
   ]
  },
@@ -802,6 +1382,13 @@
     "url": "https://history.state.gov/milestones/1969-1976/oil-embargo",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "oslo-olp",
+    "texte": "Quels accords tentent plus tard de faire la paix ?"
    }
   ]
  },
@@ -917,6 +1504,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "comprendre",
+    "id": "king-nobel",
+    "texte": "Quel autre combat antiraciste a reçu le Nobel ?"
+   }
   ]
  },
  {
@@ -941,6 +1535,13 @@
     "url": "https://history.state.gov/milestones/1993-2000/oslo",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "embargo-petrolier",
+    "texte": "Quelle guerre a eu des effets sur le pétrole mondial ?"
    }
   ]
  },
@@ -974,6 +1575,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "herero-namas-1904",
+    "texte": "Quel génocide marque le début du siècle en Afrique ?"
+   }
   ]
  },
  {
@@ -998,6 +1606,57 @@
     "url": "https://fr.wikipedia.org/wiki/Protocole_de_Kyoto",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "accord-de-paris",
+    "texte": "Quel accord mondial fixe un nouveau cap ?"
+   }
+  ]
+ },
+ {
+  "id": "essais-nucleaires-1998",
+  "annee": 1998,
+  "periode": "1992-2008",
+  "theme": "conflits",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "question": "En mai 1998, que font l’Inde puis le Pakistan, à quelques jours d’intervalle ?",
+  "choix": [
+   "Des essais nucléaires",
+   "Un échange de territoires",
+   "La signature d’un traité de paix",
+   "Leur sortie de l’ONU"
+  ],
+  "contexte": "L’Inde procède à cinq explosions les 11 et 13 mai, le Pakistan répond par six essais à la fin du mois. L’Inde avait déjà réalisé un premier essai en 1974. Un an plus tard, en 1999, les deux armées s’affrontent de nouveau au Cachemire, dans le secteur de Kargil.",
+  "sources": [
+   {
+    "titre": "Pokhran-II",
+    "editeur": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Pokhran-II",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "Conflit du Cachemire",
+    "editeur": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Conflit_du_Cachemire",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "cachemire-1947",
+    "texte": "D’où vient la rivalité entre ces deux pays ?"
+   },
+   {
+    "type": "apres",
+    "id": "inde-pakistan-2025",
+    "texte": "Ces deux puissances se sont-elles affrontées depuis ?"
    }
   ]
  },
@@ -1024,6 +1683,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "brexit-2016",
+    "texte": "Quelle rupture l’Union européenne connaît-elle ensuite ?"
+   }
   ]
  },
  {
@@ -1049,6 +1715,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "soudan-du-sud",
+    "texte": "Quel autre État naît d’un référendum, en 2011 ?"
+   }
   ]
  },
  {
@@ -1073,6 +1746,13 @@
     "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "krach-1929",
+    "texte": "À quand remonte l’autre grand krach américain ?"
    }
   ]
  },
@@ -1131,6 +1811,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "timor-oriental",
+    "texte": "Quel autre pays est né après un référendum ?"
+   }
   ]
  },
  {
@@ -1164,6 +1851,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "apres",
+    "id": "otan-suede",
+    "texte": "Quelles conséquences pour l’Otan ?"
+   }
   ]
  },
  {
@@ -1189,6 +1883,13 @@
     "verification": "page",
     "consulte": "2026-12-27"
    }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "kyoto-1997",
+    "texte": "Quel texte avait ouvert la voie ?"
+   }
   ]
  },
  {
@@ -1213,6 +1914,13 @@
     "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l%27appartenance_du_Royaume-Uni_%C3%A0_l%27Union_europ%C3%A9enne",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "euro-2002",
+    "texte": "Quand l’Union avait-elle franchi une grande étape monétaire ?"
    }
   ]
  },
@@ -1288,6 +1996,70 @@
     "url": "https://www.nato.int/fr/what-we-do/partnerships-and-cooperation/enlargement-and-article-10",
     "verification": "page",
     "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "crimee-2014",
+    "texte": "Quel territoire ukrainien la Russie avait-elle déjà pris ?"
+   }
+  ]
+ },
+ {
+  "id": "inde-pakistan-2025",
+  "annee": 2025,
+  "periode": "2009-",
+  "theme": "conflits",
+  "zone": "asie-sud",
+  "niveau": 2,
+  "question": "En mai 2025, l’Inde frappe des sites au Pakistan. À quel événement dit-elle répondre ?",
+  "choix": [
+   "Un attentat contre des touristes au Cachemire",
+   "Un essai nucléaire pakistanais",
+   "L’assassinat d’un ministre indien",
+   "Un coup d’État au Pakistan"
+  ],
+  "contexte": "L’attentat de Pahalgam a tué 26 civils le 22 avril. Les combats de mai durent quatre jours, avec missiles et drones, jusqu’au cessez-le-feu du 10 mai. En décembre 2026, les relations restent très tendues : l’Inde maintient la suspension du traité de partage des eaux de l’Indus.",
+  "debat": "L’Inde accuse le Pakistan de soutenir les groupes armés, ce qu’Islamabad dément. L’Inde dit avoir visé des infrastructures terroristes ; le Pakistan affirme que des mosquées et des habitations ont été touchées et que des civils sont morts.",
+  "sources": [
+   {
+    "titre": "Conflict Between India and Pakistan",
+    "editeur": "Council on Foreign Relations (en anglais)",
+    "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-between-india-and-pakistan",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "2025 India–Pakistan conflict",
+    "editeur": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   },
+   {
+    "titre": "India, Pakistan remain at arm’s length as 2026 ends",
+    "editeur": "NewsBytes (média indien, en anglais)",
+    "url": "https://www.newsbytesapp.com/news/india/india-pakistan-remain-at-arms-length-as-2026-ends/tldr",
+    "verification": "page",
+    "consulte": "2026-12-27"
+   }
+  ],
+  "liens": [
+   {
+    "type": "avant",
+    "id": "cachemire-1947",
+    "texte": "À quand remonte ce conflit ?"
+   },
+   {
+    "type": "avant",
+    "id": "partition-indes",
+    "texte": "Comment ces deux États sont-ils nés ?"
+   },
+   {
+    "type": "comprendre",
+    "id": "essais-nucleaires-1998",
+    "texte": "Depuis quand l’enjeu est-il aussi nucléaire ?"
    }
   ]
  }

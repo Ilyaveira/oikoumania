@@ -3,6 +3,7 @@
 ## Décisions d'Apolline
 - Nom : Oikoumania. Mode solo. Langue : français.
 - Partie sans fin (27/12/2026, à la place des 10 questions du prototype) : les questions s'enchaînent, « Arrêter » mène au bilan. Toutes les questions sont posées avant qu'une revienne. Seule la révision des erreurs a une fin.
+- Questions liées (27/12/2026) : depuis « Pour aller plus loin », on peut continuer sur le même sujet avec une question plus précise ou qui ajoute du contexte (ce qui précède, les responsabilités, les suites jusqu'à aujourd'hui).
 - C'est avant tout un jeu de quiz ; chaque question est suivie d'un petit « Pour aller plus loin » qui donne du contexte.
 
 ## Cadrage proposé (à confirmer par Apolline)
@@ -34,7 +35,14 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Mauvaises réponses : plausibles, sans ambiguïté possible avec la bonne.
 - Faits qui peuvent changer (nombre de membres, zone euro…) : écrire la date dans le texte.
 
+## Questions liées (`liens`)
+- Trois types : `avant` (origines, précédents), `comprendre` (causes, responsabilités, comparaison), `apres` (conséquences, jusqu'à aujourd'hui). Le type se lit par rapport à la question de départ.
+- `texte` : la question que se pose le joueur, compréhensible seule, sans donner la réponse de la question visée.
+- Les trois premiers liens sont visibles d'emblée : y mettre si possible un lien de chaque type. Les suivants sont repliés.
+- Ne relier que des sujets qui s'éclairent vraiment. Si aucune question ne convient, en écrire une.
+- Modèle à suivre : `partition-indes` et ses 8 pistes.
+
 ## Format d'une question (`questions.json`)
-`id`, `annee`, `periode`, `theme`, `zone`, `niveau` (1 à 3), `question`, `choix` (4, **la bonne réponse en premier**, l'ordre est mélangé dans le jeu), `contexte`, `debat` (facultatif), `sources` (`titre`, `editeur`, `url`, `verification`, `consulte`).
+`id`, `annee`, `periode`, `theme`, `zone`, `niveau` (1 à 3), `question`, `choix` (4, **la bonne réponse en premier**, l'ordre est mélangé dans le jeu), `contexte`, `debat` (facultatif), `liens` (facultatif : `type`, `id`, `texte`), `sources` (`titre`, `editeur`, `url`, `verification`, `consulte`).
 
 `node scripts/valider.mjs` contrôle ce format. Le fichier garde un retrait de 1 espace et les accents en clair.

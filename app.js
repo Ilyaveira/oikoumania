@@ -1,5 +1,5 @@
 'use strict';
-const APP_V='0.2.0';
+const APP_V='0.3.0';
 const DEBUT=1901,FIN=Math.max(2026,new Date().getFullYear());
 const CLE='oikoumania:v1';
 const AXES=[['periodes','periode','Périodes','toutes'],['themes','theme','Thèmes','tous'],['zones','zone','Zones du monde','toutes'],['niveaux','niveau','Niveaux','tous']];
@@ -88,7 +88,7 @@ function blocFiltre([axe,,titre,tout],maj){
 // Révision des erreurs (unTour) : chaque question est posée une seule fois, puis le bilan s'affiche.
 function lancer(pool,unTour=false){
   if(!pool.length)return;
-  partie={pool,unTour,posees:new Set(),q:null,res:[]};
+  partie={pool,unTour,posees:new Set(),q:null,res:[],fil:null};
   avancer();
 }
 const restantes=()=>partie.pool.filter(q=>!partie.posees.has(q.id));
@@ -101,13 +101,39 @@ function avancer(){
     reste=partie.pool.length>1?partie.pool.filter(q=>q!==partie.q):partie.pool;
   }
   partie.q=tirer(reste);
+  partie.fil={faites:new Set(),pistes:[]};
   partie.posees.add(partie.q.id);
   poser();
+}
+// Suivre une piste depuis « Pour aller plus loin » : la question compte dans la partie, puis « Question suivante » reprend le tirage.
+function suivrePiste(id){
+  partie.fil.suivi=true;
+  partie.q=Q.find(q=>q.id===id);
+  partie.posees.add(id);
+  poser();
+}
+const TYPES={avant:'Avant',comprendre:'Comprendre',apres:'Après'};
+function blocPistes(q){
+  const fil=partie.fil;
+  fil.faites.add(q.id);
+  const propres=(q.liens||[]).filter(l=>!fil.faites.has(l.id));
+  // Les pistes laissées de côté depuis le début du sujet restent proposées.
+  const autres=fil.pistes.filter(l=>!fil.faites.has(l.id)&&!propres.some(p=>p.id===l.id));
+  fil.pistes=[...propres,...autres];
+  if(!fil.pistes.length)return null;
+  const ligne=(l,type)=>h('button',{type:'button',class:'piste',onclick:()=>suivrePiste(l.id)},type&&h('small',{},TYPES[l.type]),h('span',{},l.texte));
+  const lignes=[...propres.map(l=>ligne(l,true)),...autres.map(l=>ligne(l,false))];
+  const liste=h('div',{class:'pistes'},lignes.slice(0,3));
+  if(lignes.length>3){
+    const plus=h('button',{type:'button',class:'discret',onclick:()=>{plus.remove();liste.append(...lignes.slice(3));lignes[3].focus()}},`Voir ${lignes.length-3>1?`${lignes.length-3} autres pistes`:'une autre piste'}`);
+    liste.append(plus);
+  }
+  return h('section',{class:'suite'},h('h2',{},'Continuer sur ce sujet'),liste);
 }
 function barre(){
   const quitter=()=>partie.res.length?bilan():accueil();
   return h('div',{class:'barre'},h('button',{onclick:quitter},'Arrêter'),
-    h('span',{},`Question ${partie.res.length+1}${partie.unTour?` sur ${partie.pool.length}`:''}`));
+    h('span',{},partie.fil.suivi?'Sur le même sujet':partie.unTour?`Question ${partie.pool.filter(q=>partie.posees.has(q.id)).length} sur ${partie.pool.length}`:`Question ${partie.res.length+1}`));
 }
 function poser(){
   const q=partie.q;
@@ -130,7 +156,8 @@ function poser(){
     zoneFrise.replaceChildren(frise([...faites,{an:q.annee,ok,neuf:true}]));
     const derniere=partie.unTour&&!restantes().length;
     const suivant=h('button',{class:'principal',onclick:avancer},derniere?'Voir le bilan':'Question suivante');
-    suite.replaceChildren(plusLoin(q,ok?'Bonne réponse.':`La réponse était : ${q.choix[0]}.`),suivant,
+    const pistes=blocPistes(q);
+    suite.replaceChildren(plusLoin(q,ok?'Bonne réponse.':`La réponse était : ${q.choix[0]}.`),...(pistes?[pistes]:[]),suivant,
       ...(derniere?[]:[h('button',{class:'second',onclick:bilan},'Arrêter et voir le bilan')]));
   }
   afficher(
