@@ -24,7 +24,7 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
   6. `diplomatie` : organisations internationales, alliances, relations entre États
   7. `regimes` : révolutions, coups d'État, dirigeants, réformes politiques
 - **Zone** : le lieu de l'événement ; `monde` si la question porte sur plusieurs zones. La Russie et l'URSS vont dans `europe`, la Turquie et l'Iran dans `mena`, l'Afghanistan dans `asie-sud`.
-- **Niveau** : joueur de référence né dans les années 90 en France, culture moyenne (le même que pour Listo). Facile : il connaît la réponse. Normale : il peut la retrouver ou l'éliminer. Dure : sujet pointu pour lui.
+- **Niveau** : joueur de référence né dans les années 90 en France, culture moyenne (le même que pour Listo). Facile : il connaît la réponse. Normale : il peut la retrouver ou l'éliminer. Difficile : sujet pointu pour lui. À l'écran, le niveau est une étiquette avec une jauge à trois barres, séparée du thème.
 
 ## Contenu
 - Aucun fait de mémoire : chaque affirmation de la question et du contexte vient d'une source citée.

@@ -183,7 +183,8 @@ function arbre(centrerSur=null){
     fiche.replaceChildren(
       h('div',{class:'barre'},h('p',{class:'repere'},e==='inconnu'?'À découvrir':e==='juste'?'Réussie':'À revoir'),h('button',{type:'button',onclick:fermer},'Fermer')),
       h('h2',{},e==='inconnu'?nom('themes',q.theme):q.question),
-      h('p',{class:'repere'},[n.z.nom,nom('periodes',q.periode).toLowerCase(),nom('niveaux',q.niveau).toLowerCase(),v?pluriel(v,'lien'):'pas encore de lien'].join(', ')),
+      h('p',{class:'repere'},[n.z.nom,nom('periodes',q.periode).toLowerCase(),v?pluriel(v,'lien'):'pas encore de lien'].join(', ')),
+      niveau(q.niveau),
       e==='juste'&&h('p',{},`Réponse : ${q.choix[0]}`)||'',
       h('button',{class:'principal',onclick:()=>jouerDepuisArbre(q)},e==='inconnu'?'Jouer cette question':'Rejouer cette question'),
       ...(e==='juste'?[plusLoin(q)]:[]));

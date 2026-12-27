@@ -1,5 +1,5 @@
 'use strict';
-const APP_V='0.4.0';
+const APP_V='0.4.1';
 const DEBUT=1901,FIN=Math.max(2026,new Date().getFullYear());
 const CLE='oikoumania:v1';
 const AXES=[['periodes','periode','Périodes','toutes'],['themes','theme','Thèmes','tous'],['zones','zone','Zones du monde','toutes'],['niveaux','niveau','Niveaux','tous']];
@@ -28,6 +28,8 @@ function h(tag,attrs={},...enfants){
 function afficher(...n){app.replaceChildren(...n);scrollTo(0,0);app.querySelector('[tabindex="-1"]')?.focus({preventScroll:true})}
 function melanger(t){t=[...t];for(let i=t.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[t[i],t[j]]=[t[j],t[i]]}return t}
 const nom=(axe,id)=>T[axe].find(x=>x.id===id).nom;
+// Niveau : étiquette avec une jauge à trois barres, pour ne pas le confondre avec le thème
+const niveau=n=>h('span',{class:'niveau'},h('span',{class:'jauge','aria-hidden':'true'},[1,2,3].map(i=>h('i',{class:i<=n&&'plein'}))),h('span',{class:'cache'},'Niveau : '),nom('niveaux',n));
 const pluriel=(n,mot)=>`${n} ${mot}${n>1?'s':''}`;
 
 /* ---------- Tirage ---------- */
@@ -163,7 +165,7 @@ function poser(){
   afficher(
     h('header',{class:'bandeau'},barre(),zoneFrise),
     h('div',{class:'corps'},
-      h('p',{class:'repere'},`${nom('themes',q.theme)}, ${nom('niveaux',q.niveau).toLowerCase()}`),
+      h('div',{class:'entete'},h('p',{class:'repere'},nom('themes',q.theme)),niveau(q.niveau)),
       h('h1',{class:'enonce',tabindex:'-1'},q.question),
       h('div',{class:'choix'},boutons),
       suite));

@@ -31,6 +31,6 @@
  "niveaux": [
   { "id": 1, "nom": "Facile" },
   { "id": 2, "nom": "Normale" },
-  { "id": 3, "nom": "Dure" }
+  { "id": 3, "nom": "Difficile" }
  ]
 }
