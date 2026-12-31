@@ -276,7 +276,7 @@ function arbre(centrerSur=null){
   }
   function choisirZone(z){
     fermer();aide.hidden=true;z.g.classList.add('choisi');
-    const reste=z.noeuds.filter(n=>!allume(n)),pretes=reste.filter(n=>[...voisins.get(n)].some(allume)),pool=pretes.length?pretes:reste;
+    const reste=z.noeuds.filter(n=>!allume(n)&&!n.q.hors_tirage),pretes=reste.filter(n=>[...voisins.get(n)].some(allume)),pool=pretes.length?pretes:reste;
     fiche.replaceChildren(
       h('div',{class:'barre'},h('p',{class:'repere'},'Zone du monde'),h('button',{type:'button',onclick:fermer},'Fermer')),
       h('h2',{},z.nom),

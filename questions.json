@@ -7,6 +7,7 @@
   "zone": "oceanie",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que deviennent les colonies britanniques d’Australie le 1er janvier 1901 ?",
   "choix": [
    "Un seul État fédéral",
@@ -144,6 +145,7 @@
   "theme": "droits",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "En 1902, une loi australienne ouvre aux femmes le vote aux élections fédérales. Quel groupe en exclut-elle largement ?",
   "choix": [
    "Les Aborigènes",
@@ -450,6 +452,7 @@
   "zone": "asie-sud",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "En 1905, quelle grande province de l’Inde britannique le vice-roi Curzon coupe-t-il en deux ?",
   "choix": [
    "Le Bengale",
@@ -526,6 +529,7 @@
   "zone": "europe",
   "niveau": 1,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que décide la loi française du 9 décembre 1905 ?",
   "choix": [
    "La séparation des Églises et de l’État",
@@ -792,6 +796,7 @@
   "zone": "mena",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Qu’obtiennent les Iraniens du chah en 1906, après des mois de protestation ?",
   "choix": [
    "Une Constitution et un parlement",
@@ -863,6 +868,7 @@
   "theme": "regimes",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que défend la Ligue musulmane, fondée en décembre 1906 à Dacca, dans l’Inde britannique ?",
   "choix": [
    "Les droits politiques des musulmans de l’Inde",
@@ -932,6 +938,7 @@
   "theme": "droits",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que se passe-t-il à Iquique, au Chili, le 21 décembre 1907 ?",
   "choix": [
    "L’armée tire sur des ouvriers des mines en grève",
@@ -993,6 +1000,7 @@
   "theme": "independances",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Quel statut la Nouvelle-Zélande obtient-elle en 1907 ?",
   "choix": [
    "Dominion, un pays autonome dans l’Empire britannique",
@@ -1248,6 +1256,7 @@
   "theme": "regimes",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que prévoit la réforme britannique de 1909 pour les musulmans de l’Empire des Indes ?",
   "choix": [
    "Des électorats séparés de ceux des autres Indiens",
@@ -1330,6 +1339,7 @@
   "zone": "afrique",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que créent les Britanniques le 31 mai 1910 en réunissant quatre colonies d’Afrique australe ?",
   "choix": [
    "L’Union sud-africaine",
@@ -2136,6 +2146,7 @@
   "theme": "droits",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que change la loi Sáenz Peña pour les élections en Argentine, en 1912 ?",
   "choix": [
    "Le vote des hommes devient secret et obligatoire",
@@ -2209,6 +2220,7 @@
   "theme": "droits",
   "zone": "afrique",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Qu’interdit aux Noirs la loi sud-africaine de 1913 appelée « Natives Land Act » ?",
   "choix": [
    "D’acheter ou de louer des terres hors des réserves",
@@ -2277,6 +2289,7 @@
   "theme": "regimes",
   "zone": "oceanie",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Pourquoi l’Australie choisit-elle de bâtir une capitale toute neuve, Canberra, à partir de 1913 ?",
   "choix": [
    "Pour départager Sydney et Melbourne, deux villes rivales",
@@ -2479,6 +2492,7 @@
   "zone": "afrique",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que fait le gouverneur britannique Frederick Lugard en 1914 pour créer la colonie du Nigeria ?",
   "choix": [
    "Il fusionne deux protectorats, celui du Nord et celui du Sud",
@@ -3194,6 +3208,7 @@
   "theme": "conflits",
   "zone": "amerique-nord",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Pourquoi la loi sur le service militaire obligatoire divise-t-elle le Canada en 1917 ?",
   "choix": [
    "La plupart des Canadiens français y sont opposés",
@@ -3256,6 +3271,7 @@
   "zone": "amerique-nord",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quel pays voit la bataille de Vimy, gagnée dans le Pas-de-Calais en avril 1917, comme un moment fondateur ?",
   "choix": [
    "Le Canada",
@@ -3318,6 +3334,7 @@
   "zone": "amerique-latine",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que prévoit la Constitution mexicaine de 1917, née de la révolution ?",
   "choix": [
    "Des droits pour les ouvriers et un sous-sol qui appartient à la nation",
@@ -3391,6 +3408,7 @@
   "theme": "conflits",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Qu’est-ce qui marque les mémoires dans la bataille de Passchendaele, en Belgique, en 1917 ?",
   "choix": [
    "La boue, où des soldats se noient",
@@ -4053,6 +4071,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Quels deux dirigeants communistes sont assassinés à Berlin en janvier 1919 ?",
   "choix": [
    "Rosa Luxemburg et Karl Liebknecht",
@@ -4481,6 +4500,7 @@
   "theme": "droits",
   "zone": "amerique-nord",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que font environ 30 000 travailleurs de Winnipeg, au Canada, en mai 1919 ?",
   "choix": [
    "Une grève générale de six semaines",
@@ -4542,6 +4562,7 @@
   "theme": "droits",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que se passe-t-il à Buenos Aires en janvier 1919, pendant la « Semaine tragique » ?",
   "choix": [
    "Une grève ouvrière est réprimée dans le sang",
@@ -5472,6 +5493,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Après la révolution, comment le Mexique des années 1920 raconte-t-il son histoire au peuple, souvent illettré ?",
   "choix": [
    "Par des peintures géantes sur les murs publics",
@@ -5916,6 +5938,7 @@
   "theme": "droits",
   "zone": "asie-est",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que font des foules au Japon après le grand séisme de Tokyo et Yokohama, le 1er septembre 1923 ?",
   "choix": [
    "Elles massacrent des Coréens, accusés à tort par des rumeurs",
@@ -6202,6 +6225,7 @@
   "zone": "mena",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quelle dynastie Reza Khan fonde-t-il en Iran en 1925 ?",
   "choix": [
    "Les Pahlavi",
@@ -6285,6 +6309,7 @@
   "theme": "droits",
   "zone": "asie-est",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Qui obtient le droit de vote au Japon avec la loi de 1925 ?",
   "choix": [
    "Tous les hommes adultes, même sans payer d’impôt",
@@ -6351,6 +6376,7 @@
   "theme": "sciences",
   "zone": "amerique-nord",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Pourquoi le professeur John Scopes est-il jugé dans le Tennessee, aux États-Unis, en 1925 ?",
   "choix": [
    "Il a enseigné la théorie de l’évolution",
@@ -6408,6 +6434,7 @@
   "zone": "amerique-latine",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que renforce surtout la Constitution adoptée par le Chili en 1925 ?",
   "choix": [
    "Le pouvoir du président",
@@ -6539,6 +6566,7 @@
   "theme": "conflits",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Pourquoi des paysans mexicains, les « Cristeros », se soulèvent-ils à partir de 1926 ?",
   "choix": [
    "Pour défendre l’Église catholique contre l’État",
@@ -6722,6 +6750,7 @@
   "theme": "regimes",
   "zone": "mena",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Quel changement la Turquie de Mustafa Kemal décide-t-elle en 1928 ?",
   "choix": [
    "L’alphabet latin remplace l’alphabet arabe",
@@ -6976,6 +7005,7 @@
   "theme": "independances",
   "zone": "asie-est",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Dans la colonie des Indes néerlandaises, que promettent des jeunes réunis en octobre 1928 ?",
   "choix": [
    "De former une seule nation, avec une seule langue",
@@ -7128,6 +7158,7 @@
   "theme": "droits",
   "zone": "afrique",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Contre quoi des milliers de femmes ibos se révoltent-elles au Nigeria, en novembre et décembre 1929 ?",
   "choix": [
    "Un projet d’impôt sur les femmes",
@@ -7187,6 +7218,7 @@
   "theme": "droits",
   "zone": "amerique-nord",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que décide la justice en octobre 1929, dans l’affaire dite « personne », au Canada ?",
   "choix": [
    "Les femmes sont des « personnes » et peuvent siéger au Sénat",
@@ -7257,6 +7289,7 @@
   "zone": "amerique-latine",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Pendant combien de temps le parti fondé au Mexique en 1929, futur PRI, garde-t-il la présidence sans interruption ?",
   "choix": [
    "71 ans",
@@ -7413,6 +7446,7 @@
   "zone": "afrique",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quel titre reçoit le prince éthiopien Ras Tafari, devenu Haïlé Sélassié, en novembre 1930 ?",
   "choix": [
    "Empereur d’Éthiopie",
@@ -7475,6 +7509,7 @@
   "zone": "amerique-latine",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Qui prend le pouvoir au Brésil lors de la révolution d’octobre 1930 ?",
   "choix": [
    "Getúlio Vargas",
@@ -7549,6 +7584,7 @@
   "zone": "amerique-latine",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que se passe-t-il en Argentine en septembre 1930, après des décennies de gouvernements civils ?",
   "choix": [
    "L’armée renverse le président élu",
@@ -8237,6 +8273,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Qui manifeste violemment devant la Chambre des députés, à Paris, le 6 février 1934 ?",
   "choix": [
    "Les ligues d’extrême droite et des anciens combattants",
@@ -8369,6 +8406,7 @@
   "theme": "droits",
   "zone": "amerique-nord",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que crée le Social Security Act, signé par Roosevelt aux États-Unis en août 1935 ?",
   "choix": [
    "Des pensions de retraite et une assurance chômage",
@@ -8431,6 +8469,7 @@
   "zone": "europe",
   "niveau": 1,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quelle alliance de partis de gauche gagne les élections françaises de mai 1936 ?",
   "choix": [
    "Le Front populaire",
@@ -8512,6 +8551,7 @@
   "theme": "droits",
   "zone": "europe",
   "niveau": 1,
+  "hors_tirage": true,
   "question": "Combien de semaines de congés payés les salariés français obtiennent-ils en juin 1936 ?",
   "choix": [
    "Deux semaines",
@@ -8642,6 +8682,7 @@
   "theme": "droits",
   "zone": "mena",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que propose le projet Blum-Viollette de 1936 pour l’Algérie, alors colonie française ?",
   "choix": [
    "Donner la citoyenneté à une élite musulmane",
@@ -8705,6 +8746,7 @@
   "zone": "mena",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "En 1936, un traité rend l’Égypte presque totalement indépendante. Que garde pourtant le Royaume-Uni sur place ?",
   "choix": [
    "Une garnison le long du canal de Suez",
@@ -8823,6 +8865,7 @@
   "theme": "regimes",
   "zone": "asie-est",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que tentent de jeunes officiers japonais à Tokyo, le 26 février 1936 ?",
   "choix": [
    "Un coup d’État",
@@ -9243,6 +9286,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que met en place Getúlio Vargas au Brésil en novembre 1937, avec l’« Estado Novo » (État nouveau) ?",
   "choix": [
    "Une dictature",
@@ -9508,6 +9552,7 @@
   "theme": "droits",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que font des militants aborigènes à Sydney, le 26 janvier 1938, pendant la fête des 150 ans de la colonisation ?",
   "choix": [
    "Ils organisent une journée de deuil",
@@ -9574,6 +9619,7 @@
   "theme": "economie",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que prévoit la loi de sécurité sociale votée en Nouvelle-Zélande en 1938 ?",
   "choix": [
    "Des soins gratuits pour tous",
@@ -11326,6 +11372,7 @@
   "zone": "oceanie",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quel pays bombarde la ville australienne de Darwin le 19 février 1942 ?",
   "choix": [
    "Le Japon",
@@ -11471,6 +11518,7 @@
   "theme": "conflits",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Où se trouve la piste Kokoda, où Australiens et Japonais se battent en 1942 ?",
   "choix": [
    "Dans les montagnes de Nouvelle-Guinée",
@@ -11748,6 +11796,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Qui préside, à Paris, la première réunion du Conseil national de la Résistance, en mai 1943 ?",
   "choix": [
    "Jean Moulin",
@@ -11969,6 +12018,7 @@
   "zone": "europe",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que prévoit le programme adopté en mars 1944 par le Conseil national de la Résistance ?",
   "choix": [
    "Une sécurité sociale pour tous les Français",
@@ -12045,6 +12095,7 @@
   "theme": "droits",
   "zone": "europe",
   "niveau": 1,
+  "hors_tirage": true,
   "question": "Quand les Françaises obtiennent-elles le droit de vote ?",
   "choix": [
    "En 1944",
@@ -12988,6 +13039,7 @@
   "theme": "conflits",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "En août 1946, un an avant le partage de l’Empire britannique des Indes, dans quelle ville des émeutes entre hindous et musulmans font-elles des milliers de morts ?",
   "choix": [
    "Calcutta",
@@ -14022,6 +14074,7 @@
   "theme": "droits",
   "zone": "amerique-latine",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Quel droit les Argentines obtiennent-elles en 1947, avec le soutien d’Eva Perón ?",
   "choix": [
    "Le droit de vote",
@@ -14106,6 +14159,7 @@
   "zone": "oceanie",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quel slogan justifie le grand programme d’immigration de l’Australie après la Seconde Guerre mondiale ?",
   "choix": [
    "« Peupler ou périr »",
@@ -14477,6 +14531,7 @@
   "zone": "europe",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quel service public britannique est créé le 5 juillet 1948 ?",
   "choix": [
    "Un service de santé gratuit pour tous, le NHS",
@@ -14707,6 +14762,7 @@
   "theme": "conflits",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Comment l’État princier de Hyderabad, au centre de l’Inde, rejoint-il l’Inde en septembre 1948 ?",
   "choix": [
    "Il est envahi par l’armée indienne",
@@ -15331,6 +15387,7 @@
   "theme": "droits",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Quel droit les Chiliennes obtiennent-elles en janvier 1949 ?",
   "choix": [
    "Voter à toutes les élections",
@@ -15474,6 +15531,7 @@
   "zone": "asie-sud",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que devient l’Inde le 26 janvier 1950, quand sa Constitution entre en vigueur ?",
   "choix": [
    "Une république",
@@ -15825,6 +15883,7 @@
   "theme": "economie",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "De quel pays l’Inde indépendante s’inspire-t-elle pour lancer, en 1951, son premier plan quinquennal ?",
   "choix": [
    "L’URSS",
@@ -16152,6 +16211,7 @@
   "zone": "asie-sud",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Pourquoi des étudiants manifestent-ils à Dacca, au Pakistan oriental, le 21 février 1952 ?",
   "choix": [
    "Pour faire reconnaître leur langue, le bengali",
@@ -17120,6 +17180,7 @@
   "theme": "droits",
   "zone": "afrique",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que proclame la « Charte de la liberté », adoptée près de Johannesburg en juin 1955 ?",
   "choix": [
    "L’Afrique du Sud appartient à tous ses habitants, noirs et blancs",
@@ -17194,6 +17255,7 @@
   "zone": "amerique-latine",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Après le coup d’État de 1955 en Argentine, qu’est-ce que les militaires interdisent de prononcer en public ?",
   "choix": [
    "Le nom de Juan Perón",
@@ -17571,6 +17633,7 @@
   "zone": "mena",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "En août 1956, en pleine guerre d’Algérie, à quoi sert le congrès de la Soummam, tenu en secret en Kabylie ?",
   "choix": [
    "À organiser la lutte du FLN et à lui donner une direction",
@@ -17628,6 +17691,7 @@
   "zone": "afrique",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Le 9 août 1956, qui marche sur le siège du gouvernement à Pretoria pour protester contre l’apartheid ?",
   "choix": [
    "Des femmes, par milliers",
@@ -17684,6 +17748,7 @@
   "theme": "droits",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Pourquoi le juriste indien Ambedkar se convertit-il au bouddhisme en octobre 1956, avec des centaines de milliers de personnes ?",
   "choix": [
    "Pour échapper au système des castes",
@@ -17755,6 +17820,7 @@
   "theme": "regimes",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Selon quel critère l’Inde redessine-t-elle les frontières de ses États en novembre 1956 ?",
   "choix": [
    "La langue parlée par les habitants",
@@ -18450,6 +18516,7 @@
   "zone": "asie-sud",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que vit le Pakistan pour la première fois en octobre 1958 ?",
   "choix": [
    "Un coup d’État militaire",
@@ -19243,6 +19310,7 @@
   "theme": "regimes",
   "zone": "mena",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Qu’arrive-t-il au Premier ministre turc Adnan Menderes après le coup d’État militaire de mai 1960 ?",
   "choix": [
    "Il est jugé, puis pendu",
@@ -19311,6 +19379,7 @@
   "theme": "independances",
   "zone": "mena",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "En décembre 1960, des foules algériennes manifestent pour l’indépendance dans plusieurs villes. Quelle visite en est l’occasion ?",
   "choix": [
    "Celle du général de Gaulle",
@@ -19598,6 +19667,7 @@
   "zone": "asie-est",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que provoquent les manifestations d’étudiants en Corée du Sud, en avril 1960 ?",
   "choix": [
    "La démission du président Syngman Rhee",
@@ -19670,6 +19740,7 @@
   "zone": "amerique-nord",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Comment appelle-t-on la modernisation rapide du Québec dans les années 1960 ?",
   "choix": [
    "La Révolution tranquille",
@@ -19732,6 +19803,7 @@
   "zone": "amerique-latine",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quelle ville nouvelle devient la capitale du Brésil en avril 1960 ?",
   "choix": [
    "Brasilia",
@@ -20133,6 +20205,7 @@
   "theme": "conflits",
   "zone": "mena",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Pourquoi Français et Tunisiens se battent-ils à Bizerte en juillet 1961 ?",
   "choix": [
    "La France refuse de quitter sa base navale",
@@ -21002,6 +21075,7 @@
   "theme": "droits",
   "zone": "amerique-nord",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "En juillet 1962, dans la province canadienne de la Saskatchewan, qui se met en grève contre l’assurance maladie publique ?",
   "choix": [
    "Les médecins",
@@ -21298,6 +21372,7 @@
   "theme": "economie",
   "zone": "mena",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Qu’appelle-t-on la « révolution blanche », lancée en Iran en 1963 ?",
   "choix": [
    "Un programme de réformes décidé par le chah",
@@ -21370,6 +21445,7 @@
   "zone": "mena",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "En juin 1963, qu’est-ce qui provoque de grandes manifestations en Iran, réprimées dans le sang ?",
   "choix": [
    "L’arrestation du religieux Khomeini",
@@ -22119,6 +22195,7 @@
   "zone": "amerique-latine",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quel slogan résume le programme d’Eduardo Frei, élu président du Chili en 1964 ?",
   "choix": [
    "La révolution en liberté",
@@ -22389,6 +22466,7 @@
   "zone": "mena",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Qui renverse le président algérien Ahmed Ben Bella le 19 juin 1965 ?",
   "choix": [
    "Son ministre de la Défense, Houari Boumediene",
@@ -22539,6 +22617,7 @@
   "zone": "amerique-nord",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que créent les États-Unis en juillet 1965 avec Medicare et Medicaid ?",
   "choix": [
    "Une assurance maladie publique pour les plus âgés et les plus pauvres",
@@ -22617,6 +22696,7 @@
   "theme": "droits",
   "zone": "amerique-nord",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que supprime la loi américaine sur l’immigration d’octobre 1965 ?",
   "choix": [
    "Les quotas par pays d’origine créés dans les années 1920",
@@ -22760,6 +22840,7 @@
   "theme": "regimes",
   "zone": "afrique",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Qui est assassiné au Nigeria pendant le coup d’État militaire de janvier 1966 ?",
   "choix": [
    "Le Premier ministre Abubakar Tafawa Balewa",
@@ -22838,6 +22919,7 @@
   "theme": "independances",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que réclame Sheikh Mujibur Rahman en 1966 avec son programme en « six points » pour le Pakistan oriental ?",
   "choix": [
    "Une large autonomie",
@@ -22983,6 +23065,7 @@
   "theme": "droits",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "En août 1966, que font 200 éleveurs aborigènes du domaine de Wave Hill, en Australie ?",
   "choix": [
    "Ils quittent leur travail et campent sur leurs terres ancestrales",
@@ -23378,6 +23461,7 @@
   "zone": "oceanie",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quelle part des votants australiens approuve, en 1967, la réforme de la Constitution en faveur des Aborigènes ?",
   "choix": [
    "Environ 91 %",
@@ -23466,6 +23550,7 @@
   "theme": "droits",
   "zone": "europe",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Qu’autorise la loi Neuwirth, votée en France en décembre 1967 ?",
   "choix": [
    "La contraception, dont la pilule",
@@ -23532,6 +23617,7 @@
   "theme": "economie",
   "zone": "afrique",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que veut dire « ujamaa », le nom du projet socialiste lancé en Tanzanie par Julius Nyerere en 1967 ?",
   "choix": [
    "La famille ou la fraternité, en swahili",
@@ -24226,6 +24312,7 @@
   "theme": "droits",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "En octobre 1969, pourquoi l’Australienne Zelda D’Aprano s’enchaîne-t-elle à un bâtiment public de Melbourne ?",
   "choix": [
    "Pour réclamer l’égalité des salaires entre femmes et hommes",
@@ -24413,6 +24500,7 @@
   "theme": "conflits",
   "zone": "amerique-nord",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que fait le Front de libération du Québec en octobre 1970 ?",
   "choix": [
    "Il enlève un diplomate britannique et un ministre",
@@ -24553,6 +24641,7 @@
   "theme": "sciences",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que demandent près de 260 000 Néo-Zélandais dans une pétition en 1970 ?",
   "choix": [
    "De ne pas relever le niveau du lac Manapouri",
@@ -24880,6 +24969,7 @@
   "theme": "droits",
   "zone": "europe",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "En quelle année les Suissesses obtiennent-elles le droit de vote au niveau national ?",
   "choix": [
    "1971",
@@ -25422,6 +25512,7 @@
   "zone": "asie-est",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que fait le président sud-coréen Park Chung-hee en octobre 1972 ?",
   "choix": [
    "Il suspend la Constitution et prend presque tous les pouvoirs",
@@ -25764,6 +25855,7 @@
   "zone": "asie-sud",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quelle place la Constitution du Pakistan de 1973 donne-t-elle à l’islam ?",
   "choix": [
    "Il est la religion de l’État",
@@ -25898,6 +25990,7 @@
   "theme": "droits",
   "zone": "amerique-nord",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Comment des militants amérindiens attirent-ils l’attention du monde en février 1973, dans le Dakota du Sud ?",
   "choix": [
    "Ils occupent le village de Wounded Knee",
@@ -25962,6 +26055,7 @@
   "zone": "oceanie",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "À quoi l’Australie met-elle fin en 1973, sous le Premier ministre Gough Whitlam ?",
   "choix": [
    "À la sélection des immigrés selon leur origine",
@@ -26040,6 +26134,7 @@
   "theme": "economie",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Pourquoi l’entrée du Royaume-Uni dans la Communauté économique européenne, en 1973, inquiète-t-elle la Nouvelle-Zélande ?",
   "choix": [
    "Il était son principal client",
@@ -27021,6 +27116,7 @@
   "theme": "regimes",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Qui renvoie le Premier ministre australien Gough Whitlam, en novembre 1975 ?",
   "choix": [
    "Le représentant de la reine",
@@ -27150,6 +27246,7 @@
   "zone": "europe",
   "niveau": 1,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quelle ministre de la Santé fait voter la loi française qui autorise l’avortement, en 1975 ?",
   "choix": [
    "Simone Veil",
@@ -27300,6 +27397,7 @@
   "zone": "asie-sud",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que décide la Première ministre indienne Indira Gandhi en juin 1975 ?",
   "choix": [
    "De proclamer l’état d’urgence et de suspendre les libertés",
@@ -27378,6 +27476,7 @@
   "theme": "regimes",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Qu’arrive-t-il à Sheikh Mujibur Rahman, fondateur du Bangladesh, le 15 août 1975 ?",
   "choix": [
    "Il est assassiné lors d’un coup d’État militaire",
@@ -27509,6 +27608,7 @@
   "zone": "oceanie",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "À quoi sert le tribunal de Waitangi, créé en Nouvelle-Zélande en 1975 ?",
   "choix": [
    "À examiner les plaintes des Maoris sur le traité de 1840",
@@ -27799,6 +27899,7 @@
   "theme": "droits",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Qui la police néo-zélandaise vise-t-elle surtout lors de ses descentes à l’aube, entre 1974 et 1976 ?",
   "choix": [
    "Les immigrés des îles du Pacifique",
@@ -28045,6 +28146,7 @@
   "theme": "economie",
   "zone": "afrique",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Quels trois pays formaient la Communauté d’Afrique de l’Est, qui s’effondre en 1977 ?",
   "choix": [
    "Le Kenya, l’Ouganda et la Tanzanie",
@@ -28109,6 +28211,7 @@
   "zone": "asie-sud",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quelle politique le général Zia-ul-Haq mène-t-il au Pakistan après son coup d’État de juillet 1977 ?",
   "choix": [
    "Il islamise la société et les lois",
@@ -28378,6 +28481,7 @@
   "theme": "sciences",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que réussissent Reinhold Messner et Peter Habeler sur l’Everest, en mai 1978 ?",
   "choix": [
    "Atteindre le sommet sans bouteilles d’oxygène",
@@ -28518,6 +28622,7 @@
   "theme": "droits",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Au Brésil, pourquoi le mouvement noir des années 1970 préfère-t-il fêter le 20 novembre plutôt que l’abolition de 1888 ?",
   "choix": [
    "C’est le jour de la mort de Zumbi, chef d’esclaves révoltés",
@@ -28815,6 +28920,7 @@
   "theme": "regimes",
   "zone": "afrique",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Quel pays voisin chasse le dictateur ougandais Idi Amin Dada, en avril 1979 ?",
   "choix": [
    "La Tanzanie",
@@ -29572,6 +29678,7 @@
   "zone": "mena",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Qui prend le pouvoir en Turquie le 12 septembre 1980 ?",
   "choix": [
    "L’armée",
@@ -29718,6 +29825,7 @@
   "theme": "droits",
   "zone": "asie-est",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que fait l’armée sud-coréenne à Gwangju, en mai 1980 ?",
   "choix": [
    "Elle écrase dans le sang un soulèvement pour la démocratie",
@@ -29869,6 +29977,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que font des gardes civils au Parlement espagnol, le 23 février 1981 ?",
   "choix": [
    "Ils prennent les députés en otage pour un coup d’État",
@@ -29925,6 +30034,7 @@
   "theme": "droits",
   "zone": "europe",
   "niveau": 1,
+  "hors_tirage": true,
   "question": "Quel ministre de la Justice défend l’abolition de la peine de mort en France, en 1981 ?",
   "choix": [
    "Robert Badinter",
@@ -29982,6 +30092,7 @@
   "zone": "europe",
   "niveau": 1,
   "repere": true,
+  "hors_tirage": true,
   "question": "Qui est élu président de la République française le 10 mai 1981 ?",
   "choix": [
    "François Mitterrand",
@@ -30374,6 +30485,7 @@
   "theme": "regimes",
   "zone": "europe",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "À qui les lois Defferre de 1982 donnent-elles plus de pouvoir en France ?",
   "choix": [
    "Aux communes, départements et régions",
@@ -30503,6 +30615,7 @@
   "zone": "amerique-nord",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Qu’obtient le Canada en avril 1982 ?",
   "choix": [
    "Le pouvoir de modifier seul sa Constitution, sans passer par Londres",
@@ -30860,6 +30973,7 @@
   "theme": "droits",
   "zone": "afrique",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que rassemble l’UDF, le Front démocratique uni, lancé en Afrique du Sud en 1983 ?",
   "choix": [
    "Des centaines d’associations opposées à l’apartheid",
@@ -31213,6 +31327,7 @@
   "theme": "economie",
   "zone": "europe",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Quels salariés britanniques font grève pendant un an, en 1984-1985, contre le gouvernement Thatcher ?",
   "choix": [
    "Les mineurs de charbon",
@@ -31264,6 +31379,7 @@
   "theme": "droits",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que réclament d’immenses foules de Brésiliens dans la rue en 1984, avec le slogan « Diretas já » ?",
   "choix": [
    "Élire eux-mêmes leur président",
@@ -31332,6 +31448,7 @@
   "theme": "economie",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que fait le gouvernement travailliste élu en Nouvelle-Zélande en 1984 ?",
   "choix": [
    "Il libéralise fortement l’économie",
@@ -31612,6 +31729,7 @@
   "theme": "droits",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Dans l’État indien de l’Assam, contre qui un mouvement étudiant manifeste-t-il de 1979 à l’accord de 1985 ?",
   "choix": [
    "Les immigrés clandestins venus du Bangladesh",
@@ -31797,6 +31915,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Quel surnom porte Jean-Claude Duvalier, dictateur d’Haïti chassé en 1986 ?",
   "choix": [
    "Baby Doc",
@@ -32076,6 +32195,7 @@
   "zone": "asie-est",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Qu’obtiennent les Sud-Coréens après d’immenses manifestations en juin 1987 ?",
   "choix": [
    "L’élection du président au suffrage universel direct",
@@ -32162,6 +32282,7 @@
   "theme": "regimes",
   "zone": "oceanie",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Quelles sont les deux principales communautés des Fidji, au cœur du coup d’État de mai 1987 ?",
   "choix": [
    "Les Fidjiens autochtones et les Indo-Fidjiens",
@@ -32269,6 +32390,7 @@
   "theme": "droits",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "En 1987, que fait Ailton Krenak à la tribune du Parlement brésilien pour défendre les droits des peuples indigènes ?",
   "choix": [
    "Il se peint le visage en noir en parlant",
@@ -32732,6 +32854,7 @@
   "zone": "mena",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que change en Algérie la Constitution adoptée après les émeutes d’octobre 1988 ?",
   "choix": [
    "Elle ouvre la voie à plusieurs partis politiques",
@@ -32945,6 +33068,7 @@
   "zone": "amerique-latine",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que rétablit la Constitution brésilienne d’octobre 1988 ?",
   "choix": [
    "L’élection directe du président et de larges droits",
@@ -33312,6 +33436,7 @@
   "theme": "economie",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que fait le président Carlos Menem, élu en Argentine en 1989, des grandes entreprises publiques ?",
   "choix": [
    "Il les privatise",
@@ -33750,6 +33875,7 @@
   "zone": "asie-sud",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "En août 1990, à qui le Premier ministre indien V. P. Singh décide-t-il de réserver 27 % des emplois publics nationaux ?",
   "choix": [
    "Aux castes défavorisées, hors intouchables",
@@ -33875,6 +34001,7 @@
   "theme": "droits",
   "zone": "amerique-nord",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Pourquoi des Mohawks dressent-ils des barricades à Oka, près de Montréal, en 1990 ?",
   "choix": [
    "Pour empêcher l’agrandissement d’un golf sur des terres qu’ils réclament",
@@ -34131,6 +34258,7 @@
   "zone": "afrique",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Quel dictateur éthiopien s’enfuit au Zimbabwe en mai 1991 ?",
   "choix": [
    "Mengistu Haile Mariam",
@@ -34209,6 +34337,7 @@
   "theme": "regimes",
   "zone": "afrique",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que doit accepter le président kényan Daniel arap Moi en décembre 1991, sous la pression de la rue et des pays donateurs ?",
   "choix": [
    "L’existence de plusieurs partis politiques",
@@ -34846,6 +34975,7 @@
   "zone": "oceanie",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que reconnaît la Haute Cour d’Australie en 1992, dans l’affaire Eddie Mabo ?",
   "choix": [
    "Que des peuples possédaient ces terres avant les colons",
@@ -35755,6 +35885,7 @@
   "theme": "economie",
   "zone": "europe",
   "niveau": 1,
+  "hors_tirage": true,
   "question": "Que relie le tunnel ouvert en mai 1994 sous la mer ?",
   "choix": [
    "La France et le Royaume-Uni",
@@ -35829,6 +35960,7 @@
   "theme": "economie",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que réussit à faire le « plan Real » au Brésil, à partir de 1994 ?",
   "choix": [
    "Stopper une énorme hausse des prix",
@@ -36209,6 +36341,7 @@
   "theme": "droits",
   "zone": "afrique",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Que dénonçait l’écrivain nigérian Ken Saro-Wiwa, pendu par le régime militaire en novembre 1995 ?",
   "choix": [
    "La pollution du delta du Niger par le pétrole",
@@ -36339,6 +36472,7 @@
   "zone": "afrique",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "La Constitution éthiopienne de 1995 crée une fédération. Sur quoi repose surtout le découpage de ses États ?",
   "choix": [
    "Les langues et l’identité des peuples",
@@ -36810,6 +36944,7 @@
   "theme": "economie",
   "zone": "asie-est",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Qu’apportent des Sud-Coréens pour aider leur pays à rembourser le FMI, après la crise de 1997 ?",
   "choix": [
    "Leurs bijoux en or",
@@ -37640,6 +37775,7 @@
   "zone": "mena",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "En 1999, après des années de guerre civile, que propose la loi algérienne de « concorde civile » aux islamistes armés ?",
   "choix": [
    "Déposer les armes contre une amnistie",
@@ -37703,6 +37839,7 @@
   "zone": "afrique",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que marque l’arrivée d’Olusegun Obasanjo à la présidence du Nigeria, en mai 1999 ?",
   "choix": [
    "Le retour d’un pouvoir civil après des années de dictature",
@@ -37781,6 +37918,7 @@
   "theme": "droits",
   "zone": "amerique-nord",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Que crée le Canada le 1er avril 1999 pour les Inuits de l’Arctique ?",
   "choix": [
    "Un territoire autonome, le Nunavut",
@@ -37842,6 +37980,7 @@
   "theme": "droits",
   "zone": "europe",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "À quoi la loi française du 6 juin 2000 oblige-t-elle les partis politiques ?",
   "choix": [
    "À présenter autant de femmes que d’hommes",
@@ -37965,6 +38104,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Pourquoi l’élection de Vicente Fox à la présidence du Mexique, en juillet 2000, est-elle historique ?",
   "choix": [
    "Le parti au pouvoir depuis 1929 perd enfin",
@@ -38102,6 +38242,7 @@
   "theme": "regimes",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que se passe-t-il au palais royal du Népal, le 1er juin 2001 ?",
   "choix": [
    "Le roi et une grande partie de sa famille sont tués",
@@ -39249,6 +39390,7 @@
   "theme": "droits",
   "zone": "europe",
   "niveau": 1,
+  "hors_tirage": true,
   "question": "Qu’interdit la loi française du 15 mars 2004 dans les écoles, collèges et lycées publics ?",
   "choix": [
    "Les signes religieux portés de façon ostensible",
@@ -39800,6 +39942,7 @@
   "theme": "droits",
   "zone": "europe",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "En France, où l’interdiction de la peine de mort est-elle inscrite depuis 2007 ?",
   "choix": [
    "Dans la Constitution",
@@ -39858,6 +40001,7 @@
   "theme": "conflits",
   "zone": "afrique",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Qu’est-ce qui déclenche les violences qui font plus de 1 000 morts au Kenya, fin 2007 et début 2008 ?",
   "choix": [
    "Une élection présidentielle contestée",
@@ -40347,6 +40491,7 @@
   "zone": "afrique",
   "niveau": 3,
   "repere": true,
+  "hors_tirage": true,
   "question": "Que change surtout la Constitution approuvée par les Kényans en août 2010 ?",
   "choix": [
    "Elle réduit les pouvoirs du président",
@@ -40986,6 +41131,7 @@
   "theme": "conflits",
   "zone": "europe",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "En novembre 2011, l’Allemagne découvre qui a commis dix meurtres restés sans coupable depuis des années. Qui est-ce ?",
   "choix": [
    "Un groupe néonazi clandestin",
@@ -42742,6 +42888,7 @@
   "theme": "independances",
   "zone": "europe",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Quelle région espagnole déclare son indépendance en octobre 2017, sans être reconnue ?",
   "choix": [
    "La Catalogne",
@@ -42987,6 +43134,7 @@
   "theme": "regimes",
   "zone": "mena",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Que refusent les Algériens qui manifestent en masse à partir de février 2019 ?",
   "choix": [
    "Une nouvelle candidature du président Bouteflika",
@@ -43171,6 +43319,7 @@
   "zone": "amerique-latine",
   "niveau": 2,
   "repere": true,
+  "hors_tirage": true,
   "question": "En octobre 2019, quelle mesure déclenche une révolte massive au Chili ?",
   "choix": [
    "La hausse du prix du métro",
@@ -43828,6 +43977,7 @@
   "theme": "independances",
   "zone": "amerique-latine",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Que cesse d’être Élisabeth II à la Barbade, en novembre 2021 ?",
   "choix": [
    "Chef de l’État",
@@ -44157,6 +44307,7 @@
   "theme": "regimes",
   "zone": "amerique-latine",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Que répondent les Chiliens au projet de nouvelle Constitution, en septembre 2022 ?",
   "choix": [
    "Ils le rejettent à près de 62 %",
@@ -44534,6 +44685,7 @@
   "theme": "droits",
   "zone": "oceanie",
   "niveau": 2,
+  "hors_tirage": true,
   "question": "Que refusent les Australiens par référendum en octobre 2023 ?",
   "choix": [
    "De créer un organe consultatif aborigène auprès du Parlement",
@@ -45072,6 +45224,7 @@
   "theme": "regimes",
   "zone": "asie-sud",
   "niveau": 3,
+  "hors_tirage": true,
   "question": "Quelle décision déclenche au Népal la révolte de la jeunesse de septembre 2025 ?",
   "choix": [
    "Le blocage de réseaux sociaux",

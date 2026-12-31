@@ -9,6 +9,8 @@
 - Mini cartes (27/12/2026) : chaque réponse montre où se passe le sujet dans le monde.
 - C'est avant tout un jeu de quiz ; chaque question est suivie d'un petit « Pour aller plus loin » qui donne du contexte.
 
+- Sujets clés au niveau du monde (31/12/2026) : le tirage au hasard ne sert que des sujets utiles pour comprendre le monde et les relations internationales. Les autres restent dans l'arbre et les pistes (voir « Tirage »).
+
 ## Cadrage proposé (à confirmer par Apolline)
 - Questions à 4 choix, sans chrono.
 
@@ -38,6 +40,14 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Vocabulaire simple et neutre ; contexte de 2 à 4 phrases.
 - Mauvaises réponses : plausibles, sans ambiguïté possible avec la bonne.
 - Faits qui peuvent changer (nombre de membres, zone euro…) : écrire la date dans le texte.
+
+## Tirage (`hors_tirage`)
+- Une question est tirée au hasard si son sujet remplit au moins un critère : (a) il a changé les relations entre États ou l'ordre d'une région (guerre, traité, alliance, indépendance, frontière) ; (b) il a eu des effets ou un écho bien au-delà de son pays (idées, droits, économie, sciences, crimes de masse) ; (c) il est nécessaire pour comprendre un enjeu mondial actuel.
+- Sinon, `"hors_tirage": true` : elle ne sort ni avec « Jouer », ni avec « Jouer une question de cette zone ». On y arrive par une piste ou en la choisissant dans l'arbre. « Revoir mes erreurs » la repose si elle a été ratée.
+- La France suit la même règle que les autres pays. Contre-exemple signalé par Apolline : `langue-bengali-1952`.
+- Une date clé (`repere`) d'un programme scolaire national peut être hors tirage.
+- Le classement est un jugement, pas un fait sourcé : il se change question par question.
+- Pour les ajouts, écrire d'abord des sujets qui remplissent un critère.
 
 ## Questions liées (`liens`)
 - Trois types, un seul par lien (choix d'Apolline, 27/12/2026) : `avant` (en amont : origines, précédents), `apres` (en aval : conséquences, jusqu'à aujourd'hui), `ailleurs` (« Ailleurs dans le monde » : même phénomène dans un autre pays, seulement si le parallèle éclaire). Le type se lit par rapport à la question de départ.
@@ -72,6 +82,6 @@ Chaque question a **une seule** période, un seul thème, une seule zone et un s
 - Le placement est calculé à partir des questions : rien à saisir à la main quand on en ajoute.
 
 ## Format d'une question (`questions.json`)
-`id`, `annee`, `periode`, `theme`, `zone`, `niveau` (1 à 3), `repere` (facultatif, `true` pour une date clé), `question`, `choix` (4, **la bonne réponse en premier**, l'ordre est mélangé dans le jeu), `contexte`, `debat` (facultatif), `carte` (facultatif), `liens` (au moins un : `type`, `id`, `texte`), `sources` (`titre`, `editeur`, `url`, `verification`, `consulte`).
+`id`, `annee`, `periode`, `theme`, `zone`, `niveau` (1 à 3), `repere` (facultatif, `true` pour une date clé), `hors_tirage` (facultatif, `true`), `question`, `choix` (4, **la bonne réponse en premier**, l'ordre est mélangé dans le jeu), `contexte`, `debat` (facultatif), `carte` (facultatif), `liens` (au moins un : `type`, `id`, `texte`), `sources` (`titre`, `editeur`, `url`, `verification`, `consulte`).
 
 `node scripts/valider.mjs` contrôle ce format. Le fichier garde un retrait de 1 espace et les accents en clair.

@@ -21,6 +21,7 @@ for(const q of Q){
   if(!Array.isArray(q.choix)||q.choix.length!==4||!q.choix.every(texte)||new Set(q.choix).size!==4)e('4 choix différents attendus');
   if(!texte(q.contexte))e('contexte manquant');
   if('repere'in q&&q.repere!==true)e('repere vaut true, ou n’existe pas');
+  if('hors_tirage'in q&&q.hors_tirage!==true)e('hors_tirage vaut true, ou n’existe pas');
   if(!q.liens?.length)e('au moins une question liée attendue');
   if('debat'in q&&!texte(q.debat))e('debat vide');
   if('carte'in q){
@@ -55,5 +56,9 @@ for(const q of Q)if('liens'in q){
     if(l.texte?.toLowerCase().includes(reponse)||cles.filter(m=>dits.has(m)).length>cles.length/2)e(`le lien vers ${l.id} donne la réponse`);
   }
 }
+// Une question hors tirage doit rester accessible en suivant les pistes depuis une question tirée au hasard.
+const vues=new Set(Q.filter(q=>!q.hors_tirage).map(q=>q.id)),file=[...vues],parId=new Map(Q.map(q=>[q.id,q]));
+while(file.length)for(const l of parId.get(file.pop())?.liens??[])if(!vues.has(l.id)){vues.add(l.id);file.push(l.id)}
+for(const q of Q)if(!vues.has(q.id))err.push(`${q.id} : hors tirage et sans piste qui y mène`);
 if(err.length){console.error(`${err.length} erreur(s) :\n- ${err.join('\n- ')}`);process.exit(1)}
-console.log(`${Q.length} questions valides, dont ${Q.filter(q=>q.repere).length} dates clés.`);
+console.log(`${Q.length} questions valides, dont ${Q.filter(q=>q.repere).length} dates clés et ${Q.filter(q=>q.hors_tirage).length} hors tirage.`);

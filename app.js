@@ -1,5 +1,5 @@
 'use strict';
-const APP_V='0.19.0';
+const APP_V='0.20.0';
 const DEBUT=1901,FIN=Math.max(2026,new Date().getFullYear());
 const CLE='oikoumania:v1';
 const AXES=[['periodes','periode','Périodes','toutes'],['themes','theme','Thèmes','tous'],['zones','zone','Zones du monde','toutes'],['niveaux','niveau','Niveaux','tous']];
@@ -34,7 +34,9 @@ const pluriel=(n,mot)=>`${n} ${mot}${n>1?'s':''}`;
 
 /* ---------- Tirage ---------- */
 const filtre=axe=>mem.filtres[axe]||[];
-const selection=()=>Q.filter(q=>AXES.every(([axe,champ])=>!filtre(axe).length||filtre(axe).includes(q[champ])));
+// Les questions qui comptent surtout pour un seul pays (hors_tirage) ne sortent pas au hasard : on y va par les pistes ou par l'arbre.
+const tirables=()=>Q.filter(q=>!q.hors_tirage);
+const selection=()=>tirables().filter(q=>AXES.every(([axe,champ])=>!filtre(axe).length||filtre(axe).includes(q[champ])));
 // Priorité aux questions ratées, puis aux inédites, puis aux moins réussies.
 function poids(q){const s=mem.suivi[q.id];return !s?3:!s.ok?4:1/(1+s.justes)}
 function tirer(pool){
@@ -58,7 +60,7 @@ function accueil(){
   const vues=Q.filter(q=>mem.suivi[q.id]),erreurs=aRevoir();
   const jouer=h('button',{class:'principal',onclick:()=>lancer(selection())});
   const compte=h('span');
-  const maj=()=>{const n=selection().length;jouer.disabled=!n;jouer.textContent=n?'Jouer':'Aucune question pour ces filtres';compte.textContent=n===Q.length?`${n} questions, toutes sourcées.`:`${pluriel(n,'question')} sur ${Q.length} avec ces filtres.`};
+  const maj=()=>{const n=selection().length;jouer.disabled=!n;jouer.textContent=n?'Jouer':'Aucune question pour ces filtres';const t=tirables().length;compte.textContent=n===t?`${n} questions au tirage, toutes sourcées, et ${Q.length-t} plus locales à découvrir par les pistes ou dans l’arbre.`:`${pluriel(n,'question')} sur ${t} avec ces filtres.`};
   maj();
   afficher(
     h('header',{class:'bandeau accueil'},h('h1',{tabindex:'-1'},'Oikoumania'),
@@ -242,7 +244,7 @@ function bilan(){
       h('h1',{class:'score',tabindex:'-1','aria-label':`${ok} sur ${res.length}`},String(ok),h('small',{},` / ${res.length}`)),
       frise(chrono.map(r=>({an:r.q.annee,ok:r.ok})))),
     h('div',{class:'corps'},
-      h('button',{class:'principal',onclick:()=>lancer(selection().length?selection():Q)},'Rejouer'),
+      h('button',{class:'principal',onclick:()=>lancer(selection().length?selection():tirables())},'Rejouer'),
       ratees.length>0&&h('button',{class:'second',onclick:()=>lancer(ratees,true)},`Reprendre ${ratees.length>1?`les ${ratees.length} questions ratées`:'la question ratée'}`),
       h('button',{class:'second',onclick:()=>arbre()},'Mon arbre de questions'),
       h('h2',{},'Ta partie, dans l’ordre du temps'),
